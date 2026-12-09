@@ -1,0 +1,30 @@
+# Звуки: источники и лицензии
+
+Все звуки — с [Freesound](https://freesound.org), превью высокого качества, нарезаны и обработаны скриптом `tools/make_sounds.py`. Звуков с лицензией NonCommercial нет.
+
+Для CC BY автор указан обязательно (здесь и в игре на экране «Авторы», когда он появится).
+
+| Звук | Автор | Лицензия | Где в игре |
+|---|---|---|---|
+| [Monster 4.wav](https://freesound.org/s/48688/) | Sea Fury | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | groan_a |
+| [cat meow 01.wav](https://freesound.org/s/79113/) | Kyster | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | meow_a, meow_b |
+| [small crowd yelling 'YEAH'.wav](https://freesound.org/s/99636/) | Tomlija | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | shout |
+| [Squelchy squirt](https://freesound.org/s/167073/) | DrMinky | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | spit |
+| [Flames 2](https://freesound.org/s/182119/) | shastrocks | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | flame_loop |
+| [mythological snarling beast](https://freesound.org/s/189287/) | bulbastre | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | groan_b |
+| [MudSquelch.wav](https://freesound.org/s/207142/) | ahill86 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | boom |
+| [Basic Fire Whoosh 2](https://freesound.org/s/260555/) | LookIMadeAThing | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | flame_start |
+| [meteor flyby](https://freesound.org/s/329029/) | humanoide9000 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | rocket |
+| [Bubbling, Large, A.wav](https://freesound.org/s/398808/) | InspectorJ | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | bub_d |
+| [hooray.wav](https://freesound.org/s/403057/) | Vesperia94 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | hooray |
+| [Dog Barking, Single, A.wav](https://freesound.org/s/406085/) | InspectorJ | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | bark_a, bark_b, bark_c |
+| [Mud Volcanos - Salton Sea](https://freesound.org/s/415609/) | RTB45 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | bub_b, bub_c, bub_e, goo_bed |
+| [Fire - Effects - Textures - Sizzling, crackling, blowing](https://freesound.org/s/421878/) | GregorQuendel | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | sizzle |
+| [Headshot 2](https://freesound.org/s/470586/) | SilverIllusionist | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | boom |
+| [High Quality Monster Screech](https://freesound.org/s/518297/) | NaturesTemper | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | screech |
+| [Foley_Mechanism_Wheel_Moderate_Rusty_Loop_Mono.wav](https://freesound.org/s/559470/) | Nox_Sound | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | eater_loop |
+| [Gun / Cannon / Explosion](https://freesound.org/s/580040/) | SamsterBirdies | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | launch |
+| [Grenade Explosion SFX (medium-sized, meaty, realistic)](https://freesound.org/s/609587/) | unfa | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | boom |
+| [mutliple bubbles bursting](https://freesound.org/s/683100/) | florianreichelt | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | bub_a |
+| [Sound Design Elements-Robot mechanism-014](https://freesound.org/s/813073/) | AudioPapkin | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clank_a |
+| [Sound Design Elements-Robot mechanism-021](https://freesound.org/s/813080/) | AudioPapkin | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clank_b |
