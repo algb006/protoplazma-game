@@ -1,8 +1,8 @@
 {
-  "name": "Протоплазма — по мотивам сказок братьев Гримм",
-  "short_name": "Протоплазма",
-  "description": "Браузерная 3D-игра: Красная шапочка спасает городок от злой протоплазмы.",
-  "lang": "ru",
+  "name": "Protoplazma — inspired by the Brothers Grimm",
+  "short_name": "Protoplazma",
+  "description": "A 3D browser game: Red Riding Hood saves a town from angry protoplasm.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
