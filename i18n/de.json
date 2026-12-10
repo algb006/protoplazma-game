@@ -57,7 +57,8 @@
     "superReadyTouch": "👑 Königskelle bereit! Tipp auf die Krone",
     "superNotReady": "Noch keine Königskelle. Rette noch {{n}} Bewohner",
     "superUsed": "Königskelle! Schleim weg, Kräfte wieder voll",
-    "scoopFailed": "Du hast den Kreis verlassen. Die Königskelle ist leer davongeflogen."
+    "scoopFailed": "Du hast den Kreis verlassen. Die Königskelle ist leer davongeflogen.",
+    "eaterDrowned": "Ein Robo-Fresser ist versunken. Blubb, blubb …"
   },
   "backpack": {
     "title": "Punkte und Upgrades",
@@ -72,7 +73,7 @@
     "bomb": "Virenbombe",
     "bombDesc": "Wirkungsbereich, Reichweite, billigere Bomben",
     "eater": "Robo-Fresser",
-    "eaterDesc": "Sicht, Tempo, Schaufelgröße",
+    "eaterDesc": "Sicht, Tempo, Schaufelgröße, Leben",
     "extraEater": "Noch ein Robo-Fresser",
     "recallEater": "Feststeckenden Robo-Fresser zurückholen",
     "recallEaterDesc": "stecken fest: {{stuck}}, im Vorrat: {{have}}; der nächstgelegene kommt zurück",
@@ -86,8 +87,8 @@
     "flameNext3": "St. 3: Strahl 4,5 Felder, noch breiter, Tank reicht 7,3 s",
     "bombNext2": "St. 2: Radius 4, Bombe kostet 40, bis zu 5 dabei",
     "bombNext3": "St. 3: Radius 5, Bombe kostet 30, bis zu 6 dabei",
-    "eaterNext2": "St. 2: größer, sieht 5 Felder weit, schneller, Schaufelradius 2",
-    "eaterNext3": "St. 3: noch größer, sieht 7 Felder weit, noch schneller, Schaufelradius 3",
+    "eaterNext2": "St. 2: größer, sieht 5 Felder weit, schneller, Schaufelradius 2, Leben 90",
+    "eaterNext3": "St. 3: noch größer, sieht 7 Felder weit, noch schneller, Schaufelradius 3, Leben 120",
     "eaterRecall_one": "+{{n}} feststeckender kommt auch zurück",
     "eaterRecall_other": "+{{n}} feststeckende kommen auch zurück",
     "super": "Königskelle (Z)",

@@ -57,7 +57,8 @@
     "superReadyTouch": "👑 Mestolo Reale pronto! Tocca la corona",
     "superNotReady": "Ancora niente Mestolo Reale. Salva altri {{n}} abitanti",
     "superUsed": "Mestolo Reale! Melma raccolta, forze recuperate",
-    "scoopFailed": "Sei uscita dal cerchio. Il Mestolo Reale è volato via vuoto."
+    "scoopFailed": "Sei uscita dal cerchio. Il Mestolo Reale è volato via vuoto.",
+    "eaterDrowned": "Un robo-mangione è affondato. Glu glu…"
   },
   "backpack": {
     "title": "Punti e potenziamenti",
@@ -72,7 +73,7 @@
     "bomb": "Bomba virale",
     "bombDesc": "area ripulita, gittata, bombe più economiche",
     "eater": "Robo-mangioni",
-    "eaterDesc": "vista, velocità, dimensione delle benne",
+    "eaterDesc": "vista, velocità, dimensione delle benne, salute",
     "extraEater": "Un robo-mangione in più",
     "recallEater": "Richiama un robo-mangione bloccato",
     "recallEaterDesc": "bloccati: {{stuck}}, in riserva: {{have}}; torna quello più vicino a te",
@@ -86,8 +87,8 @@
     "flameNext3": "Liv. 3: getto di 4,5 caselle, ancora più largo, serbatoio da 7,3 s",
     "bombNext2": "Liv. 2: raggio 4, bomba a 40 pt, ne porti 5",
     "bombNext3": "Liv. 3: raggio 5, bomba a 30 pt, ne porti 6",
-    "eaterNext2": "Liv. 2: più grande, vede a 5 caselle, più veloce, benne di raggio 2",
-    "eaterNext3": "Liv. 3: ancora più grande, vede a 7 caselle, ancora più veloce, benne di raggio 3",
+    "eaterNext2": "Liv. 2: più grande, vede a 5 caselle, più veloce, benne di raggio 2, salute 90",
+    "eaterNext3": "Liv. 3: ancora più grande, vede a 7 caselle, ancora più veloce, benne di raggio 3, salute 120",
     "eaterRecall_one": "+{{n}} bloccato torna anche lui",
     "eaterRecall_other": "+{{n}} bloccati tornano anche loro",
     "super": "Mestolo Reale (Z)",

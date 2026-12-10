@@ -56,7 +56,8 @@
     "superReadyTouch": "👑 Centong Raja siap! Ketuk mahkotanya",
     "superNotReady": "Centong Raja belum ada. Selamatkan {{n}} warga lagi",
     "superUsed": "Centong Raja! Lendir terkeruk, tenaga pulih",
-    "scoopFailed": "Kamu keluar dari lingkaran. Centong Raja terbang pergi tanpa hasil."
+    "scoopFailed": "Kamu keluar dari lingkaran. Centong Raja terbang pergi tanpa hasil.",
+    "eaterDrowned": "Robo-pelahap tenggelam. Blup, blup…"
   },
   "backpack": {
     "title": "Poin dan upgrade",
@@ -71,7 +72,7 @@
     "bomb": "Bom virus",
     "bombDesc": "area pembersihan, jangkauan, bom lebih murah",
     "eater": "Robo-pelahap",
-    "eaterDesc": "penglihatan, kecepatan, luas sekop",
+    "eaterDesc": "penglihatan, kecepatan, luas sekop, darah",
     "extraEater": "Tambah satu robo-pelahap",
     "recallEater": "Panggil pulang robo-pelahap yang terjebak",
     "recallEaterDesc": "terjebak: {{stuck}}, di stok: {{have}}; yang paling dekat denganmu akan kembali",
@@ -85,8 +86,8 @@
     "flameNext3": "Lv 3: semburan 4,5 petak, makin lebar, tabung 7,3 dtk",
     "bombNext2": "Lv 2: radius 4, harga bom 40, bisa bawa 5",
     "bombNext3": "Lv 3: radius 5, harga bom 30, bisa bawa 6",
-    "eaterNext2": "Lv 2: lebih besar, melihat 5 petak, lebih cepat, radius sekop 2",
-    "eaterNext3": "Lv 3: makin besar, melihat 7 petak, makin cepat, radius sekop 3",
+    "eaterNext2": "Lv 2: lebih besar, melihat 5 petak, lebih cepat, radius sekop 2, darah 90",
+    "eaterNext3": "Lv 3: makin besar, melihat 7 petak, makin cepat, radius sekop 3, darah 120",
     "eaterRecall_other": "+{{n}} yang terjebak juga ikut kembali",
     "super": "Centong Raja (Z)",
     "superDesc": "didapat setiap kali kamu menyelamatkan {{n}} warga, bisa disimpan sampai {{max}}. Mengeruk lendir dalam radius {{r}} petak di sekitarmu dan memulihkan darah, tabung, bom, serta robo-pelahap. Di lingkaran emas dekat rumah Ibu, centong ini mengeruk panci",

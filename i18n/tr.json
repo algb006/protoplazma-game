@@ -57,7 +57,8 @@
     "superReadyTouch": "👑 Kraliyet Kepçesi hazır! Taca dokun",
     "superNotReady": "Henüz Kraliyet Kepçesi yok. {{n}} kasabalı daha kurtar",
     "superUsed": "Kraliyet Kepçesi! Balçık temizlendi, gücün yerine geldi",
-    "scoopFailed": "Çemberden çıktın. Kraliyet Kepçesi boş uçup gitti."
+    "scoopFailed": "Çemberden çıktın. Kraliyet Kepçesi boş uçup gitti.",
+    "eaterDrowned": "Bir robo-obur dibi boyladı. Glu glu…"
   },
   "backpack": {
     "title": "Puan ve geliştirmeler",
@@ -72,7 +73,7 @@
     "bomb": "Virüs bombası",
     "bombDesc": "temizlenen alan, menzil, daha ucuz bombalar",
     "eater": "Robo-oburlar",
-    "eaterDesc": "görüş, hız, kova boyutu",
+    "eaterDesc": "görüş, hız, kova boyutu, can",
     "extraEater": "Bir robo-obur daha",
     "recallEater": "Sıkışan robo-oburu geri çağır",
     "recallEaterDesc": "sıkışan: {{stuck}}, stokta: {{have}}; sana en yakın olan geri döner",
@@ -86,8 +87,8 @@
     "flameNext3": "Sv. 3: alev 4,5 kare, daha da geniş, tüp 7,3 sn yeter",
     "bombNext2": "Sv. 2: yarıçap 4, bomba 40 puan, 5 bomba taşırsın",
     "bombNext3": "Sv. 3: yarıçap 5, bomba 30 puan, 6 bomba taşırsın",
-    "eaterNext2": "Sv. 2: daha büyük, 5 kare görür, daha hızlı, kova yarıçapı 2",
-    "eaterNext3": "Sv. 3: daha da büyük, 7 kare görür, daha da hızlı, kova yarıçapı 3",
+    "eaterNext2": "Sv. 2: daha büyük, 5 kare görür, daha hızlı, kova yarıçapı 2, can 90",
+    "eaterNext3": "Sv. 3: daha da büyük, 7 kare görür, daha da hızlı, kova yarıçapı 3, can 120",
     "eaterRecall_one": "+{{n}} sıkışan da geri döner",
     "eaterRecall_other": "+{{n}} sıkışan da geri döner",
     "super": "Kraliyet Kepçesi (Z)",

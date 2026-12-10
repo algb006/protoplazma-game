@@ -57,7 +57,8 @@
     "superReadyTouch": "👑 Louche royale prête ! Touche la couronne",
     "superNotReady": "Pas encore de Louche royale. Sauve encore {{n}} habitants",
     "superUsed": "Louche royale ! Glu ramassée, forces rétablies",
-    "scoopFailed": "Tu es sortie du cercle. La Louche royale est repartie à vide."
+    "scoopFailed": "Tu es sortie du cercle. La Louche royale est repartie à vide.",
+    "eaterDrowned": "Un robo-glouton a coulé. Glouglou…"
   },
   "backpack": {
     "title": "Points et améliorations",
@@ -72,7 +73,7 @@
     "bomb": "Bombe virale",
     "bombDesc": "zone nettoyée, portée, bombes moins chères",
     "eater": "Robo-gloutons",
-    "eaterDesc": "vue, vitesse, taille des godets",
+    "eaterDesc": "vue, vitesse, taille des godets, santé",
     "extraEater": "Un robo-glouton de plus",
     "recallEater": "Récupérer un robo-glouton coincé",
     "recallEaterDesc": "coincés : {{stuck}}, en réserve : {{have}} ; le plus proche de toi revient",
@@ -86,8 +87,8 @@
     "flameNext3": "Niv. 3 : jet de 4,5 cases, encore plus large, réservoir pour 7,3 s",
     "bombNext2": "Niv. 2 : rayon 4, bombe à 40 pts, jusqu'à 5 sur toi",
     "bombNext3": "Niv. 3 : rayon 5, bombe à 30 pts, jusqu'à 6 sur toi",
-    "eaterNext2": "Niv. 2 : plus gros, voit à 5 cases, plus rapide, godets de rayon 2",
-    "eaterNext3": "Niv. 3 : encore plus gros, voit à 7 cases, encore plus rapide, godets de rayon 3",
+    "eaterNext2": "Niv. 2 : plus gros, voit à 5 cases, plus rapide, godets de rayon 2, santé 90",
+    "eaterNext3": "Niv. 3 : encore plus gros, voit à 7 cases, encore plus rapide, godets de rayon 3, santé 120",
     "eaterRecall_one": "+{{n}} coincé revient aussi",
     "eaterRecall_other": "+{{n}} coincés reviennent aussi",
     "super": "Louche royale (Z)",

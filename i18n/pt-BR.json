@@ -57,7 +57,8 @@
     "superReadyTouch": "👑 Concha Real pronta! Toque na coroa",
     "superNotReady": "Ainda sem Concha Real. Salve mais {{n}} moradores",
     "superUsed": "Concha Real! Gosma recolhida, forças recuperadas",
-    "scoopFailed": "Você saiu do círculo. A Concha Real voou embora vazia."
+    "scoopFailed": "Você saiu do círculo. A Concha Real voou embora vazia.",
+    "eaterDrowned": "Um robô-comilão afundou. Glub, glub…"
   },
   "backpack": {
     "title": "Pontos e melhorias",
@@ -72,7 +73,7 @@
     "bomb": "Bomba viral",
     "bombDesc": "área de limpeza, alcance, bombas mais baratas",
     "eater": "Robôs-comilões",
-    "eaterDesc": "visão, velocidade, tamanho das pás",
+    "eaterDesc": "visão, velocidade, tamanho das pás, vida",
     "extraEater": "Mais um robô-comilão",
     "recallEater": "Chamar de volta um robô-comilão preso",
     "recallEaterDesc": "presos: {{stuck}}, no estoque: {{have}}; volta o que estiver mais perto de você",
@@ -86,8 +87,8 @@
     "flameNext3": "Nv. 3: jato de 4,5 casas, ainda mais largo, tanque dura 7,3 s",
     "bombNext2": "Nv. 2: raio 4, bomba custa 40, carrega 5",
     "bombNext3": "Nv. 3: raio 5, bomba custa 30, carrega 6",
-    "eaterNext2": "Nv. 2: maior, enxerga 5 casas, mais rápido, pás com raio 2",
-    "eaterNext3": "Nv. 3: ainda maior, enxerga 7 casas, ainda mais rápido, pás com raio 3",
+    "eaterNext2": "Nv. 2: maior, enxerga 5 casas, mais rápido, pás com raio 2, vida 90",
+    "eaterNext3": "Nv. 3: ainda maior, enxerga 7 casas, ainda mais rápido, pás com raio 3, vida 120",
     "eaterRecall_one": "+{{n}} preso também volta",
     "eaterRecall_other": "+{{n}} presos também voltam",
     "super": "Concha Real (Z)",

@@ -59,7 +59,8 @@
     "superReadyTouch": "👑 Królewska Chochla gotowa! Stuknij koronę",
     "superNotReady": "Brak Królewskiej Chochli. Uratuj jeszcze mieszkańców: {{n}}",
     "superUsed": "Królewska Chochla! Maź zgarnięta, siły wróciły",
-    "scoopFailed": "Wyszłaś z kręgu. Królewska Chochla odleciała pusta."
+    "scoopFailed": "Wyszłaś z kręgu. Królewska Chochla odleciała pusta.",
+    "eaterDrowned": "Robożarłok poszedł na dno. Bul, bul…"
   },
   "backpack": {
     "title": "Punkty i ulepszenia",
@@ -74,7 +75,7 @@
     "bomb": "Bomba wirusowa",
     "bombDesc": "czyszczony obszar, zasięg, tańsze bomby",
     "eater": "Robożarłoki",
-    "eaterDesc": "wzrok, szybkość, zasięg czerpaków",
+    "eaterDesc": "wzrok, szybkość, zasięg czerpaków, zdrowie",
     "extraEater": "Jeszcze jeden robożarłok",
     "recallEater": "Odwołaj robożarłoka, który utknął",
     "recallEaterDesc": "utknęło: {{stuck}}, w zapasie: {{have}}; wraca ten, który jest najbliżej ciebie",
@@ -88,8 +89,8 @@
     "flameNext3": "Poz. 3: strumień 4,5 pola, jeszcze szerszy, zbiornik na 7,3 s",
     "bombNext2": "Poz. 2: promień 4, bomba za 40 pkt, nosisz 5",
     "bombNext3": "Poz. 3: promień 5, bomba za 30 pkt, nosisz 6",
-    "eaterNext2": "Poz. 2: większy, widzi na 5 pól, szybszy, czerpaki o promieniu 2",
-    "eaterNext3": "Poz. 3: jeszcze większy, widzi na 7 pól, jeszcze szybszy, czerpaki o promieniu 3",
+    "eaterNext2": "Poz. 2: większy, widzi na 5 pól, szybszy, czerpaki o promieniu 2, zdrowie 90",
+    "eaterNext3": "Poz. 3: jeszcze większy, widzi na 7 pól, jeszcze szybszy, czerpaki o promieniu 3, zdrowie 120",
     "eaterRecall_one": "+{{n}} utknięty też wróci",
     "eaterRecall_few": "+{{n}} utknięte też wrócą",
     "eaterRecall_many": "+{{n}} utkniętych też wróci",

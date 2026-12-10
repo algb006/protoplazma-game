@@ -57,7 +57,8 @@
     "superReadyTouch": "👑 ¡Cucharón Real listo! Toca la corona",
     "superNotReady": "Aún no tienes el Cucharón Real. Rescata a {{n}} vecinos más",
     "superUsed": "¡Cucharón Real! Baba fuera, fuerzas recuperadas",
-    "scoopFailed": "Saliste del círculo. El Cucharón Real se fue volando vacío."
+    "scoopFailed": "Saliste del círculo. El Cucharón Real se fue volando vacío.",
+    "eaterDrowned": "Un robotragón se hundió. Glu, glu…"
   },
   "backpack": {
     "title": "Puntos y mejoras",
@@ -72,7 +73,7 @@
     "bomb": "Bomba vírica",
     "bombDesc": "área despejada, alcance, bombas más baratas",
     "eater": "Robotragones",
-    "eaterDesc": "vista, velocidad, tamaño de las palas",
+    "eaterDesc": "vista, velocidad, tamaño de las palas, salud",
     "extraEater": "Un robotragón más",
     "recallEater": "Recuperar un robotragón atascado",
     "recallEaterDesc": "atascados: {{stuck}}, en reserva: {{have}}; vuelve el que esté más cerca de ti",
@@ -86,8 +87,8 @@
     "flameNext3": "Nv. 3: chorro de 4,5 casillas, aún más ancho, depósito para 7,3 s",
     "bombNext2": "Nv. 2: radio 4, bomba a 40 pts, llevas hasta 5",
     "bombNext3": "Nv. 3: radio 5, bomba a 30 pts, llevas hasta 6",
-    "eaterNext2": "Nv. 2: más grande, ve a 5 casillas, más rápido, palas de radio 2",
-    "eaterNext3": "Nv. 3: aún más grande, ve a 7 casillas, aún más rápido, palas de radio 3",
+    "eaterNext2": "Nv. 2: más grande, ve a 5 casillas, más rápido, palas de radio 2, salud 90",
+    "eaterNext3": "Nv. 3: aún más grande, ve a 7 casillas, aún más rápido, palas de radio 3, salud 120",
     "eaterRecall_one": "+{{n}} atascado también vuelve",
     "eaterRecall_other": "+{{n}} atascados también vuelven",
     "super": "Cucharón Real (Z)",
