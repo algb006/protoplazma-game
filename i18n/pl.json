@@ -13,7 +13,9 @@
     "settings": "Ustawienia",
     "restart": "Zacznij od nowa",
     "toMenu": "Menu główne",
-    "hint": "Spacja lub Esc: wznów · Tab: punkty i ulepszenia"
+    "hint": "Spacja lub Esc: wznów · Tab: punkty i ulepszenia",
+    "hintPad": "{{start}} lub {{back}}: wznów · {{view}}: punkty i ulepszenia",
+    "fullscreen": "Pełny ekran"
   },
   "hud": {
     "points": "{{points}} pkt",
@@ -24,7 +26,8 @@
     "far2": "niedaleko",
     "far3": "daleko",
     "far4": "bardzo daleko",
-    "lockHint": "Kliknij grę, żeby sterować myszą"
+    "lockHint": "Kliknij grę, żeby sterować myszą",
+    "soundBlocked": "🔇 Żeby włączyć dźwięk, dotknij ekranu, wciśnij OK na pilocie albo dowolny klawisz"
   },
   "btn": {
     "bomb": "Bomba",
@@ -60,7 +63,8 @@
     "superNotReady": "Brak Królewskiej Chochli. Uratuj jeszcze mieszkańców: {{n}}",
     "superUsed": "Królewska Chochla! Maź zgarnięta, siły wróciły",
     "scoopFailed": "Wyszłaś z kręgu. Królewska Chochla odleciała pusta.",
-    "eaterDrowned": "Robożarłok poszedł na dno. Bul, bul…"
+    "eaterDrowned": "Robożarłok poszedł na dno. Bul, bul…",
+    "superReadyPad": "👑 Królewska Chochla gotowa! {{btn}}: zgarnij"
   },
   "backpack": {
     "title": "Punkty i ulepszenia",
@@ -118,13 +122,15 @@
   "settings": {
     "title": "Ustawienia",
     "sens": "Czułość myszy",
-    "invertY": "Odwróć oś Y myszy",
+    "invertY": "Odwróć oś Y",
     "camStart": "Wysokość kamery na starcie",
     "volume": "Głośność",
     "autoTurn": "Obrót gałką",
     "headphones": "Dźwięk 3D (do słuchawek)",
     "lang": "Język",
-    "back": "Wstecz"
+    "back": "Wstecz",
+    "padSens": "Czułość pada",
+    "vibration": "Wibracje pada"
   },
   "hint": {
     "noLadle": "Bez Królewskiej Chochli garnuszka nie wyłączysz. Uratuj jeszcze mieszkańców: {{n}}",
@@ -132,7 +138,9 @@
     "inZone": "👑 Oczyść krąg i wciśnij Z: chochla zgarnia przez 4 sekundy",
     "inZoneTouch": "👑 Oczyść krąg i dotknij korony: chochla zgarnia przez 4 sekundy",
     "scooping": "Królewska Chochla zgarnia garnuszek. Nie wychodź z kręgu!",
-    "swipe": "Przesuń palcem, żeby się obrócić"
+    "swipe": "Przesuń palcem, żeby się obrócić",
+    "pad": "Prawa gałka: kamera · {{fire}}: ogień",
+    "inZonePad": "👑 Oczyść krąg i wciśnij {{btn}}: chochla zgarnia przez 4 sekundy"
   },
   "rotate": {
     "title": "Obróć telefon",
@@ -183,8 +191,8 @@
   "controls": {
     "title": "Sterowanie",
     "open": "🎮 Sterowanie",
-    "desktop": "Komputer",
-    "touch": "Telefon",
+    "desktop": "Klawiatura i mysz",
+    "touch": "Ekran dotykowy",
     "gotIt": "Jasne, gramy!",
     "back": "Wstecz",
     "gMove": "Ruch",
@@ -221,6 +229,12 @@
     "tip3": "Jedną chochlę zachowaj na finał: używa się jej w złotym kręgu przy drzwiach domu mamy.",
     "space": "Spacja",
     "lmb": "LPM",
-    "rmbShort": "PPM"
+    "rmbShort": "PPM",
+    "pad": "Pad",
+    "pLook": "obrót i celowanie",
+    "pBomb": "przytrzymaj: celuj granatnikiem, puść: strzał, {{b}}: anuluj",
+    "pEater": "podnieś robożarłoka, w którego celujesz, postaw go albo wypuść nowego",
+    "pMenu": "w oknach: krzyżak wybiera, {{a}} zatwierdza, {{b}} cofa",
+    "pNoPad": "Podłącz pada i wciśnij na nim dowolny przycisk"
   }
 }

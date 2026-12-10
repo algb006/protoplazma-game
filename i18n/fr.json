@@ -13,7 +13,9 @@
     "settings": "Paramètres",
     "restart": "Recommencer",
     "toMenu": "Menu principal",
-    "hint": "Espace ou Esc : reprendre · Tab : points et améliorations"
+    "hint": "Espace ou Esc : reprendre · Tab : points et améliorations",
+    "hintPad": "{{start}} ou {{back}} : reprendre · {{view}} : points et améliorations",
+    "fullscreen": "Plein écran"
   },
   "hud": {
     "points": "{{points}} pts",
@@ -24,7 +26,8 @@
     "far2": "pas loin",
     "far3": "loin",
     "far4": "très loin",
-    "lockHint": "Clique sur le jeu pour le contrôler à la souris"
+    "lockHint": "Clique sur le jeu pour le contrôler à la souris",
+    "soundBlocked": "🔇 Pour activer le son, touche l’écran, appuie sur OK de la télécommande ou sur n’importe quelle touche"
   },
   "btn": {
     "bomb": "Bombe",
@@ -58,7 +61,8 @@
     "superNotReady": "Pas encore de Louche royale. Sauve encore {{n}} habitants",
     "superUsed": "Louche royale ! Glu ramassée, forces rétablies",
     "scoopFailed": "Tu es sortie du cercle. La Louche royale est repartie à vide.",
-    "eaterDrowned": "Un robo-glouton a coulé. Glouglou…"
+    "eaterDrowned": "Un robo-glouton a coulé. Glouglou…",
+    "superReadyPad": "👑 Louche royale prête ! {{btn}} pour puiser"
   },
   "backpack": {
     "title": "Points et améliorations",
@@ -114,13 +118,15 @@
   "settings": {
     "title": "Paramètres",
     "sens": "Sensibilité de la souris",
-    "invertY": "Inverser l'axe Y de la souris",
+    "invertY": "Inverser l'axe Y",
     "camStart": "Hauteur de la caméra au départ",
     "volume": "Volume",
     "autoTurn": "Tourner avec le joystick",
     "headphones": "Son 3D (pour casque)",
     "lang": "Langue",
-    "back": "Retour"
+    "back": "Retour",
+    "padSens": "Sensibilité de la manette",
+    "vibration": "Vibration de la manette"
   },
   "hint": {
     "noLadle": "Sans la Louche royale, impossible d'arrêter la marmite. Sauve encore {{n}} habitants",
@@ -128,7 +134,9 @@
     "inZone": "👑 Nettoie le cercle puis appuie sur Z : la louche puise pendant 4 secondes",
     "inZoneTouch": "👑 Nettoie le cercle puis touche la couronne : la louche puise pendant 4 secondes",
     "scooping": "La Louche royale vide la marmite. Reste dans le cercle !",
-    "swipe": "Glisse le doigt pour tourner"
+    "swipe": "Glisse le doigt pour tourner",
+    "pad": "Stick droit : caméra · {{fire}} : feu",
+    "inZonePad": "👑 Nettoie le cercle puis appuie sur {{btn}} : la louche puise pendant 4 secondes"
   },
   "rotate": {
     "title": "Tourne ton téléphone",
@@ -179,8 +187,8 @@
   "controls": {
     "title": "Commandes",
     "open": "🎮 Commandes",
-    "desktop": "Ordinateur",
-    "touch": "Téléphone",
+    "desktop": "Clavier et souris",
+    "touch": "Écran tactile",
     "gotIt": "Compris, on joue !",
     "back": "Retour",
     "gMove": "Déplacement",
@@ -217,6 +225,12 @@
     "tip3": "Garde une louche pour la fin : elle s'utilise dans le cercle doré devant la porte de la maison de maman.",
     "space": "Espace",
     "lmb": "Clic G",
-    "rmbShort": "Clic D"
+    "rmbShort": "Clic D",
+    "pad": "Manette",
+    "pLook": "tourner et viser",
+    "pBomb": "maintiens pour viser au lance-bombes, relâche pour tirer, {{b}} pour annuler",
+    "pEater": "prendre le robo-glouton visé, le poser ou en lâcher un nouveau",
+    "pMenu": "dans les fenêtres : la croix choisit, {{a}} valide, {{b}} revient en arrière",
+    "pNoPad": "Branche une manette et appuie sur n'importe quel bouton"
   }
 }

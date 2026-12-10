@@ -13,7 +13,9 @@
     "settings": "Ajustes",
     "restart": "Reiniciar",
     "toMenu": "Menú principal",
-    "hint": "Espacio o Esc: seguir · Tab: puntos y mejoras"
+    "hint": "Espacio o Esc: seguir · Tab: puntos y mejoras",
+    "hintPad": "{{start}} o {{back}}: seguir · {{view}}: puntos y mejoras",
+    "fullscreen": "Pantalla completa"
   },
   "hud": {
     "points": "{{points}} pts",
@@ -24,7 +26,8 @@
     "far2": "no muy lejos",
     "far3": "lejos",
     "far4": "muy lejos",
-    "lockHint": "Haz clic en el juego para controlarlo con el ratón"
+    "lockHint": "Haz clic en el juego para controlarlo con el ratón",
+    "soundBlocked": "🔇 Para activar el sonido, toca la pantalla, pulsa OK en el mando a distancia o cualquier tecla"
   },
   "btn": {
     "bomb": "Bomba",
@@ -58,7 +61,8 @@
     "superNotReady": "Aún no tienes el Cucharón Real. Rescata a {{n}} vecinos más",
     "superUsed": "¡Cucharón Real! Baba fuera, fuerzas recuperadas",
     "scoopFailed": "Saliste del círculo. El Cucharón Real se fue volando vacío.",
-    "eaterDrowned": "Un robotragón se hundió. Glu, glu…"
+    "eaterDrowned": "Un robotragón se hundió. Glu, glu…",
+    "superReadyPad": "👑 ¡Cucharón Real listo! {{btn}} para usarlo"
   },
   "backpack": {
     "title": "Puntos y mejoras",
@@ -114,13 +118,15 @@
   "settings": {
     "title": "Ajustes",
     "sens": "Sensibilidad del ratón",
-    "invertY": "Invertir eje Y del ratón",
+    "invertY": "Invertir eje Y",
     "camStart": "Altura de la cámara al empezar",
     "volume": "Volumen",
     "autoTurn": "Girar con el joystick",
     "headphones": "Sonido 3D (para auriculares)",
     "lang": "Idioma",
-    "back": "Volver"
+    "back": "Volver",
+    "padSens": "Sensibilidad del mando",
+    "vibration": "Vibración del mando"
   },
   "hint": {
     "noLadle": "Sin el Cucharón Real no puedes parar la ollita. Rescata a {{n}} vecinos más",
@@ -128,7 +134,9 @@
     "inZone": "👑 Limpia el círculo y pulsa Z: el cucharón tarda 4 segundos",
     "inZoneTouch": "👑 Limpia el círculo y toca la corona: el cucharón tarda 4 segundos",
     "scooping": "El Cucharón Real está vaciando la ollita. ¡No salgas del círculo!",
-    "swipe": "Desliza el dedo para girar"
+    "swipe": "Desliza el dedo para girar",
+    "pad": "Stick derecho: cámara · {{fire}}: fuego",
+    "inZonePad": "👑 Limpia el círculo y pulsa {{btn}}: el cucharón tarda 4 segundos"
   },
   "rotate": {
     "title": "Gira el teléfono",
@@ -179,8 +187,8 @@
   "controls": {
     "title": "Controles",
     "open": "🎮 Controles",
-    "desktop": "PC",
-    "touch": "Teléfono",
+    "desktop": "Teclado y ratón",
+    "touch": "Pantalla táctil",
     "gotIt": "¡Entendido, a jugar!",
     "back": "Volver",
     "gMove": "Movimiento",
@@ -217,6 +225,12 @@
     "tip3": "Guarda un cucharón para el final: se usa en el círculo dorado junto a la puerta de la casa de mamá.",
     "space": "Espacio",
     "lmb": "Izq.",
-    "rmbShort": "Der."
+    "rmbShort": "Der.",
+    "pad": "Mando",
+    "pLook": "girar y apuntar",
+    "pBomb": "mantén para apuntar el lanzabombas, suelta para disparar, {{b}} para cancelar",
+    "pEater": "recoger el robotragón al que apuntas, dejarlo o soltar uno nuevo",
+    "pMenu": "en las ventanas: la cruceta elige, {{a}} confirma, {{b}} vuelve",
+    "pNoPad": "Conecta un mando y pulsa cualquier botón"
   }
 }

@@ -13,7 +13,9 @@
     "settings": "Configurações",
     "restart": "Recomeçar",
     "toMenu": "Menu principal",
-    "hint": "Espaço ou Esc para continuar · Tab para pontos e melhorias"
+    "hint": "Espaço ou Esc para continuar · Tab para pontos e melhorias",
+    "hintPad": "{{start}} ou {{back}} para continuar · {{view}} para pontos e melhorias",
+    "fullscreen": "Tela cheia"
   },
   "hud": {
     "points": "{{points}} pts",
@@ -24,7 +26,8 @@
     "far2": "meio longe",
     "far3": "longe",
     "far4": "muito longe",
-    "lockHint": "Clique no jogo para controlar com o mouse"
+    "lockHint": "Clique no jogo para controlar com o mouse",
+    "soundBlocked": "🔇 Para ligar o som, toque na tela, aperte OK no controle remoto ou qualquer tecla"
   },
   "btn": {
     "bomb": "Bomba",
@@ -58,7 +61,8 @@
     "superNotReady": "Ainda sem Concha Real. Salve mais {{n}} moradores",
     "superUsed": "Concha Real! Gosma recolhida, forças recuperadas",
     "scoopFailed": "Você saiu do círculo. A Concha Real voou embora vazia.",
-    "eaterDrowned": "Um robô-comilão afundou. Glub, glub…"
+    "eaterDrowned": "Um robô-comilão afundou. Glub, glub…",
+    "superReadyPad": "👑 Concha Real pronta! Aperte {{btn}} para usar"
   },
   "backpack": {
     "title": "Pontos e melhorias",
@@ -114,13 +118,15 @@
   "settings": {
     "title": "Configurações",
     "sens": "Sensibilidade do mouse",
-    "invertY": "Inverter eixo Y do mouse",
+    "invertY": "Inverter eixo Y",
     "camStart": "Altura da câmera no início",
     "volume": "Volume",
     "autoTurn": "Virar com o analógico",
     "headphones": "Som 3D (para fones de ouvido)",
     "lang": "Idioma",
-    "back": "Voltar"
+    "back": "Voltar",
+    "padSens": "Sensibilidade do controle",
+    "vibration": "Vibração do controle"
   },
   "hint": {
     "noLadle": "Sem a Concha Real não dá para parar a panelinha. Salve mais {{n}} moradores",
@@ -128,7 +134,9 @@
     "inZone": "👑 Limpe o círculo e aperte Z: a concha leva 4 segundos",
     "inZoneTouch": "👑 Limpe o círculo e toque na coroa: a concha leva 4 segundos",
     "scooping": "A Concha Real está esvaziando a panelinha. Não saia do círculo!",
-    "swipe": "Deslize o dedo para virar"
+    "swipe": "Deslize o dedo para virar",
+    "pad": "Analógico direito: câmera · {{fire}}: fogo",
+    "inZonePad": "👑 Limpe o círculo e aperte {{btn}}: a concha leva 4 segundos"
   },
   "rotate": {
     "title": "Gire o celular",
@@ -179,8 +187,8 @@
   "controls": {
     "title": "Controles",
     "open": "🎮 Controles",
-    "desktop": "Computador",
-    "touch": "Celular",
+    "desktop": "Teclado e mouse",
+    "touch": "Touchscreen",
     "gotIt": "Entendi, vamos jogar!",
     "back": "Voltar",
     "gMove": "Movimento",
@@ -217,6 +225,12 @@
     "tip3": "Guarde uma concha para o final: ela é usada no círculo dourado junto à porta da casa da mamãe.",
     "space": "Espaço",
     "lmb": "Esq.",
-    "rmbShort": "Dir."
+    "rmbShort": "Dir.",
+    "pad": "Controle",
+    "pLook": "virar e mirar",
+    "pBomb": "segure para mirar o lança-granadas, solte para disparar, {{b}} para cancelar",
+    "pEater": "pegar o robô-comilão na mira, pôr no chão ou soltar um novo",
+    "pMenu": "nas janelas: o direcional escolhe, {{a}} confirma, {{b}} volta",
+    "pNoPad": "Conecte um controle e aperte qualquer botão nele"
   }
 }

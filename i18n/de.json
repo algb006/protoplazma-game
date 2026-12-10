@@ -13,7 +13,9 @@
     "settings": "Einstellungen",
     "restart": "Neu starten",
     "toMenu": "Hauptmenü",
-    "hint": "Leertaste oder Esc: weiter · Tab: Punkte und Upgrades"
+    "hint": "Leertaste oder Esc: weiter · Tab: Punkte und Upgrades",
+    "hintPad": "{{start}} oder {{back}}: weiter · {{view}}: Punkte und Upgrades",
+    "fullscreen": "Vollbild"
   },
   "hud": {
     "points": "{{points}} Pkt.",
@@ -24,7 +26,8 @@
     "far2": "nicht weit",
     "far3": "weit",
     "far4": "sehr weit",
-    "lockHint": "Klick ins Spiel, um mit der Maus zu steuern"
+    "lockHint": "Klick ins Spiel, um mit der Maus zu steuern",
+    "soundBlocked": "🔇 Für Ton: Tipp auf den Bildschirm, drück OK auf der Fernbedienung oder eine beliebige Taste"
   },
   "btn": {
     "bomb": "Bombe",
@@ -58,7 +61,8 @@
     "superNotReady": "Noch keine Königskelle. Rette noch {{n}} Bewohner",
     "superUsed": "Königskelle! Schleim weg, Kräfte wieder voll",
     "scoopFailed": "Du hast den Kreis verlassen. Die Königskelle ist leer davongeflogen.",
-    "eaterDrowned": "Ein Robo-Fresser ist versunken. Blubb, blubb …"
+    "eaterDrowned": "Ein Robo-Fresser ist versunken. Blubb, blubb …",
+    "superReadyPad": "👑 Königskelle bereit! {{btn}} zum Schöpfen"
   },
   "backpack": {
     "title": "Punkte und Upgrades",
@@ -114,13 +118,15 @@
   "settings": {
     "title": "Einstellungen",
     "sens": "Mausempfindlichkeit",
-    "invertY": "Y-Achse der Maus umkehren",
+    "invertY": "Y-Achse umkehren",
     "camStart": "Kamerahöhe zu Beginn",
     "volume": "Lautstärke",
     "autoTurn": "Mit dem Stick drehen",
     "headphones": "3D-Sound (für Kopfhörer)",
     "lang": "Sprache",
-    "back": "Zurück"
+    "back": "Zurück",
+    "padSens": "Gamepad-Empfindlichkeit",
+    "vibration": "Gamepad-Vibration"
   },
   "hint": {
     "noLadle": "Ohne Königskelle hältst du das Töpfchen nicht auf. Rette noch {{n}} Bewohner",
@@ -128,7 +134,9 @@
     "inZone": "👑 Mach den Kreis frei und drück Z: Die Kelle schöpft 4 Sekunden lang",
     "inZoneTouch": "👑 Mach den Kreis frei und tipp auf die Krone: Die Kelle schöpft 4 Sekunden lang",
     "scooping": "Die Königskelle schöpft das Töpfchen aus. Bleib im Kreis!",
-    "swipe": "Wisch mit dem Finger, um dich zu drehen"
+    "swipe": "Wisch mit dem Finger, um dich zu drehen",
+    "pad": "Rechter Stick: Kamera · {{fire}}: Feuer",
+    "inZonePad": "👑 Mach den Kreis frei und drück {{btn}}: Die Kelle schöpft 4 Sekunden lang"
   },
   "rotate": {
     "title": "Dreh dein Handy",
@@ -179,8 +187,8 @@
   "controls": {
     "title": "Steuerung",
     "open": "🎮 Steuerung",
-    "desktop": "Computer",
-    "touch": "Handy",
+    "desktop": "Tastatur & Maus",
+    "touch": "Touchscreen",
     "gotIt": "Alles klar, los!",
     "back": "Zurück",
     "gMove": "Bewegung",
@@ -217,6 +225,12 @@
     "tip3": "Heb eine Kelle fürs Finale auf: Die brauchst du im goldenen Kreis vor Mamas Haustür.",
     "space": "Leertaste",
     "lmb": "LMT",
-    "rmbShort": "RMT"
+    "rmbShort": "RMT",
+    "pad": "Gamepad",
+    "pLook": "drehen und zielen",
+    "pBomb": "halten: mit dem Bombenwerfer zielen, loslassen: feuern, {{b}}: abbrechen",
+    "pEater": "anvisierten Robo-Fresser aufheben, absetzen oder einen neuen losschicken",
+    "pMenu": "in Fenstern: Steuerkreuz wählt, {{a}} bestätigt, {{b}} geht zurück",
+    "pNoPad": "Schließ ein Gamepad an und drück eine beliebige Taste darauf"
   }
 }

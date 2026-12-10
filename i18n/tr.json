@@ -13,7 +13,9 @@
     "settings": "Ayarlar",
     "restart": "Yeniden başla",
     "toMenu": "Ana menü",
-    "hint": "Devam için Boşluk veya Esc · Puan ve geliştirmeler için Tab"
+    "hint": "Devam için Boşluk veya Esc · Puan ve geliştirmeler için Tab",
+    "hintPad": "Devam için {{start}} veya {{back}} · Puan ve geliştirmeler için {{view}}",
+    "fullscreen": "Tam ekran"
   },
   "hud": {
     "points": "{{points}} puan",
@@ -24,7 +26,8 @@
     "far2": "biraz uzak",
     "far3": "uzak",
     "far4": "çok uzak",
-    "lockHint": "Fareyle oynamak için oyuna tıkla"
+    "lockHint": "Fareyle oynamak için oyuna tıkla",
+    "soundBlocked": "🔇 Sesi açmak için ekrana dokun, kumandada OK'a ya da herhangi bir tuşa bas"
   },
   "btn": {
     "bomb": "Bomba",
@@ -58,7 +61,8 @@
     "superNotReady": "Henüz Kraliyet Kepçesi yok. {{n}} kasabalı daha kurtar",
     "superUsed": "Kraliyet Kepçesi! Balçık temizlendi, gücün yerine geldi",
     "scoopFailed": "Çemberden çıktın. Kraliyet Kepçesi boş uçup gitti.",
-    "eaterDrowned": "Bir robo-obur dibi boyladı. Glu glu…"
+    "eaterDrowned": "Bir robo-obur dibi boyladı. Glu glu…",
+    "superReadyPad": "👑 Kraliyet Kepçesi hazır! {{btn}} düğmesine bas, kepçele"
   },
   "backpack": {
     "title": "Puan ve geliştirmeler",
@@ -114,13 +118,15 @@
   "settings": {
     "title": "Ayarlar",
     "sens": "Fare hassasiyeti",
-    "invertY": "Fare Y eksenini ters çevir",
+    "invertY": "Y eksenini ters çevir",
     "camStart": "Başlangıçta kamera yüksekliği",
     "volume": "Ses düzeyi",
     "autoTurn": "Çubukla dön",
     "headphones": "3D ses (kulaklık için)",
     "lang": "Dil",
-    "back": "Geri"
+    "back": "Geri",
+    "padSens": "Oyun kolu hassasiyeti",
+    "vibration": "Oyun kolu titreşimi"
   },
   "hint": {
     "noLadle": "Kraliyet Kepçesi olmadan tencere durmaz. {{n}} kasabalı daha kurtar",
@@ -128,7 +134,9 @@
     "inZone": "👑 Çemberi temizle ve Z'ye bas: kepçe 4 saniye sürer",
     "inZoneTouch": "👑 Çemberi temizle ve taca dokun: kepçe 4 saniye sürer",
     "scooping": "Kraliyet Kepçesi tencereyi boşaltıyor. Çemberden çıkma!",
-    "swipe": "Dönmek için parmağını kaydır"
+    "swipe": "Dönmek için parmağını kaydır",
+    "pad": "Sağ çubuk: kamera · {{fire}}: ateş",
+    "inZonePad": "👑 Çemberi temizle ve {{btn}} düğmesine bas: kepçe 4 saniye sürer"
   },
   "rotate": {
     "title": "Telefonunu çevir",
@@ -179,8 +187,8 @@
   "controls": {
     "title": "Kontroller",
     "open": "🎮 Kontroller",
-    "desktop": "Bilgisayar",
-    "touch": "Telefon",
+    "desktop": "Klavye ve fare",
+    "touch": "Dokunmatik ekran",
     "gotIt": "Anladım, oynayalım!",
     "back": "Geri",
     "gMove": "Hareket",
@@ -217,6 +225,12 @@
     "tip3": "Bir kepçeyi finale sakla: onu annenin evinin kapısındaki altın çemberde kullanacaksın.",
     "space": "Boşluk",
     "lmb": "Sol",
-    "rmbShort": "Sağ"
+    "rmbShort": "Sağ",
+    "pad": "Oyun kolu",
+    "pLook": "dön ve nişan al",
+    "pBomb": "fırlatıcıyla nişan almak için basılı tut, ateşlemek için bırak, iptal için {{b}}",
+    "pEater": "nişan aldığın robo-oburu al, yere koy ya da yeni bir tane sal",
+    "pMenu": "pencerelerde: yön tuşları seçer, {{a}} onaylar, {{b}} geri döner",
+    "pNoPad": "Bir oyun kolu bağla ve üzerindeki herhangi bir düğmeye bas"
   }
 }

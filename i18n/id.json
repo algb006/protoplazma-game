@@ -13,7 +13,9 @@
     "settings": "Pengaturan",
     "restart": "Mulai ulang",
     "toMenu": "Menu utama",
-    "hint": "Spasi atau Esc untuk lanjut · Tab untuk poin dan upgrade"
+    "hint": "Spasi atau Esc untuk lanjut · Tab untuk poin dan upgrade",
+    "hintPad": "{{start}} atau {{back}} untuk lanjut · {{view}} untuk poin dan upgrade",
+    "fullscreen": "Layar penuh"
   },
   "hud": {
     "points": "{{points}} poin",
@@ -24,7 +26,8 @@
     "far2": "agak jauh",
     "far3": "jauh",
     "far4": "jauh sekali",
-    "lockHint": "Klik game untuk mengendalikan dengan mouse"
+    "lockHint": "Klik game untuk mengendalikan dengan mouse",
+    "soundBlocked": "🔇 Untuk menyalakan suara, ketuk layar, tekan OK di remote, atau tekan tombol apa saja"
   },
   "btn": {
     "bomb": "Bom",
@@ -57,7 +60,8 @@
     "superNotReady": "Centong Raja belum ada. Selamatkan {{n}} warga lagi",
     "superUsed": "Centong Raja! Lendir terkeruk, tenaga pulih",
     "scoopFailed": "Kamu keluar dari lingkaran. Centong Raja terbang pergi tanpa hasil.",
-    "eaterDrowned": "Robo-pelahap tenggelam. Blup, blup…"
+    "eaterDrowned": "Robo-pelahap tenggelam. Blup, blup…",
+    "superReadyPad": "👑 Centong Raja siap! Tekan {{btn}} untuk mengeruk"
   },
   "backpack": {
     "title": "Poin dan upgrade",
@@ -112,13 +116,15 @@
   "settings": {
     "title": "Pengaturan",
     "sens": "Sensitivitas mouse",
-    "invertY": "Balik sumbu Y mouse",
+    "invertY": "Balik sumbu Y",
     "camStart": "Tinggi kamera saat mulai",
     "volume": "Volume",
     "autoTurn": "Berputar dengan stik",
     "headphones": "Suara 3D (untuk headphone)",
     "lang": "Bahasa",
-    "back": "Kembali"
+    "back": "Kembali",
+    "padSens": "Sensitivitas gamepad",
+    "vibration": "Getaran gamepad"
   },
   "hint": {
     "noLadle": "Panci tak bisa dihentikan tanpa Centong Raja. Selamatkan {{n}} warga lagi",
@@ -126,7 +132,9 @@
     "inZone": "👑 Bersihkan lingkaran, lalu tekan Z: centong butuh 4 detik",
     "inZoneTouch": "👑 Bersihkan lingkaran, lalu ketuk mahkota: centong butuh 4 detik",
     "scooping": "Centong Raja sedang mengeruk panci. Jangan keluar dari lingkaran!",
-    "swipe": "Geser jari untuk berputar"
+    "swipe": "Geser jari untuk berputar",
+    "pad": "Stik kanan: kamera · {{fire}}: tembak",
+    "inZonePad": "👑 Bersihkan lingkaran, lalu tekan {{btn}}: centong butuh 4 detik"
   },
   "rotate": {
     "title": "Putar ponselmu",
@@ -177,8 +185,8 @@
   "controls": {
     "title": "Kontrol",
     "open": "🎮 Kontrol",
-    "desktop": "Komputer",
-    "touch": "Ponsel",
+    "desktop": "Keyboard & mouse",
+    "touch": "Layar sentuh",
     "gotIt": "Oke, ayo main!",
     "back": "Kembali",
     "gMove": "Gerakan",
@@ -215,6 +223,12 @@
     "tip3": "Simpan satu centong untuk babak akhir: centong itu dipakai di lingkaran emas di depan pintu rumah Ibu.",
     "space": "Spasi",
     "lmb": "Kiri",
-    "rmbShort": "Kanan"
+    "rmbShort": "Kanan",
+    "pad": "Gamepad",
+    "pLook": "berputar dan membidik",
+    "pBomb": "tahan untuk membidik dengan peluncur, lepas untuk menembak, {{b}} untuk batal",
+    "pEater": "angkat robo-pelahap yang dibidik, taruh, atau lepaskan yang baru",
+    "pMenu": "di jendela: D-pad memilih, {{a}} mengonfirmasi, {{b}} kembali",
+    "pNoPad": "Sambungkan gamepad, lalu tekan tombol apa saja"
   }
 }

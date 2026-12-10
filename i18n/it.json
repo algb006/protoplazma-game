@@ -13,7 +13,9 @@
     "settings": "Impostazioni",
     "restart": "Ricomincia",
     "toMenu": "Menu principale",
-    "hint": "Spazio o Esc: riprendi · Tab: punti e potenziamenti"
+    "hint": "Spazio o Esc: riprendi · Tab: punti e potenziamenti",
+    "hintPad": "{{start}} o {{back}}: riprendi · {{view}}: punti e potenziamenti",
+    "fullscreen": "Schermo intero"
   },
   "hud": {
     "points": "{{points}} pt",
@@ -24,7 +26,8 @@
     "far2": "non lontano",
     "far3": "lontano",
     "far4": "molto lontano",
-    "lockHint": "Fai clic sul gioco per controllarlo col mouse"
+    "lockHint": "Fai clic sul gioco per controllarlo col mouse",
+    "soundBlocked": "🔇 Per attivare l'audio tocca lo schermo, premi OK sul telecomando o un tasto qualsiasi"
   },
   "btn": {
     "bomb": "Bomba",
@@ -58,7 +61,8 @@
     "superNotReady": "Ancora niente Mestolo Reale. Salva altri {{n}} abitanti",
     "superUsed": "Mestolo Reale! Melma raccolta, forze recuperate",
     "scoopFailed": "Sei uscita dal cerchio. Il Mestolo Reale è volato via vuoto.",
-    "eaterDrowned": "Un robo-mangione è affondato. Glu glu…"
+    "eaterDrowned": "Un robo-mangione è affondato. Glu glu…",
+    "superReadyPad": "👑 Mestolo Reale pronto! {{btn}} per usarlo"
   },
   "backpack": {
     "title": "Punti e potenziamenti",
@@ -114,13 +118,15 @@
   "settings": {
     "title": "Impostazioni",
     "sens": "Sensibilità del mouse",
-    "invertY": "Inverti asse Y del mouse",
+    "invertY": "Inverti asse Y",
     "camStart": "Altezza della telecamera all'inizio",
     "volume": "Volume",
     "autoTurn": "Gira con lo stick",
     "headphones": "Audio 3D (per cuffie)",
     "lang": "Lingua",
-    "back": "Indietro"
+    "back": "Indietro",
+    "padSens": "Sensibilità del gamepad",
+    "vibration": "Vibrazione del gamepad"
   },
   "hint": {
     "noLadle": "Senza il Mestolo Reale non puoi fermare il pentolino. Salva altri {{n}} abitanti",
@@ -128,7 +134,9 @@
     "inZone": "👑 Ripulisci il cerchio e premi Z: il mestolo ci mette 4 secondi",
     "inZoneTouch": "👑 Ripulisci il cerchio e tocca la corona: il mestolo ci mette 4 secondi",
     "scooping": "Il Mestolo Reale sta svuotando il pentolino. Resta nel cerchio!",
-    "swipe": "Trascina il dito per girarti"
+    "swipe": "Trascina il dito per girarti",
+    "pad": "Stick destro: telecamera · {{fire}}: fuoco",
+    "inZonePad": "👑 Ripulisci il cerchio e premi {{btn}}: il mestolo ci mette 4 secondi"
   },
   "rotate": {
     "title": "Gira il telefono",
@@ -179,8 +187,8 @@
   "controls": {
     "title": "Comandi",
     "open": "🎮 Comandi",
-    "desktop": "Computer",
-    "touch": "Telefono",
+    "desktop": "Tastiera e mouse",
+    "touch": "Touchscreen",
     "gotIt": "Capito, si gioca!",
     "back": "Indietro",
     "gMove": "Movimento",
@@ -217,6 +225,12 @@
     "tip3": "Tieni un mestolo per il finale: si usa nel cerchio d'oro davanti alla porta della casa della mamma.",
     "space": "Spazio",
     "lmb": "Sx",
-    "rmbShort": "Dx"
+    "rmbShort": "Dx",
+    "pad": "Gamepad",
+    "pLook": "gira e mira",
+    "pBomb": "tieni premuto per mirare col lanciabombe, rilascia per sparare, {{b}} per annullare",
+    "pEater": "prendi il robo-mangione che hai nel mirino, mettilo giù o sguinzagliane uno nuovo",
+    "pMenu": "nelle finestre: la croce direzionale sceglie, {{a}} conferma, {{b}} torna indietro",
+    "pNoPad": "Collega un gamepad e premi un pulsante qualsiasi"
   }
 }
