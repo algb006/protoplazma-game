@@ -56,7 +56,8 @@
     "superReady": "👑 ¡Cucharón Real listo! Z para usarlo",
     "superReadyTouch": "👑 ¡Cucharón Real listo! Toca la corona",
     "superNotReady": "Aún no tienes el Cucharón Real. Rescata a {{n}} vecinos más",
-    "superUsed": "¡Cucharón Real! Baba fuera, fuerzas recuperadas"
+    "superUsed": "¡Cucharón Real! Baba fuera, fuerzas recuperadas",
+    "scoopFailed": "Saliste del círculo. El Cucharón Real se fue volando vacío."
   },
   "backpack": {
     "title": "Puntos y mejoras",
@@ -122,8 +123,9 @@
   "hint": {
     "noLadle": "Sin el Cucharón Real no puedes parar la ollita. Rescata a {{n}} vecinos más",
     "toZone": "Ponte en el círculo dorado delante de la puerta",
-    "inZone": "👑 ¡Z para vaciar la ollita!",
-    "inZoneTouch": "👑 ¡Toca la corona para vaciar la ollita!"
+    "inZone": "👑 Limpia el círculo y pulsa Z: el cucharón tarda 4 segundos",
+    "inZoneTouch": "👑 Limpia el círculo y toca la corona: el cucharón tarda 4 segundos",
+    "scooping": "El Cucharón Real está vaciando la ollita. ¡No salgas del círculo!"
   },
   "rotate": {
     "title": "Gira el teléfono",
@@ -133,9 +135,9 @@
     "easy": "Fácil",
     "medium": "Normal",
     "hard": "Difícil",
-    "easyNote": "La baba crece más despacio y hace menos daño, un cucharón cada 10 vecinos. Ideal para empezar.",
-    "mediumNote": "El juego normal: un cucharón cada 12 vecinos. Guarda uno para el final.",
-    "hardNote": "Una carrera: las afueras se hunden antes del minuto 5, la baba es más mala y hay un cucharón cada 15 vecinos.",
+    "easyNote": "La baba crece más despacio y hace menos daño, un cucharón cada 18 vecinos. Ideal para empezar.",
+    "mediumNote": "El juego normal: un cucharón cada 25 vecinos. Guarda uno para el final.",
+    "hardNote": "Una carrera: las afueras se hunden antes del minuto 5, la baba es más mala y hay un cucharón cada 35 vecinos.",
     "label": "Dificultad: {{level}}"
   },
   "records": {

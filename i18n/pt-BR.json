@@ -56,7 +56,8 @@
     "superReady": "👑 Concha Real pronta! Aperte Z para usar",
     "superReadyTouch": "👑 Concha Real pronta! Toque na coroa",
     "superNotReady": "Ainda sem Concha Real. Salve mais {{n}} moradores",
-    "superUsed": "Concha Real! Gosma recolhida, forças recuperadas"
+    "superUsed": "Concha Real! Gosma recolhida, forças recuperadas",
+    "scoopFailed": "Você saiu do círculo. A Concha Real voou embora vazia."
   },
   "backpack": {
     "title": "Pontos e melhorias",
@@ -122,8 +123,9 @@
   "hint": {
     "noLadle": "Sem a Concha Real não dá para parar a panelinha. Salve mais {{n}} moradores",
     "toZone": "Entre no círculo dourado em frente à porta",
-    "inZone": "👑 Z para esvaziar a panelinha!",
-    "inZoneTouch": "👑 Toque na coroa para esvaziar a panelinha!"
+    "inZone": "👑 Limpe o círculo e aperte Z: a concha leva 4 segundos",
+    "inZoneTouch": "👑 Limpe o círculo e toque na coroa: a concha leva 4 segundos",
+    "scooping": "A Concha Real está esvaziando a panelinha. Não saia do círculo!"
   },
   "rotate": {
     "title": "Gire o celular",
@@ -133,9 +135,9 @@
     "easy": "Fácil",
     "medium": "Médio",
     "hard": "Difícil",
-    "easyNote": "A gosma cresce mais devagar e machuca menos, uma concha a cada 10 moradores. Bom para começar.",
-    "mediumNote": "O jogo normal: uma concha a cada 12 moradores. Guarde uma para o final.",
-    "hardNote": "Corrida contra o tempo: a periferia afunda até o 5º minuto, a gosma é mais brava, uma concha a cada 15 moradores.",
+    "easyNote": "A gosma cresce mais devagar e machuca menos, uma concha a cada 18 moradores. Bom para começar.",
+    "mediumNote": "O jogo normal: uma concha a cada 25 moradores. Guarde uma para o final.",
+    "hardNote": "Corrida contra o tempo: a periferia afunda até o 5º minuto, a gosma é mais brava, uma concha a cada 35 moradores.",
     "label": "Dificuldade: {{level}}"
   },
   "records": {

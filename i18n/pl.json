@@ -58,7 +58,8 @@
     "superReady": "👑 Królewska Chochla gotowa! Z: zgarnij",
     "superReadyTouch": "👑 Królewska Chochla gotowa! Stuknij koronę",
     "superNotReady": "Brak Królewskiej Chochli. Uratuj jeszcze mieszkańców: {{n}}",
-    "superUsed": "Królewska Chochla! Maź zgarnięta, siły wróciły"
+    "superUsed": "Królewska Chochla! Maź zgarnięta, siły wróciły",
+    "scoopFailed": "Wyszłaś z kręgu. Królewska Chochla odleciała pusta."
   },
   "backpack": {
     "title": "Punkty i ulepszenia",
@@ -126,8 +127,9 @@
   "hint": {
     "noLadle": "Bez Królewskiej Chochli garnuszka nie wyłączysz. Uratuj jeszcze mieszkańców: {{n}}",
     "toZone": "Wejdź do złotego kręgu przed drzwiami",
-    "inZone": "👑 Z: zgarnij garnuszek!",
-    "inZoneTouch": "👑 Stuknij koronę i zgarnij garnuszek!"
+    "inZone": "👑 Oczyść krąg i wciśnij Z: chochla zgarnia przez 4 sekundy",
+    "inZoneTouch": "👑 Oczyść krąg i dotknij korony: chochla zgarnia przez 4 sekundy",
+    "scooping": "Królewska Chochla zgarnia garnuszek. Nie wychodź z kręgu!"
   },
   "rotate": {
     "title": "Obróć telefon",
@@ -137,9 +139,9 @@
     "easy": "Łatwy",
     "medium": "Średni",
     "hard": "Trudny",
-    "easyNote": "Maź rośnie wolniej i mniej rani, chochla za 10 mieszkańców. Dobre na początek.",
-    "mediumNote": "Zwykła gra: chochla za 12 mieszkańców. Jedną zachowaj na finał.",
-    "hardNote": "Wyścig z czasem: skraj miasta tonie do 5. minuty, maź jest wredniejsza, chochla za 15 mieszkańców.",
+    "easyNote": "Maź rośnie wolniej i mniej rani, chochla za 18 mieszkańców. Dobre na początek.",
+    "mediumNote": "Zwykła gra: chochla za 25 mieszkańców. Jedną zachowaj na finał.",
+    "hardNote": "Wyścig z czasem: skraj miasta tonie do 5. minuty, maź jest wredniejsza, chochla za 35 mieszkańców.",
     "label": "Poziom trudności: {{level}}"
   },
   "records": {

@@ -56,7 +56,8 @@
     "superReady": "👑 Königskelle bereit! Z zum Schöpfen",
     "superReadyTouch": "👑 Königskelle bereit! Tipp auf die Krone",
     "superNotReady": "Noch keine Königskelle. Rette noch {{n}} Bewohner",
-    "superUsed": "Königskelle! Schleim weg, Kräfte wieder voll"
+    "superUsed": "Königskelle! Schleim weg, Kräfte wieder voll",
+    "scoopFailed": "Du hast den Kreis verlassen. Die Königskelle ist leer davongeflogen."
   },
   "backpack": {
     "title": "Punkte und Upgrades",
@@ -122,8 +123,9 @@
   "hint": {
     "noLadle": "Ohne Königskelle hältst du das Töpfchen nicht auf. Rette noch {{n}} Bewohner",
     "toZone": "Stell dich in den goldenen Kreis vor der Tür",
-    "inZone": "👑 Z: Töpfchen ausschöpfen!",
-    "inZoneTouch": "👑 Tipp auf die Krone und schöpf das Töpfchen aus!"
+    "inZone": "👑 Mach den Kreis frei und drück Z: Die Kelle schöpft 4 Sekunden lang",
+    "inZoneTouch": "👑 Mach den Kreis frei und tipp auf die Krone: Die Kelle schöpft 4 Sekunden lang",
+    "scooping": "Die Königskelle schöpft das Töpfchen aus. Bleib im Kreis!"
   },
   "rotate": {
     "title": "Dreh dein Handy",
@@ -133,9 +135,9 @@
     "easy": "Leicht",
     "medium": "Mittel",
     "hard": "Schwer",
-    "easyNote": "Der Schleim wächst langsamer und tut weniger weh, eine Kelle für je 10 Bewohner. Gut zum Reinschnuppern.",
-    "mediumNote": "Das normale Spiel: eine Kelle für je 12 Bewohner. Heb eine fürs Finale auf.",
-    "hardNote": "Ein Wettlauf: Der Stadtrand versinkt bis Minute 5, der Schleim ist fieser, eine Kelle für je 15 Bewohner.",
+    "easyNote": "Der Schleim wächst langsamer und tut weniger weh, eine Kelle für je 18 Bewohner. Gut zum Reinschnuppern.",
+    "mediumNote": "Das normale Spiel: eine Kelle für je 25 Bewohner. Heb eine fürs Finale auf.",
+    "hardNote": "Ein Wettlauf: Der Stadtrand versinkt bis Minute 5, der Schleim ist fieser, eine Kelle für je 35 Bewohner.",
     "label": "Schwierigkeit: {{level}}"
   },
   "records": {

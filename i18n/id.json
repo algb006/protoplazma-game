@@ -55,7 +55,8 @@
     "superReady": "👑 Centong Raja siap! Tekan Z untuk mengeruk",
     "superReadyTouch": "👑 Centong Raja siap! Ketuk mahkotanya",
     "superNotReady": "Centong Raja belum ada. Selamatkan {{n}} warga lagi",
-    "superUsed": "Centong Raja! Lendir terkeruk, tenaga pulih"
+    "superUsed": "Centong Raja! Lendir terkeruk, tenaga pulih",
+    "scoopFailed": "Kamu keluar dari lingkaran. Centong Raja terbang pergi tanpa hasil."
   },
   "backpack": {
     "title": "Poin dan upgrade",
@@ -120,8 +121,9 @@
   "hint": {
     "noLadle": "Panci tak bisa dihentikan tanpa Centong Raja. Selamatkan {{n}} warga lagi",
     "toZone": "Masuk ke lingkaran emas di depan pintu",
-    "inZone": "👑 Z untuk mengeruk panci!",
-    "inZoneTouch": "👑 Ketuk mahkota untuk mengeruk panci!"
+    "inZone": "👑 Bersihkan lingkaran, lalu tekan Z: centong butuh 4 detik",
+    "inZoneTouch": "👑 Bersihkan lingkaran, lalu ketuk mahkota: centong butuh 4 detik",
+    "scooping": "Centong Raja sedang mengeruk panci. Jangan keluar dari lingkaran!"
   },
   "rotate": {
     "title": "Putar ponselmu",
@@ -131,9 +133,9 @@
     "easy": "Mudah",
     "medium": "Sedang",
     "hard": "Sulit",
-    "easyNote": "Lendir tumbuh lebih lambat dan tidak terlalu ganas, satu centong tiap 10 warga. Cocok untuk pemula.",
-    "mediumNote": "Permainan biasa: satu centong tiap 12 warga. Simpan satu untuk babak akhir.",
-    "hardNote": "Adu cepat: pinggir kota tenggelam di menit ke-5, lendirnya lebih ganas, satu centong tiap 15 warga.",
+    "easyNote": "Lendir tumbuh lebih lambat dan tidak terlalu ganas, satu centong tiap 18 warga. Cocok untuk pemula.",
+    "mediumNote": "Permainan biasa: satu centong tiap 25 warga. Simpan satu untuk babak akhir.",
+    "hardNote": "Adu cepat: pinggir kota tenggelam di menit ke-5, lendirnya lebih ganas, satu centong tiap 35 warga.",
     "label": "Kesulitan: {{level}}"
   },
   "records": {

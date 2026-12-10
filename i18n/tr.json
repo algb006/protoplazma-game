@@ -56,7 +56,8 @@
     "superReady": "👑 Kraliyet Kepçesi hazır! Z'ye bas, kepçele",
     "superReadyTouch": "👑 Kraliyet Kepçesi hazır! Taca dokun",
     "superNotReady": "Henüz Kraliyet Kepçesi yok. {{n}} kasabalı daha kurtar",
-    "superUsed": "Kraliyet Kepçesi! Balçık temizlendi, gücün yerine geldi"
+    "superUsed": "Kraliyet Kepçesi! Balçık temizlendi, gücün yerine geldi",
+    "scoopFailed": "Çemberden çıktın. Kraliyet Kepçesi boş uçup gitti."
   },
   "backpack": {
     "title": "Puan ve geliştirmeler",
@@ -122,8 +123,9 @@
   "hint": {
     "noLadle": "Kraliyet Kepçesi olmadan tencere durmaz. {{n}} kasabalı daha kurtar",
     "toZone": "Kapının önündeki altın çembere gir",
-    "inZone": "👑 Tencereyi boşaltmak için Z!",
-    "inZoneTouch": "👑 Tencereyi boşaltmak için taca dokun!"
+    "inZone": "👑 Çemberi temizle ve Z'ye bas: kepçe 4 saniye sürer",
+    "inZoneTouch": "👑 Çemberi temizle ve taca dokun: kepçe 4 saniye sürer",
+    "scooping": "Kraliyet Kepçesi tencereyi boşaltıyor. Çemberden çıkma!"
   },
   "rotate": {
     "title": "Telefonunu çevir",
@@ -133,9 +135,9 @@
     "easy": "Kolay",
     "medium": "Orta",
     "hard": "Zor",
-    "easyNote": "Balçık daha yavaş büyür ve daha az acıtır, her 10 kasabalıya bir kepçe. İlk deneme için birebir.",
-    "mediumNote": "Normal oyun: her 12 kasabalıya bir kepçe. Birini finale sakla.",
-    "hardNote": "Zamana karşı yarış: kasabanın kenarı 5. dakikada batar, balçık daha huysuz, her 15 kasabalıya bir kepçe.",
+    "easyNote": "Balçık daha yavaş büyür ve daha az acıtır, her 18 kasabalıya bir kepçe. İlk deneme için birebir.",
+    "mediumNote": "Normal oyun: her 25 kasabalıya bir kepçe. Birini finale sakla.",
+    "hardNote": "Zamana karşı yarış: kasabanın kenarı 5. dakikada batar, balçık daha huysuz, her 35 kasabalıya bir kepçe.",
     "label": "Zorluk: {{level}}"
   },
   "records": {

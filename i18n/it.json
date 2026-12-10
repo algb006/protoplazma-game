@@ -56,7 +56,8 @@
     "superReady": "👑 Mestolo Reale pronto! Z per usarlo",
     "superReadyTouch": "👑 Mestolo Reale pronto! Tocca la corona",
     "superNotReady": "Ancora niente Mestolo Reale. Salva altri {{n}} abitanti",
-    "superUsed": "Mestolo Reale! Melma raccolta, forze recuperate"
+    "superUsed": "Mestolo Reale! Melma raccolta, forze recuperate",
+    "scoopFailed": "Sei uscita dal cerchio. Il Mestolo Reale è volato via vuoto."
   },
   "backpack": {
     "title": "Punti e potenziamenti",
@@ -122,8 +123,9 @@
   "hint": {
     "noLadle": "Senza il Mestolo Reale non puoi fermare il pentolino. Salva altri {{n}} abitanti",
     "toZone": "Mettiti nel cerchio d'oro davanti alla porta",
-    "inZone": "👑 Z per svuotare il pentolino!",
-    "inZoneTouch": "👑 Tocca la corona per svuotare il pentolino!"
+    "inZone": "👑 Ripulisci il cerchio e premi Z: il mestolo ci mette 4 secondi",
+    "inZoneTouch": "👑 Ripulisci il cerchio e tocca la corona: il mestolo ci mette 4 secondi",
+    "scooping": "Il Mestolo Reale sta svuotando il pentolino. Resta nel cerchio!"
   },
   "rotate": {
     "title": "Gira il telefono",
@@ -133,9 +135,9 @@
     "easy": "Facile",
     "medium": "Medio",
     "hard": "Difficile",
-    "easyNote": "La melma cresce più lentamente e fa meno male, un mestolo ogni 10 abitanti. Ideale per iniziare.",
-    "mediumNote": "La partita normale: un mestolo ogni 12 abitanti. Tienine uno per il finale.",
-    "hardNote": "Una corsa contro il tempo: la periferia è sommersa entro il 5° minuto, la melma è più cattiva, un mestolo ogni 15 abitanti.",
+    "easyNote": "La melma cresce più lentamente e fa meno male, un mestolo ogni 18 abitanti. Ideale per iniziare.",
+    "mediumNote": "La partita normale: un mestolo ogni 25 abitanti. Tienine uno per il finale.",
+    "hardNote": "Una corsa contro il tempo: la periferia è sommersa entro il 5° minuto, la melma è più cattiva, un mestolo ogni 35 abitanti.",
     "label": "Difficoltà: {{level}}"
   },
   "records": {
