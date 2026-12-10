@@ -116,6 +116,7 @@
     "invertY": "Inverti asse Y del mouse",
     "camStart": "Altezza della telecamera all'inizio",
     "volume": "Volume",
+    "autoTurn": "Gira con lo stick",
     "headphones": "Audio 3D (per cuffie)",
     "lang": "Lingua",
     "back": "Indietro"
@@ -125,7 +126,8 @@
     "toZone": "Mettiti nel cerchio d'oro davanti alla porta",
     "inZone": "👑 Ripulisci il cerchio e premi Z: il mestolo ci mette 4 secondi",
     "inZoneTouch": "👑 Ripulisci il cerchio e tocca la corona: il mestolo ci mette 4 secondi",
-    "scooping": "Il Mestolo Reale sta svuotando il pentolino. Resta nel cerchio!"
+    "scooping": "Il Mestolo Reale sta svuotando il pentolino. Resta nel cerchio!",
+    "swipe": "Trascina il dito per girarti"
   },
   "rotate": {
     "title": "Gira il telefono",
@@ -200,7 +202,7 @@
     "eaterTake": "prendi un robo-mangione",
     "tab": "punti e potenziamenti",
     "pause": "pausa e impostazioni",
-    "tStick": "Pollice sinistro sullo stick: cammina",
+    "tStick": "Pollice sinistro sullo stick: cammina e girati",
     "tLook": "Scorri col pollice destro per girare e mirare. Pizzica con due dita per avvicinare / allontanare la telecamera",
     "tFire": "tieni premuto: lanciafiamme",
     "tBomb": "tieni premuto per mirare, rilascia per sparare, rilascia su ✖ per annullare",

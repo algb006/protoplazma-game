@@ -114,6 +114,7 @@
     "invertY": "Balik sumbu Y mouse",
     "camStart": "Tinggi kamera saat mulai",
     "volume": "Volume",
+    "autoTurn": "Berputar dengan stik",
     "headphones": "Suara 3D (untuk headphone)",
     "lang": "Bahasa",
     "back": "Kembali"
@@ -123,7 +124,8 @@
     "toZone": "Masuk ke lingkaran emas di depan pintu",
     "inZone": "👑 Bersihkan lingkaran, lalu tekan Z: centong butuh 4 detik",
     "inZoneTouch": "👑 Bersihkan lingkaran, lalu ketuk mahkota: centong butuh 4 detik",
-    "scooping": "Centong Raja sedang mengeruk panci. Jangan keluar dari lingkaran!"
+    "scooping": "Centong Raja sedang mengeruk panci. Jangan keluar dari lingkaran!",
+    "swipe": "Geser jari untuk berputar"
   },
   "rotate": {
     "title": "Putar ponselmu",
@@ -198,7 +200,7 @@
     "eaterTake": "angkat robo-pelahap",
     "tab": "poin dan upgrade",
     "pause": "jeda dan pengaturan",
-    "tStick": "Jempol kiri jadi stik: jalan",
+    "tStick": "Jempol kiri jadi stik: jalan dan berputar",
     "tLook": "Geser jempol kanan untuk berputar dan membidik. Cubit dengan dua jari: kamera mendekat / menjauh",
     "tFire": "tahan untuk pelontar api",
     "tBomb": "tahan untuk membidik, lepas untuk menembak, lepas di ✖ untuk batal",

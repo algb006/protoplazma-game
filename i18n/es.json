@@ -116,6 +116,7 @@
     "invertY": "Invertir eje Y del ratón",
     "camStart": "Altura de la cámara al empezar",
     "volume": "Volumen",
+    "autoTurn": "Girar con el joystick",
     "headphones": "Sonido 3D (para auriculares)",
     "lang": "Idioma",
     "back": "Volver"
@@ -125,7 +126,8 @@
     "toZone": "Ponte en el círculo dorado delante de la puerta",
     "inZone": "👑 Limpia el círculo y pulsa Z: el cucharón tarda 4 segundos",
     "inZoneTouch": "👑 Limpia el círculo y toca la corona: el cucharón tarda 4 segundos",
-    "scooping": "El Cucharón Real está vaciando la ollita. ¡No salgas del círculo!"
+    "scooping": "El Cucharón Real está vaciando la ollita. ¡No salgas del círculo!",
+    "swipe": "Desliza el dedo para girar"
   },
   "rotate": {
     "title": "Gira el teléfono",
@@ -200,7 +202,7 @@
     "eaterTake": "recoger un robotragón",
     "tab": "puntos y mejoras",
     "pause": "pausa y ajustes",
-    "tStick": "Pulgar izquierdo como joystick: caminar",
+    "tStick": "Pulgar izquierdo como joystick: caminar y girar",
     "tLook": "Desliza el pulgar derecho para girar y apuntar. Pellizca con dos dedos para acercar o alejar la cámara",
     "tFire": "mantén: lanzallamas",
     "tBomb": "mantén para apuntar, suelta para disparar; suelta sobre ✖ para cancelar",

@@ -116,6 +116,7 @@
     "invertY": "Y-Achse der Maus umkehren",
     "camStart": "Kamerahöhe zu Beginn",
     "volume": "Lautstärke",
+    "autoTurn": "Mit dem Stick drehen",
     "headphones": "3D-Sound (für Kopfhörer)",
     "lang": "Sprache",
     "back": "Zurück"
@@ -125,7 +126,8 @@
     "toZone": "Stell dich in den goldenen Kreis vor der Tür",
     "inZone": "👑 Mach den Kreis frei und drück Z: Die Kelle schöpft 4 Sekunden lang",
     "inZoneTouch": "👑 Mach den Kreis frei und tipp auf die Krone: Die Kelle schöpft 4 Sekunden lang",
-    "scooping": "Die Königskelle schöpft das Töpfchen aus. Bleib im Kreis!"
+    "scooping": "Die Königskelle schöpft das Töpfchen aus. Bleib im Kreis!",
+    "swipe": "Wisch mit dem Finger, um dich zu drehen"
   },
   "rotate": {
     "title": "Dreh dein Handy",
@@ -200,7 +202,7 @@
     "eaterTake": "Robo-Fresser aufheben",
     "tab": "Punkte und Upgrades",
     "pause": "Pause und Einstellungen",
-    "tStick": "Linker Daumen als Stick: laufen",
+    "tStick": "Linker Daumen als Stick: laufen und drehen",
     "tLook": "Mit dem rechten Daumen wischen: drehen und zielen. Mit zwei Fingern zoomen: Kamera näher / weiter weg",
     "tFire": "halten: Flammenwerfer",
     "tBomb": "halten: zielen, loslassen: feuern, auf ✖ ziehen: abbrechen",

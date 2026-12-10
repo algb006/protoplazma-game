@@ -116,6 +116,7 @@
     "invertY": "Fare Y eksenini ters çevir",
     "camStart": "Başlangıçta kamera yüksekliği",
     "volume": "Ses düzeyi",
+    "autoTurn": "Çubukla dön",
     "headphones": "3D ses (kulaklık için)",
     "lang": "Dil",
     "back": "Geri"
@@ -125,7 +126,8 @@
     "toZone": "Kapının önündeki altın çembere gir",
     "inZone": "👑 Çemberi temizle ve Z'ye bas: kepçe 4 saniye sürer",
     "inZoneTouch": "👑 Çemberi temizle ve taca dokun: kepçe 4 saniye sürer",
-    "scooping": "Kraliyet Kepçesi tencereyi boşaltıyor. Çemberden çıkma!"
+    "scooping": "Kraliyet Kepçesi tencereyi boşaltıyor. Çemberden çıkma!",
+    "swipe": "Dönmek için parmağını kaydır"
   },
   "rotate": {
     "title": "Telefonunu çevir",
@@ -200,7 +202,7 @@
     "eaterTake": "robo-oburu al",
     "tab": "puan ve geliştirmeler",
     "pause": "duraklatma ve ayarlar",
-    "tStick": "Sol başparmak analog çubuk: yürü",
+    "tStick": "Sol başparmak analog çubuk: yürü ve dön",
     "tLook": "Dönmek ve nişan almak için sağ başparmağını kaydır. İki parmakla sıkıştır: kamerayı yaklaştır / uzaklaştır",
     "tFire": "alev makinesi için basılı tut",
     "tBomb": "basılı tut ve nişan al, bırak ve ateşle; iptal için ✖ üstünde bırak",

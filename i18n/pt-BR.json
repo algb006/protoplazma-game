@@ -116,6 +116,7 @@
     "invertY": "Inverter eixo Y do mouse",
     "camStart": "Altura da câmera no início",
     "volume": "Volume",
+    "autoTurn": "Virar com o analógico",
     "headphones": "Som 3D (para fones de ouvido)",
     "lang": "Idioma",
     "back": "Voltar"
@@ -125,7 +126,8 @@
     "toZone": "Entre no círculo dourado em frente à porta",
     "inZone": "👑 Limpe o círculo e aperte Z: a concha leva 4 segundos",
     "inZoneTouch": "👑 Limpe o círculo e toque na coroa: a concha leva 4 segundos",
-    "scooping": "A Concha Real está esvaziando a panelinha. Não saia do círculo!"
+    "scooping": "A Concha Real está esvaziando a panelinha. Não saia do círculo!",
+    "swipe": "Deslize o dedo para virar"
   },
   "rotate": {
     "title": "Gire o celular",
@@ -200,7 +202,7 @@
     "eaterTake": "pegar um robô-comilão",
     "tab": "pontos e melhorias",
     "pause": "pausa e configurações",
-    "tStick": "Polegar esquerdo vira analógico: andar",
+    "tStick": "Polegar esquerdo é o analógico: andar e virar",
     "tLook": "Deslize o polegar direito para virar e mirar. Pinça com dois dedos: câmera mais perto / mais longe",
     "tFire": "segure para usar o lança-chamas",
     "tBomb": "segure para mirar, solte para disparar, solte no ✖ para cancelar",

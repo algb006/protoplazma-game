@@ -120,6 +120,7 @@
     "invertY": "Odwróć oś Y myszy",
     "camStart": "Wysokość kamery na starcie",
     "volume": "Głośność",
+    "autoTurn": "Obrót gałką",
     "headphones": "Dźwięk 3D (do słuchawek)",
     "lang": "Język",
     "back": "Wstecz"
@@ -129,7 +130,8 @@
     "toZone": "Wejdź do złotego kręgu przed drzwiami",
     "inZone": "👑 Oczyść krąg i wciśnij Z: chochla zgarnia przez 4 sekundy",
     "inZoneTouch": "👑 Oczyść krąg i dotknij korony: chochla zgarnia przez 4 sekundy",
-    "scooping": "Królewska Chochla zgarnia garnuszek. Nie wychodź z kręgu!"
+    "scooping": "Królewska Chochla zgarnia garnuszek. Nie wychodź z kręgu!",
+    "swipe": "Przesuń palcem, żeby się obrócić"
   },
   "rotate": {
     "title": "Obróć telefon",
@@ -204,7 +206,7 @@
     "eaterTake": "podnieś robożarłoka",
     "tab": "punkty i ulepszenia",
     "pause": "pauza i ustawienia",
-    "tStick": "Lewy kciuk to gałka: chodzenie",
+    "tStick": "Lewy kciuk to gałka: chodzenie i obrót",
     "tLook": "Przesuwaj prawym kciukiem, żeby się obracać i celować. Zsuwaj i rozsuwaj dwa palce: kamera bliżej / dalej",
     "tFire": "przytrzymaj: miotacz ognia",
     "tBomb": "przytrzymaj i celuj, puść i strzelaj; puść na ✖, żeby anulować",

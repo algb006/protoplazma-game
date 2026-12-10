@@ -116,6 +116,7 @@
     "invertY": "Inverser l'axe Y de la souris",
     "camStart": "Hauteur de la caméra au départ",
     "volume": "Volume",
+    "autoTurn": "Tourner avec le joystick",
     "headphones": "Son 3D (pour casque)",
     "lang": "Langue",
     "back": "Retour"
@@ -125,7 +126,8 @@
     "toZone": "Place-toi dans le cercle doré devant la porte",
     "inZone": "👑 Nettoie le cercle puis appuie sur Z : la louche puise pendant 4 secondes",
     "inZoneTouch": "👑 Nettoie le cercle puis touche la couronne : la louche puise pendant 4 secondes",
-    "scooping": "La Louche royale vide la marmite. Reste dans le cercle !"
+    "scooping": "La Louche royale vide la marmite. Reste dans le cercle !",
+    "swipe": "Glisse le doigt pour tourner"
   },
   "rotate": {
     "title": "Tourne ton téléphone",
@@ -200,7 +202,7 @@
     "eaterTake": "prendre un robo-glouton",
     "tab": "points et améliorations",
     "pause": "pause et paramètres",
-    "tStick": "Pouce gauche en joystick : marcher",
+    "tStick": "Pouce gauche en joystick : marcher et tourner",
     "tLook": "Fais glisser le pouce droit pour tourner et viser. Pince à deux doigts pour rapprocher / éloigner la caméra",
     "tFire": "maintiens : lance-flammes",
     "tBomb": "maintiens pour viser, relâche pour tirer, relâche sur ✖ pour annuler",
