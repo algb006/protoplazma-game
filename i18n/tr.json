@@ -62,7 +62,9 @@
     "superUsed": "Kraliyet Kepçesi! Balçık temizlendi, gücün yerine geldi",
     "scoopFailed": "Çemberden çıktın. Kraliyet Kepçesi boş uçup gitti.",
     "eaterDrowned": "Bir robo-obur dibi boyladı. Glu glu…",
-    "superReadyPad": "👑 Kraliyet Kepçesi hazır! {{btn}} düğmesine bas, kepçele"
+    "superReadyPad": "👑 Kraliyet Kepçesi hazır! {{btn}} düğmesine bas, kepçele",
+    "ladleZoneOnly": "Annenin evinin önünde kepçeyi sadece altın çemberden kullan",
+    "ladleTooClose": "Kapıya çok yakınsın. Altın çembere geri çekil"
   },
   "backpack": {
     "title": "Puan ve geliştirmeler",
@@ -136,7 +138,9 @@
     "scooping": "Kraliyet Kepçesi tencereyi boşaltıyor. Çemberden çıkma!",
     "swipe": "Dönmek için parmağını kaydır",
     "pad": "Sağ çubuk: kamera · {{fire}}: ateş",
-    "inZonePad": "👑 Çemberi temizle ve {{btn}} düğmesine bas: kepçe 4 saniye sürer"
+    "inZonePad": "👑 Çemberi temizle ve {{btn}} düğmesine bas: kepçe 4 saniye sürer",
+    "awayDoor": "Çok yakın. Kapıdan uzaklaş, altın çembere gir",
+    "scoopEdge": "Altın çembere dön, yoksa kepçe boş uçup gider!"
   },
   "rotate": {
     "title": "Telefonunu çevir",

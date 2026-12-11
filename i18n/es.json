@@ -62,7 +62,9 @@
     "superUsed": "¡Cucharón Real! Baba fuera, fuerzas recuperadas",
     "scoopFailed": "Saliste del círculo. El Cucharón Real se fue volando vacío.",
     "eaterDrowned": "Un robotragón se hundió. Glu, glu…",
-    "superReadyPad": "👑 ¡Cucharón Real listo! {{btn}} para usarlo"
+    "superReadyPad": "👑 ¡Cucharón Real listo! {{btn}} para usarlo",
+    "ladleZoneOnly": "Junto a casa de mamá, usa el cucharón solo desde el círculo dorado",
+    "ladleTooClose": "Demasiado cerca de la puerta. Retrocede al círculo dorado"
   },
   "backpack": {
     "title": "Puntos y mejoras",
@@ -136,7 +138,9 @@
     "scooping": "El Cucharón Real está vaciando la ollita. ¡No salgas del círculo!",
     "swipe": "Desliza el dedo para girar",
     "pad": "Stick derecho: cámara · {{fire}}: fuego",
-    "inZonePad": "👑 Limpia el círculo y pulsa {{btn}}: el cucharón tarda 4 segundos"
+    "inZonePad": "👑 Limpia el círculo y pulsa {{btn}}: el cucharón tarda 4 segundos",
+    "awayDoor": "Demasiado cerca. Aléjate de la puerta hasta el círculo dorado",
+    "scoopEdge": "¡Vuelve al círculo dorado o el cucharón se irá vacío!"
   },
   "rotate": {
     "title": "Gira el teléfono",

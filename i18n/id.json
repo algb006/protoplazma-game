@@ -61,7 +61,9 @@
     "superUsed": "Centong Raja! Lendir terkeruk, tenaga pulih",
     "scoopFailed": "Kamu keluar dari lingkaran. Centong Raja terbang pergi tanpa hasil.",
     "eaterDrowned": "Robo-pelahap tenggelam. Blup, blup…",
-    "superReadyPad": "👑 Centong Raja siap! Tekan {{btn}} untuk mengeruk"
+    "superReadyPad": "👑 Centong Raja siap! Tekan {{btn}} untuk mengeruk",
+    "ladleZoneOnly": "Di dekat rumah Ibu, pakai centong dari dalam lingkaran emas",
+    "ladleTooClose": "Terlalu dekat dengan pintu. Mundur ke lingkaran emas"
   },
   "backpack": {
     "title": "Poin dan upgrade",
@@ -134,7 +136,9 @@
     "scooping": "Centong Raja sedang mengeruk panci. Jangan keluar dari lingkaran!",
     "swipe": "Geser jari untuk berputar",
     "pad": "Stik kanan: kamera · {{fire}}: tembak",
-    "inZonePad": "👑 Bersihkan lingkaran, lalu tekan {{btn}}: centong butuh 4 detik"
+    "inZonePad": "👑 Bersihkan lingkaran, lalu tekan {{btn}}: centong butuh 4 detik",
+    "awayDoor": "Terlalu dekat. Mundur dari pintu ke lingkaran emas",
+    "scoopEdge": "Kembali ke lingkaran emas, kalau tidak centongnya terbang kosong!"
   },
   "rotate": {
     "title": "Putar ponselmu",

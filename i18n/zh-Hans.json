@@ -61,7 +61,9 @@
     "superUsed": "皇家大勺！黏液舀光，体力回满",
     "scoopFailed": "你走出了圆圈，皇家大勺空着飞走了。",
     "eaterDrowned": "一个吃货机器人沉底了。咕噜咕噜……",
-    "superReadyPad": "👑 皇家大勺准备好了！按{{btn}}舀一勺"
+    "superReadyPad": "👑 皇家大勺准备好了！按{{btn}}舀一勺",
+    "ladleZoneOnly": "在妈妈家门口，要站在金色圆圈里才能用大勺",
+    "ladleTooClose": "离门太近了。退回金色圆圈里"
   },
   "backpack": {
     "title": "分数和升级",
@@ -134,7 +136,9 @@
     "scooping": "皇家大勺正在舀小锅。别走出圆圈！",
     "swipe": "滑动手指来转向",
     "pad": "右摇杆：镜头 · {{fire}}：喷火",
-    "inZonePad": "👑 把圆圈清干净，再按{{btn}}：大勺会舀4秒"
+    "inZonePad": "👑 把圆圈清干净，再按{{btn}}：大勺会舀4秒",
+    "awayDoor": "太近了。离门远一点，站进金色圆圈",
+    "scoopEdge": "回到金色圆圈里，不然大勺会空着飞走！"
   },
   "rotate": {
     "title": "把手机横过来",

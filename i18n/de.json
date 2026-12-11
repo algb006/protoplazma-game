@@ -62,7 +62,9 @@
     "superUsed": "Königskelle! Schleim weg, Kräfte wieder voll",
     "scoopFailed": "Du hast den Kreis verlassen. Die Königskelle ist leer davongeflogen.",
     "eaterDrowned": "Ein Robo-Fresser ist versunken. Blubb, blubb …",
-    "superReadyPad": "👑 Königskelle bereit! {{btn}} zum Schöpfen"
+    "superReadyPad": "👑 Königskelle bereit! {{btn}} zum Schöpfen",
+    "ladleZoneOnly": "Vor Mamas Haus schöpft die Kelle nur im goldenen Kreis",
+    "ladleTooClose": "Zu nah an der Tür. Geh zurück in den goldenen Kreis"
   },
   "backpack": {
     "title": "Punkte und Upgrades",
@@ -136,7 +138,9 @@
     "scooping": "Die Königskelle schöpft das Töpfchen aus. Bleib im Kreis!",
     "swipe": "Wisch mit dem Finger, um dich zu drehen",
     "pad": "Rechter Stick: Kamera · {{fire}}: Feuer",
-    "inZonePad": "👑 Mach den Kreis frei und drück {{btn}}: Die Kelle schöpft 4 Sekunden lang"
+    "inZonePad": "👑 Mach den Kreis frei und drück {{btn}}: Die Kelle schöpft 4 Sekunden lang",
+    "awayDoor": "Zu nah. Geh von der Tür zurück in den goldenen Kreis",
+    "scoopEdge": "Zurück in den goldenen Kreis, sonst fliegt die Kelle leer davon!"
   },
   "rotate": {
     "title": "Dreh dein Handy",

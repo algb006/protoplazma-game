@@ -62,7 +62,9 @@
     "superUsed": "Concha Real! Gosma recolhida, forças recuperadas",
     "scoopFailed": "Você saiu do círculo. A Concha Real voou embora vazia.",
     "eaterDrowned": "Um robô-comilão afundou. Glub, glub…",
-    "superReadyPad": "👑 Concha Real pronta! Aperte {{btn}} para usar"
+    "superReadyPad": "👑 Concha Real pronta! Aperte {{btn}} para usar",
+    "ladleZoneOnly": "Perto da casa da mamãe, use a concha só de dentro do círculo dourado",
+    "ladleTooClose": "Perto demais da porta. Volte para o círculo dourado"
   },
   "backpack": {
     "title": "Pontos e melhorias",
@@ -136,7 +138,9 @@
     "scooping": "A Concha Real está esvaziando a panelinha. Não saia do círculo!",
     "swipe": "Deslize o dedo para virar",
     "pad": "Analógico direito: câmera · {{fire}}: fogo",
-    "inZonePad": "👑 Limpe o círculo e aperte {{btn}}: a concha leva 4 segundos"
+    "inZonePad": "👑 Limpe o círculo e aperte {{btn}}: a concha leva 4 segundos",
+    "awayDoor": "Perto demais. Afaste-se da porta até o círculo dourado",
+    "scoopEdge": "Volte para o círculo dourado, ou a concha voa embora vazia!"
   },
   "rotate": {
     "title": "Gire o celular",

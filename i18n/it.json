@@ -62,7 +62,9 @@
     "superUsed": "Mestolo Reale! Melma raccolta, forze recuperate",
     "scoopFailed": "Sei uscita dal cerchio. Il Mestolo Reale è volato via vuoto.",
     "eaterDrowned": "Un robo-mangione è affondato. Glu glu…",
-    "superReadyPad": "👑 Mestolo Reale pronto! {{btn}} per usarlo"
+    "superReadyPad": "👑 Mestolo Reale pronto! {{btn}} per usarlo",
+    "ladleZoneOnly": "Davanti alla casa della mamma, usa il mestolo solo dal cerchio d'oro",
+    "ladleTooClose": "Troppo vicino alla porta. Torna nel cerchio d'oro"
   },
   "backpack": {
     "title": "Punti e potenziamenti",
@@ -136,7 +138,9 @@
     "scooping": "Il Mestolo Reale sta svuotando il pentolino. Resta nel cerchio!",
     "swipe": "Trascina il dito per girarti",
     "pad": "Stick destro: telecamera · {{fire}}: fuoco",
-    "inZonePad": "👑 Ripulisci il cerchio e premi {{btn}}: il mestolo ci mette 4 secondi"
+    "inZonePad": "👑 Ripulisci il cerchio e premi {{btn}}: il mestolo ci mette 4 secondi",
+    "awayDoor": "Troppo vicino. Allontanati dalla porta fino al cerchio d'oro",
+    "scoopEdge": "Torna nel cerchio d'oro, o il mestolo vola via vuoto!"
   },
   "rotate": {
     "title": "Gira il telefono",

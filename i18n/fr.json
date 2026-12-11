@@ -62,7 +62,9 @@
     "superUsed": "Louche royale ! Glu ramassée, forces rétablies",
     "scoopFailed": "Tu es sortie du cercle. La Louche royale est repartie à vide.",
     "eaterDrowned": "Un robo-glouton a coulé. Glouglou…",
-    "superReadyPad": "👑 Louche royale prête ! {{btn}} pour puiser"
+    "superReadyPad": "👑 Louche royale prête ! {{btn}} pour puiser",
+    "ladleZoneOnly": "Près de chez maman, la louche ne puise que depuis le cercle doré",
+    "ladleTooClose": "Trop près de la porte. Recule dans le cercle doré"
   },
   "backpack": {
     "title": "Points et améliorations",
@@ -136,7 +138,9 @@
     "scooping": "La Louche royale vide la marmite. Reste dans le cercle !",
     "swipe": "Glisse le doigt pour tourner",
     "pad": "Stick droit : caméra · {{fire}} : feu",
-    "inZonePad": "👑 Nettoie le cercle puis appuie sur {{btn}} : la louche puise pendant 4 secondes"
+    "inZonePad": "👑 Nettoie le cercle puis appuie sur {{btn}} : la louche puise pendant 4 secondes",
+    "awayDoor": "Trop près. Recule de la porte jusqu'au cercle doré",
+    "scoopEdge": "Reviens dans le cercle doré, sinon la louche repart à vide !"
   },
   "rotate": {
     "title": "Tourne ton téléphone",

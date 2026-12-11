@@ -64,7 +64,9 @@
     "superUsed": "Królewska Chochla! Maź zgarnięta, siły wróciły",
     "scoopFailed": "Wyszłaś z kręgu. Królewska Chochla odleciała pusta.",
     "eaterDrowned": "Robożarłok poszedł na dno. Bul, bul…",
-    "superReadyPad": "👑 Królewska Chochla gotowa! {{btn}}: zgarnij"
+    "superReadyPad": "👑 Królewska Chochla gotowa! {{btn}}: zgarnij",
+    "ladleZoneOnly": "Przy domu mamy użyj chochli ze złotego kręgu",
+    "ladleTooClose": "Za blisko drzwi. Cofnij się do złotego kręgu"
   },
   "backpack": {
     "title": "Punkty i ulepszenia",
@@ -140,7 +142,9 @@
     "scooping": "Królewska Chochla zgarnia garnuszek. Nie wychodź z kręgu!",
     "swipe": "Przesuń palcem, żeby się obrócić",
     "pad": "Prawa gałka: kamera · {{fire}}: ogień",
-    "inZonePad": "👑 Oczyść krąg i wciśnij {{btn}}: chochla zgarnia przez 4 sekundy"
+    "inZonePad": "👑 Oczyść krąg i wciśnij {{btn}}: chochla zgarnia przez 4 sekundy",
+    "awayDoor": "Za blisko. Odsuń się od drzwi do złotego kręgu",
+    "scoopEdge": "Wróć do złotego kręgu, bo chochla odleci pusta!"
   },
   "rotate": {
     "title": "Obróć telefon",
