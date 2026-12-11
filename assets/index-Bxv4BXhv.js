@@ -22435,7 +22435,7 @@ void main() {
         </div>
         ${t?`<p class="best">${Z(`menu.best`,{points:t})}</p>`:``}
         <p class="goal">${Z(`menu.goal`)}</p>
-        <span class="version">v0.27.0</span>
+        <span class="version">v0.28.0</span>
       </div>`,e.style.setProperty(`--cover`,`url("${new URL(`./prologue/cover.jpg`,location.href).href}")`),e.classList.add(`show`,`cover`);let n=()=>{lQ.stop(),V$.closeModal(),P$&&(P$.paused=!1),g3e(),d6e(),G$(),U$()};e.querySelector(`.play`).addEventListener(`click`,()=>{let t=H$();H3e(t)?n():O$(e,t,!0,()=>{E$(t),n()})}),e.querySelector(`.controls`).addEventListener(`click`,()=>{let t=H$();O$(e,t,!1,()=>{E$(t),V$.showMenu()})}),e.querySelector(`.settings`).addEventListener(`click`,()=>V$.renderPause(`settings`,!0)),e.querySelector(`.records`).addEventListener(`click`,()=>V$.renderRecords(XZ.difficulty,()=>V$.showMenu())),e.querySelectorAll(`[data-diff]`).forEach(e=>e.addEventListener(`click`,()=>{e.dataset.diff!==XZ.difficulty&&(XZ.difficulty=e.dataset.diff,ZZ(),B$(P$?.run.seed??UZ(),!0),V$.showMenu())}))},closeModal(){L$=null,document.activeElement?.blur?.(),I$(`.modal`).classList.remove(`show`,`cover`),P$&&!P$.run.over&&(P$.paused=!1),eQ.setPaused(!1)},togglePause(){P$&&!P$.run.over&&(L$===`pause`||L$===`backpack`?(V$.closeModal(),U$()):L$||N$()||(IQ(),V$.hint(null),L$=`pause`,P$.paused=!0,V$.renderPause(`main`),I$(`.modal`).classList.add(`show`)))},renderPause(e,t=!1){let n=I$(`.modal`);if(e===`main`){n.innerHTML=`
         <div class="card pause">
           <h2>${Z(`pause.title`)}</h2>
