@@ -141,7 +141,12 @@
     "lang": "Idioma",
     "back": "Voltar",
     "padSens": "Sensibilidade do controle",
-    "vibration": "Vibração do controle"
+    "vibration": "Vibração do controle",
+    "gfx": "Qualidade gráfica",
+    "gfx_auto": "Automática",
+    "gfx_high": "Alta",
+    "gfx_max": "Máxima",
+    "showFps": "Mostrar FPS"
   },
   "hint": {
     "noLadle": "Sem a Concha Real não dá para parar a panelinha. Salve mais {{n}} moradores",
@@ -261,5 +266,27 @@
     "title": "Conquistas",
     "bremen": "Os Músicos de Bremen",
     "thumbelina": "Polegarzinha"
+  },
+  "padset": {
+    "title": "Configurar botões",
+    "btn": "Configurar botões",
+    "swap": "Trocar A↔B e X↔Y",
+    "reset": "Restaurar botões",
+    "custom": "Este controle usa um layout próprio.",
+    "press": "Aperte {{btn}} no seu controle",
+    "skipHint": "Direcional para baixo: pular este botão",
+    "skip": "Pular",
+    "cancel": "Cancelar",
+    "noPad": "Aperte qualquer botão do controle que você quer configurar",
+    "act_a": "avanço, “OK” nos menus",
+    "act_b": "voltar, cancelar",
+    "act_x": "soltar um robô-comilão",
+    "act_y": "Concha Real",
+    "act_lb": "bomba (segundo botão)",
+    "act_rb": "lança-chamas (segundo botão)",
+    "act_lt": "bomba",
+    "act_rt": "lança-chamas",
+    "act_view": "loja",
+    "act_start": "pausa e configurações"
   }
 }

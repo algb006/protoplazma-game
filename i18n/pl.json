@@ -145,7 +145,12 @@
     "lang": "Język",
     "back": "Wstecz",
     "padSens": "Czułość pada",
-    "vibration": "Wibracje pada"
+    "vibration": "Wibracje pada",
+    "gfx": "Jakość grafiki",
+    "gfx_auto": "Automatyczna",
+    "gfx_high": "Wysoka",
+    "gfx_max": "Maksymalna",
+    "showFps": "Pokazuj FPS"
   },
   "hint": {
     "noLadle": "Bez Królewskiej Chochli garnuszka nie wyłączysz. Uratuj jeszcze mieszkańców: {{n}}",
@@ -265,5 +270,27 @@
     "title": "Osiągnięcia",
     "bremen": "Muzykanci z Bremy",
     "thumbelina": "Calineczka"
+  },
+  "padset": {
+    "title": "Ustawienia przycisków",
+    "btn": "Ustaw przyciski",
+    "swap": "Zamień A↔B i X↔Y",
+    "reset": "Przywróć przyciski",
+    "custom": "Ten pad ma własny układ przycisków.",
+    "press": "Naciśnij {{btn}} na padzie",
+    "skipHint": "Krzyżak w dół: pomiń ten przycisk",
+    "skip": "Pomiń",
+    "cancel": "Anuluj",
+    "noPad": "Naciśnij dowolny przycisk na padzie, który ustawiasz",
+    "act_a": "zryw, „OK” w menu",
+    "act_b": "wstecz, anuluj",
+    "act_x": "wypuść robożarłoka",
+    "act_y": "Królewska Chochla",
+    "act_lb": "bomba (drugi przycisk)",
+    "act_rb": "miotacz ognia (drugi przycisk)",
+    "act_lt": "bomba",
+    "act_rt": "miotacz ognia",
+    "act_view": "sklep",
+    "act_start": "pauza i ustawienia"
   }
 }

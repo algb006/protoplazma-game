@@ -141,7 +141,12 @@
     "lang": "Langue",
     "back": "Retour",
     "padSens": "Sensibilité de la manette",
-    "vibration": "Vibration de la manette"
+    "vibration": "Vibration de la manette",
+    "gfx": "Qualité graphique",
+    "gfx_auto": "Auto",
+    "gfx_high": "Élevée",
+    "gfx_max": "Maximale",
+    "showFps": "Afficher les FPS"
   },
   "hint": {
     "noLadle": "Sans la Louche royale, impossible d'arrêter la marmite. Sauve encore {{n}} habitants",
@@ -261,5 +266,27 @@
     "title": "Succès",
     "bremen": "Les Musiciens de Brême",
     "thumbelina": "Poucette"
+  },
+  "padset": {
+    "title": "Réglage des boutons",
+    "btn": "Régler les boutons",
+    "swap": "Inverser A↔B et X↔Y",
+    "reset": "Réinitialiser les boutons",
+    "custom": "Cette manette a sa propre disposition de boutons.",
+    "press": "Appuie sur {{btn}} sur ta manette",
+    "skipHint": "Croix vers le bas : passer ce bouton",
+    "skip": "Passer",
+    "cancel": "Annuler",
+    "noPad": "Appuie sur n’importe quel bouton de la manette à régler",
+    "act_a": "sprint, « OK » dans les menus",
+    "act_b": "retour, annuler",
+    "act_x": "lâcher un robo-glouton",
+    "act_y": "Louche royale",
+    "act_lb": "bombe (deuxième bouton)",
+    "act_rb": "lance-flammes (deuxième bouton)",
+    "act_lt": "bombe",
+    "act_rt": "lance-flammes",
+    "act_view": "boutique",
+    "act_start": "pause et paramètres"
   }
 }

@@ -139,7 +139,12 @@
     "lang": "Bahasa",
     "back": "Kembali",
     "padSens": "Sensitivitas gamepad",
-    "vibration": "Getaran gamepad"
+    "vibration": "Getaran gamepad",
+    "gfx": "Kualitas grafis",
+    "gfx_auto": "Otomatis",
+    "gfx_high": "Tinggi",
+    "gfx_max": "Maksimum",
+    "showFps": "Tampilkan FPS"
   },
   "hint": {
     "noLadle": "Panci tak bisa dihentikan tanpa Centong Raja. Selamatkan {{n}} warga lagi",
@@ -259,5 +264,27 @@
     "title": "Pencapaian",
     "bremen": "Para Musisi Kota Bremen",
     "thumbelina": "Thumbelina"
+  },
+  "padset": {
+    "title": "Atur tombol",
+    "btn": "Atur tombol",
+    "swap": "Tukar A↔B dan X↔Y",
+    "reset": "Setel ulang tombol",
+    "custom": "Gamepad ini memakai susunan tombol sendiri.",
+    "press": "Tekan {{btn}} di gamepad",
+    "skipHint": "D-pad bawah: lewati tombol ini",
+    "skip": "Lewati",
+    "cancel": "Batal",
+    "noPad": "Tekan tombol apa saja di gamepad yang mau diatur",
+    "act_a": "melesat, “OK” di menu",
+    "act_b": "kembali, batal",
+    "act_x": "lepaskan robo-pelahap",
+    "act_y": "Centong Raja",
+    "act_lb": "bom (tombol kedua)",
+    "act_rb": "pelontar api (tombol kedua)",
+    "act_lt": "bom",
+    "act_rt": "pelontar api",
+    "act_view": "toko",
+    "act_start": "jeda dan pengaturan"
   }
 }

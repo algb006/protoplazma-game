@@ -139,7 +139,12 @@
     "lang": "语言",
     "back": "返回",
     "padSens": "手柄灵敏度",
-    "vibration": "手柄震动"
+    "vibration": "手柄震动",
+    "gfx": "画质",
+    "gfx_auto": "自动",
+    "gfx_high": "高",
+    "gfx_max": "最高",
+    "showFps": "显示帧率"
   },
   "hint": {
     "noLadle": "没有皇家大勺，小锅是停不下来的。再救{{n}}位居民",
@@ -259,5 +264,27 @@
     "title": "成就",
     "bremen": "不来梅的音乐家",
     "thumbelina": "拇指姑娘"
+  },
+  "padset": {
+    "title": "按键设置",
+    "btn": "设置按键",
+    "swap": "交换 A↔B 和 X↔Y",
+    "reset": "重置按键",
+    "custom": "这个手柄使用自定义按键布局。",
+    "press": "请按手柄上的 {{btn}}",
+    "skipHint": "十字键下：跳过此键",
+    "skip": "跳过",
+    "cancel": "取消",
+    "noPad": "在要设置的手柄上按任意键",
+    "act_a": "冲刺，菜单中“确定”",
+    "act_b": "返回、取消",
+    "act_x": "放出吃货机器人",
+    "act_y": "皇家大勺",
+    "act_lb": "炸弹（第二键）",
+    "act_rb": "喷火器（第二键）",
+    "act_lt": "炸弹",
+    "act_rt": "喷火器",
+    "act_view": "商店",
+    "act_start": "暂停和设置"
   }
 }

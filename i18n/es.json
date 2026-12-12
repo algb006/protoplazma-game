@@ -141,7 +141,12 @@
     "lang": "Idioma",
     "back": "Volver",
     "padSens": "Sensibilidad del mando",
-    "vibration": "Vibración del mando"
+    "vibration": "Vibración del mando",
+    "gfx": "Calidad gráfica",
+    "gfx_auto": "Automática",
+    "gfx_high": "Alta",
+    "gfx_max": "Máxima",
+    "showFps": "Mostrar FPS"
   },
   "hint": {
     "noLadle": "Sin el Cucharón Real no puedes parar la ollita. Rescata a {{n}} vecinos más",
@@ -261,5 +266,27 @@
     "title": "Logros",
     "bremen": "Los músicos de Bremen",
     "thumbelina": "Pulgarcita"
+  },
+  "padset": {
+    "title": "Configurar botones",
+    "btn": "Configurar botones",
+    "swap": "Cambiar A↔B y X↔Y",
+    "reset": "Restablecer botones",
+    "custom": "Este mando usa una distribución propia.",
+    "press": "Pulsa {{btn}} en tu mando",
+    "skipHint": "Cruceta abajo: saltar este botón",
+    "skip": "Saltar",
+    "cancel": "Cancelar",
+    "noPad": "Pulsa cualquier botón del mando que quieres configurar",
+    "act_a": "impulso, «OK» en los menús",
+    "act_b": "atrás, cancelar",
+    "act_x": "soltar un robotragón",
+    "act_y": "Cucharón Real",
+    "act_lb": "bomba (segundo botón)",
+    "act_rb": "lanzallamas (segundo botón)",
+    "act_lt": "bomba",
+    "act_rt": "lanzallamas",
+    "act_view": "tienda",
+    "act_start": "pausa y ajustes"
   }
 }

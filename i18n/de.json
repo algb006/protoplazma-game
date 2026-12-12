@@ -141,7 +141,12 @@
     "lang": "Sprache",
     "back": "Zurück",
     "padSens": "Gamepad-Empfindlichkeit",
-    "vibration": "Gamepad-Vibration"
+    "vibration": "Gamepad-Vibration",
+    "gfx": "Grafikqualität",
+    "gfx_auto": "Auto",
+    "gfx_high": "Hoch",
+    "gfx_max": "Maximal",
+    "showFps": "FPS anzeigen"
   },
   "hint": {
     "noLadle": "Ohne Königskelle hältst du das Töpfchen nicht auf. Rette noch {{n}} Bewohner",
@@ -261,5 +266,27 @@
     "title": "Erfolge",
     "bremen": "Die Bremer Stadtmusikanten",
     "thumbelina": "Däumelinchen"
+  },
+  "padset": {
+    "title": "Tastenbelegung",
+    "btn": "Tasten einrichten",
+    "swap": "A↔B und X↔Y tauschen",
+    "reset": "Tasten zurücksetzen",
+    "custom": "Dieses Gamepad hat eine eigene Tastenbelegung.",
+    "press": "Drück {{btn}} auf deinem Gamepad",
+    "skipHint": "Steuerkreuz unten: Taste überspringen",
+    "skip": "Überspringen",
+    "cancel": "Abbrechen",
+    "noPad": "Drück eine beliebige Taste auf dem Gamepad, das du einrichten willst",
+    "act_a": "Spurt, „OK“ in Menüs",
+    "act_b": "zurück, abbrechen",
+    "act_x": "Robo-Fresser losschicken",
+    "act_y": "Königskelle",
+    "act_lb": "Bombe (zweite Taste)",
+    "act_rb": "Flammenwerfer (zweite Taste)",
+    "act_lt": "Bombe",
+    "act_rt": "Flammenwerfer",
+    "act_view": "Laden",
+    "act_start": "Pause und Einstellungen"
   }
 }

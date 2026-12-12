@@ -139,7 +139,12 @@
     "lang": "Ngôn ngữ",
     "back": "Quay lại",
     "padSens": "Độ nhạy tay cầm",
-    "vibration": "Rung tay cầm"
+    "vibration": "Rung tay cầm",
+    "gfx": "Chất lượng đồ họa",
+    "gfx_auto": "Tự động",
+    "gfx_high": "Cao",
+    "gfx_max": "Tối đa",
+    "showFps": "Hiện FPS"
   },
   "hint": {
     "noLadle": "Không có Muôi Hoàng Gia thì không dừng được nồi. Cứu thêm {{n}} người dân nữa",
@@ -259,5 +264,27 @@
     "title": "Thành tích",
     "bremen": "Những nhạc sĩ thành Bremen",
     "thumbelina": "Cô bé Tí Hon"
+  },
+  "padset": {
+    "title": "Cài đặt nút",
+    "btn": "Cài đặt nút",
+    "swap": "Đổi A↔B và X↔Y",
+    "reset": "Đặt lại nút",
+    "custom": "Tay cầm này dùng bố cục nút riêng.",
+    "press": "Nhấn {{btn}} trên tay cầm",
+    "skipHint": "D-pad xuống: bỏ qua nút này",
+    "skip": "Bỏ qua",
+    "cancel": "Hủy",
+    "noPad": "Nhấn nút bất kỳ trên tay cầm cần cài đặt",
+    "act_a": "lướt, “OK” trong menu",
+    "act_b": "quay lại, hủy",
+    "act_x": "thả robot háu ăn",
+    "act_y": "Muôi Hoàng Gia",
+    "act_lb": "bom (nút thứ hai)",
+    "act_rb": "súng phun lửa (nút thứ hai)",
+    "act_lt": "bom",
+    "act_rt": "súng phun lửa",
+    "act_view": "cửa hàng",
+    "act_start": "tạm dừng và cài đặt"
   }
 }

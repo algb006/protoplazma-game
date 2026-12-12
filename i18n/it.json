@@ -141,7 +141,12 @@
     "lang": "Lingua",
     "back": "Indietro",
     "padSens": "Sensibilità del gamepad",
-    "vibration": "Vibrazione del gamepad"
+    "vibration": "Vibrazione del gamepad",
+    "gfx": "Qualità grafica",
+    "gfx_auto": "Auto",
+    "gfx_high": "Alta",
+    "gfx_max": "Massima",
+    "showFps": "Mostra FPS"
   },
   "hint": {
     "noLadle": "Senza il Mestolo Reale non puoi fermare il pentolino. Salva altri {{n}} abitanti",
@@ -261,5 +266,27 @@
     "title": "Obiettivi",
     "bremen": "I musicanti di Brema",
     "thumbelina": "Pollicina"
+  },
+  "padset": {
+    "title": "Impostazione tasti",
+    "btn": "Imposta i tasti",
+    "swap": "Scambia A↔B e X↔Y",
+    "reset": "Ripristina i tasti",
+    "custom": "Questo gamepad usa una disposizione personalizzata.",
+    "press": "Premi {{btn}} sul gamepad",
+    "skipHint": "Croce giù: salta questo tasto",
+    "skip": "Salta",
+    "cancel": "Annulla",
+    "noPad": "Premi un tasto qualsiasi sul gamepad da impostare",
+    "act_a": "scatto, «OK» nei menu",
+    "act_b": "indietro, annulla",
+    "act_x": "sguinzaglia un robo-mangione",
+    "act_y": "Mestolo Reale",
+    "act_lb": "bomba (secondo tasto)",
+    "act_rb": "lanciafiamme (secondo tasto)",
+    "act_lt": "bomba",
+    "act_rt": "lanciafiamme",
+    "act_view": "negozio",
+    "act_start": "pausa e impostazioni"
   }
 }

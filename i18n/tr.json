@@ -141,7 +141,12 @@
     "lang": "Dil",
     "back": "Geri",
     "padSens": "Oyun kolu hassasiyeti",
-    "vibration": "Oyun kolu titreşimi"
+    "vibration": "Oyun kolu titreşimi",
+    "gfx": "Grafik kalitesi",
+    "gfx_auto": "Otomatik",
+    "gfx_high": "Yüksek",
+    "gfx_max": "En yüksek",
+    "showFps": "FPS'i göster"
   },
   "hint": {
     "noLadle": "Kraliyet Kepçesi olmadan tencere durmaz. {{n}} kasabalı daha kurtar",
@@ -261,5 +266,27 @@
     "title": "Başarımlar",
     "bremen": "Bremen Mızıkacıları",
     "thumbelina": "Parmak Kız"
+  },
+  "padset": {
+    "title": "Tuş ayarı",
+    "btn": "Tuşları ayarla",
+    "swap": "A↔B ve X↔Y değiştir",
+    "reset": "Tuşları sıfırla",
+    "custom": "Bu oyun kolu özel tuş düzeni kullanıyor.",
+    "press": "Oyun kolunda {{btn}} tuşuna bas",
+    "skipHint": "Yön tuşu aşağı: bu tuşu atla",
+    "skip": "Atla",
+    "cancel": "İptal",
+    "noPad": "Ayarlamak istediğin oyun kolunda herhangi bir tuşa bas",
+    "act_a": "atıl, menülerde “Tamam”",
+    "act_b": "geri, iptal",
+    "act_x": "robo-obur sal",
+    "act_y": "Kraliyet Kepçesi",
+    "act_lb": "bomba (ikinci tuş)",
+    "act_rb": "alev makinesi (ikinci tuş)",
+    "act_lt": "bomba",
+    "act_rt": "alev makinesi",
+    "act_view": "mağaza",
+    "act_start": "duraklatma ve ayarlar"
   }
 }
