@@ -64,7 +64,8 @@
     "eaterDrowned": "Robo-pelahap tenggelam. Blup, blup…",
     "superReadyPad": "👑 Centong Raja siap! Tekan {{btn}} untuk mengeruk",
     "ladleZoneOnly": "Di dekat rumah Ibu, pakai centong dari dalam lingkaran emas",
-    "ladleTooClose": "Terlalu dekat dengan pintu. Mundur ke lingkaran emas"
+    "ladleTooClose": "Terlalu dekat dengan pintu. Mundur ke lingkaran emas",
+    "bremen": "Para Musisi Kota Bremen selamat! Katanya mereka sedang menuju Bremen…"
   },
   "backpack": {
     "title": "Toko",
@@ -235,5 +236,9 @@
     "pEater": "angkat robo-pelahap yang dibidik, taruh, atau lepaskan yang baru",
     "pMenu": "di jendela: D-pad memilih, {{a}} mengonfirmasi, {{b}} kembali",
     "pNoPad": "Sambungkan gamepad, lalu tekan tombol apa saja"
+  },
+  "ach": {
+    "title": "Pencapaian",
+    "bremen": "Para Musisi Kota Bremen"
   }
 }

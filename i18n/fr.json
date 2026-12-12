@@ -65,7 +65,8 @@
     "eaterDrowned": "Un robo-glouton a coulé. Glouglou…",
     "superReadyPad": "👑 Louche royale prête ! {{btn}} pour puiser",
     "ladleZoneOnly": "Près de chez maman, la louche ne puise que depuis le cercle doré",
-    "ladleTooClose": "Trop près de la porte. Recule dans le cercle doré"
+    "ladleTooClose": "Trop près de la porte. Recule dans le cercle doré",
+    "bremen": "Les Musiciens de Brême sont sauvés ! On dit qu’ils allaient à Brême…"
   },
   "backpack": {
     "title": "Boutique",
@@ -237,5 +238,9 @@
     "pEater": "prendre le robo-glouton visé, le poser ou en lâcher un nouveau",
     "pMenu": "dans les fenêtres : la croix choisit, {{a}} valide, {{b}} revient en arrière",
     "pNoPad": "Branche une manette et appuie sur n'importe quel bouton"
+  },
+  "ach": {
+    "title": "Succès",
+    "bremen": "Les Musiciens de Brême"
   }
 }

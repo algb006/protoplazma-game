@@ -65,7 +65,8 @@
     "eaterDrowned": "Um robô-comilão afundou. Glub, glub…",
     "superReadyPad": "👑 Concha Real pronta! Aperte {{btn}} para usar",
     "ladleZoneOnly": "Perto da casa da mamãe, use a concha só de dentro do círculo dourado",
-    "ladleTooClose": "Perto demais da porta. Volte para o círculo dourado"
+    "ladleTooClose": "Perto demais da porta. Volte para o círculo dourado",
+    "bremen": "Os Músicos de Bremen estão salvos! Dizem que iam para Bremen…"
   },
   "backpack": {
     "title": "Loja",
@@ -237,5 +238,9 @@
     "pEater": "pegar o robô-comilão na mira, pôr no chão ou soltar um novo",
     "pMenu": "nas janelas: o direcional escolhe, {{a}} confirma, {{b}} volta",
     "pNoPad": "Conecte um controle e aperte qualquer botão nele"
+  },
+  "ach": {
+    "title": "Conquistas",
+    "bremen": "Os Músicos de Bremen"
   }
 }

@@ -28,3 +28,5 @@
 | [mutliple bubbles bursting](https://freesound.org/s/683100/) | florianreichelt | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | bub_a |
 | [Sound Design Elements-Robot mechanism-014](https://freesound.org/s/813073/) | AudioPapkin | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clank_a |
 | [Sound Design Elements-Robot mechanism-021](https://freesound.org/s/813080/) | AudioPapkin | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clank_b |
+| [Donkey Bray](https://freesound.org/s/560692/) | StarNinjas37 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | donkey |
+| [Rooster Crow 1](https://freesound.org/s/435508/) | BenjaminNelan | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | rooster |

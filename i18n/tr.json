@@ -65,7 +65,8 @@
     "eaterDrowned": "Bir robo-obur dibi boyladı. Glu glu…",
     "superReadyPad": "👑 Kraliyet Kepçesi hazır! {{btn}} düğmesine bas, kepçele",
     "ladleZoneOnly": "Annenin evinin önünde kepçeyi sadece altın çemberden kullan",
-    "ladleTooClose": "Kapıya çok yakınsın. Altın çembere geri çekil"
+    "ladleTooClose": "Kapıya çok yakınsın. Altın çembere geri çekil",
+    "bremen": "Bremen Mızıkacıları kurtuldu! Dediklerine göre Bremen’e gidiyorlarmış…"
   },
   "backpack": {
     "title": "Mağaza",
@@ -237,5 +238,9 @@
     "pEater": "nişan aldığın robo-oburu al, yere koy ya da yeni bir tane sal",
     "pMenu": "pencerelerde: yön tuşları seçer, {{a}} onaylar, {{b}} geri döner",
     "pNoPad": "Bir oyun kolu bağla ve üzerindeki herhangi bir düğmeye bas"
+  },
+  "ach": {
+    "title": "Başarımlar",
+    "bremen": "Bremen Mızıkacıları"
   }
 }

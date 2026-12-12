@@ -67,7 +67,8 @@
     "eaterDrowned": "Robożarłok poszedł na dno. Bul, bul…",
     "superReadyPad": "👑 Królewska Chochla gotowa! {{btn}}: zgarnij",
     "ladleZoneOnly": "Przy domu mamy użyj chochli ze złotego kręgu",
-    "ladleTooClose": "Za blisko drzwi. Cofnij się do złotego kręgu"
+    "ladleTooClose": "Za blisko drzwi. Cofnij się do złotego kręgu",
+    "bremen": "Muzykanci z Bremy uratowani! Podobno szli do Bremy…"
   },
   "backpack": {
     "title": "Sklep",
@@ -241,5 +242,9 @@
     "pEater": "podnieś robożarłoka, w którego celujesz, postaw go albo wypuść nowego",
     "pMenu": "w oknach: krzyżak wybiera, {{a}} zatwierdza, {{b}} cofa",
     "pNoPad": "Podłącz pada i wciśnij na nim dowolny przycisk"
+  },
+  "ach": {
+    "title": "Osiągnięcia",
+    "bremen": "Muzykanci z Bremy"
   }
 }

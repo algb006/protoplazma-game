@@ -65,7 +65,8 @@
     "eaterDrowned": "Un robo-mangione è affondato. Glu glu…",
     "superReadyPad": "👑 Mestolo Reale pronto! {{btn}} per usarlo",
     "ladleZoneOnly": "Davanti alla casa della mamma, usa il mestolo solo dal cerchio d'oro",
-    "ladleTooClose": "Troppo vicino alla porta. Torna nel cerchio d'oro"
+    "ladleTooClose": "Troppo vicino alla porta. Torna nel cerchio d'oro",
+    "bremen": "I musicanti di Brema sono salvi! Si dice che fossero diretti a Brema…"
   },
   "backpack": {
     "title": "Negozio",
@@ -237,5 +238,9 @@
     "pEater": "prendi il robo-mangione che hai nel mirino, mettilo giù o sguinzagliane uno nuovo",
     "pMenu": "nelle finestre: la croce direzionale sceglie, {{a}} conferma, {{b}} torna indietro",
     "pNoPad": "Collega un gamepad e premi un pulsante qualsiasi"
+  },
+  "ach": {
+    "title": "Obiettivi",
+    "bremen": "I musicanti di Brema"
   }
 }

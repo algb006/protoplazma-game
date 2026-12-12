@@ -65,7 +65,8 @@
     "eaterDrowned": "Ein Robo-Fresser ist versunken. Blubb, blubb …",
     "superReadyPad": "👑 Königskelle bereit! {{btn}} zum Schöpfen",
     "ladleZoneOnly": "Vor Mamas Haus schöpft die Kelle nur im goldenen Kreis",
-    "ladleTooClose": "Zu nah an der Tür. Geh zurück in den goldenen Kreis"
+    "ladleTooClose": "Zu nah an der Tür. Geh zurück in den goldenen Kreis",
+    "bremen": "Die Bremer Stadtmusikanten sind gerettet! Angeblich waren sie unterwegs nach Bremen …"
   },
   "backpack": {
     "title": "Laden",
@@ -237,5 +238,9 @@
     "pEater": "anvisierten Robo-Fresser aufheben, absetzen oder einen neuen losschicken",
     "pMenu": "in Fenstern: Steuerkreuz wählt, {{a}} bestätigt, {{b}} geht zurück",
     "pNoPad": "Schließ ein Gamepad an und drück eine beliebige Taste darauf"
+  },
+  "ach": {
+    "title": "Erfolge",
+    "bremen": "Die Bremer Stadtmusikanten"
   }
 }

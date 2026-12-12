@@ -65,7 +65,8 @@
     "eaterDrowned": "Un robotragón se hundió. Glu, glu…",
     "superReadyPad": "👑 ¡Cucharón Real listo! {{btn}} para usarlo",
     "ladleZoneOnly": "Junto a casa de mamá, usa el cucharón solo desde el círculo dorado",
-    "ladleTooClose": "Demasiado cerca de la puerta. Retrocede al círculo dorado"
+    "ladleTooClose": "Demasiado cerca de la puerta. Retrocede al círculo dorado",
+    "bremen": "¡Los músicos de Bremen están a salvo! Dicen que iban camino de Bremen…"
   },
   "backpack": {
     "title": "Tienda",
@@ -237,5 +238,9 @@
     "pEater": "recoger el robotragón al que apuntas, dejarlo o soltar uno nuevo",
     "pMenu": "en las ventanas: la cruceta elige, {{a}} confirma, {{b}} vuelve",
     "pNoPad": "Conecta un mando y pulsa cualquier botón"
+  },
+  "ach": {
+    "title": "Logros",
+    "bremen": "Los músicos de Bremen"
   }
 }
