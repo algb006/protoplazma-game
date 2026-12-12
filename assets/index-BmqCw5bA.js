@@ -22442,7 +22442,7 @@ void main() {
         ${sbe()?`<div class="menu-row"><button class="menu-btn exit">${f$(`exit`,Z(`menu.exit`))}</button></div>`:``}
         ${t?`<p class="best">${Z(`menu.best`,{points:t})}</p>`:``}
         <p class="goal">${Z(`menu.goal`)}</p>
-        <span class="version">v0.37.2${G6e?` · APK ${G6e}`:``}</span>
+        <span class="version">v0.37.3${G6e?` · APK ${G6e}`:``}</span>
       </div>`,e.style.setProperty(`--cover`,`url("${new URL(`./prologue/cover.jpg`,location.href).href}")`),e.classList.add(`show`,`cover`);let n=()=>{uQ.stop(),B$.closeModal(),N$&&(N$.paused=!1),$3e(),tbe(),G$(),W$()};e.querySelector(`.play`).addEventListener(`click`,()=>{let t=V$();T6e(t)?n():E$(e,t,!0,()=>{C$(t),n()})}),e.querySelector(`.controls`).addEventListener(`click`,()=>{let t=V$();E$(e,t,!1,()=>{C$(t),B$.showMenu()})}),e.querySelector(`.settings`).addEventListener(`click`,()=>B$.renderPause(`settings`,!0)),e.querySelector(`.exit`)?.addEventListener(`click`,()=>U$?.exit?.()),e.querySelector(`.records`).addEventListener(`click`,()=>B$.renderRecords(ZZ.difficulty,()=>B$.showMenu())),e.querySelectorAll(`[data-diff]`).forEach(e=>e.addEventListener(`click`,()=>{e.dataset.diff!==ZZ.difficulty&&(ZZ.difficulty=e.dataset.diff,QZ(),z$(N$?.run.seed??MZ(),!0),B$.showMenu())}))},closeModal(){I$=null,document.activeElement?.blur?.(),F$(`.modal`).classList.remove(`show`,`cover`),N$&&!N$.run.over&&(N$.paused=!1),tQ.setPaused(!1)},togglePause(){N$&&!N$.run.over&&(I$===`pause`||I$===`backpack`?(B$.closeModal(),W$()):I$||j$()||(NQ(),B$.hint(null),I$=`pause`,N$.paused=!0,B$.renderPause(`main`),F$(`.modal`).classList.add(`show`)))},renderPause(e,t=!1){let n=F$(`.modal`);if(e===`main`){n.innerHTML=`
         <div class="card pause">
           <h2>${Z(`pause.title`)}</h2>
