@@ -74,7 +74,9 @@
     "thumbDown": "Derrubaram a Polegarzinha! Você pode mandá-la de novo em troca de mais um robô-comilão.",
     "frogJoin": "Segundo controle: aperte {{btn}} e o Príncipe Sapo vem ajudar",
     "frogJoined": "O Príncipe Sapo pula para ajudar!",
-    "frogLeft": "Segundo controle desconectado. O Príncipe Sapo foi embora pulando."
+    "frogLeft": "Segundo controle desconectado. O Príncipe Sapo foi embora pulando.",
+    "frogDown": "O Príncipe Sapo caiu do telhado na gosma e está fora até a próxima partida.",
+    "frogOut": "O Príncipe Sapo está fora. Ele volta numa nova partida."
   },
   "backpack": {
     "title": "Loja",
@@ -110,7 +112,8 @@
     "super": "Concha Real (Z)",
     "superDesc": "você ganha uma a cada {{n}} moradores salvos e guarda até {{max}}. Recolhe a gosma num raio de {{r}} casas e recarrega vida, tanque, bombas e robôs-comilões. No círculo dourado junto à casa da mamãe, esvazia a panelinha",
     "superHave": "{{n}} de {{max}} no estoque",
-    "superProgress": "próxima: {{p}}/{{n}} salvos"
+    "superProgress": "próxima: {{p}}/{{n}} salvos",
+    "frogToo": "🐸 o sapo também"
   },
   "results": {
     "win": "A panelinha parou!",
@@ -174,7 +177,8 @@
     "time": "Tempo",
     "date": "Data",
     "empty": "Nada aqui ainda. Jogue uma partida neste nível!",
-    "place": "Sua posição: {{place}} de {{max}}"
+    "place": "Sua posição: {{place}} de {{max}}",
+    "duo": "em dupla"
   },
   "tagline": "inspirado nos contos dos Irmãos Grimm",
   "splash": {
@@ -246,7 +250,12 @@
     "pEater": "pegar o robô-comilão na mira, pôr no chão ou soltar um novo",
     "pMenu": "nas janelas: o direcional escolhe, {{a}} confirma, {{b}} volta",
     "pNoPad": "Conecte um controle e aperte qualquer botão nele",
-    "thumb": "Polegarzinha: mandar voar ou chamar de volta"
+    "thumb": "Polegarzinha: mandar voar ou chamar de volta",
+    "gFrog": "Segundo controle: o Príncipe Sapo",
+    "frogJoin": "entrar durante a partida e depois pular para o telhado vizinho (sobre um quintal ele se puxa com a língua)",
+    "frogMove": "andar no telhado",
+    "frogSalt": "lança-sal: mira sozinho na gosma, o analógico direito escolhe o lado",
+    "frogBall": "jogar a bola de ouro"
   },
   "ach": {
     "title": "Conquistas",

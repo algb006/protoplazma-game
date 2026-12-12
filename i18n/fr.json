@@ -74,7 +74,9 @@
     "thumbDown": "Poucette a été abattue ! Tu peux la renvoyer contre un autre robo-glouton.",
     "frogJoin": "Deuxième manette : appuie sur {{btn}} et le Roi Grenouille viendra t’aider",
     "frogJoined": "Le Roi Grenouille bondit à la rescousse !",
-    "frogLeft": "Deuxième manette déconnectée. Le Roi Grenouille est reparti en sautillant."
+    "frogLeft": "Deuxième manette déconnectée. Le Roi Grenouille est reparti en sautillant.",
+    "frogDown": "Le Roi Grenouille est tombé du toit dans la glu et reste hors jeu jusqu’à la prochaine partie.",
+    "frogOut": "Le Roi Grenouille est hors jeu. Il reviendra dans une nouvelle partie."
   },
   "backpack": {
     "title": "Boutique",
@@ -110,7 +112,8 @@
     "super": "Louche royale (Z)",
     "superDesc": "une louche tous les {{n}} habitants sauvés, jusqu'à {{max}} en réserve. Ramasse la glu dans un rayon de {{r}} cases autour de toi et recharge santé, réservoir, bombes et robo-gloutons. Dans le cercle doré devant la maison de maman, elle vide la marmite",
     "superHave": "{{n}} sur {{max}} en réserve",
-    "superProgress": "prochaine : {{p}}/{{n}} sauvés"
+    "superProgress": "prochaine : {{p}}/{{n}} sauvés",
+    "frogToo": "🐸 la grenouille aussi"
   },
   "results": {
     "win": "La marmite est éteinte !",
@@ -174,7 +177,8 @@
     "time": "Temps",
     "date": "Date",
     "empty": "Rien pour l'instant. Fais une partie à ce niveau !",
-    "place": "Ta place : {{place}} sur {{max}}"
+    "place": "Ta place : {{place}} sur {{max}}",
+    "duo": "à deux"
   },
   "tagline": "d'après les frères Grimm",
   "splash": {
@@ -246,7 +250,12 @@
     "pEater": "prendre le robo-glouton visé, le poser ou en lâcher un nouveau",
     "pMenu": "dans les fenêtres : la croix choisit, {{a}} valide, {{b}} revient en arrière",
     "pNoPad": "Branche une manette et appuie sur n'importe quel bouton",
-    "thumb": "Poucette : l'envoyer ou la rappeler"
+    "thumb": "Poucette : l'envoyer ou la rappeler",
+    "gFrog": "Deuxième manette : le Roi Grenouille",
+    "frogJoin": "rejoindre en cours de partie, puis sauter sur le toit voisin (au-dessus d’une cour, il se tire avec sa langue)",
+    "frogMove": "marcher sur le toit",
+    "frogSalt": "lance-sel : il vise la glu tout seul, le stick droit choisit le côté",
+    "frogBall": "lancer la balle d’or"
   },
   "ach": {
     "title": "Succès",

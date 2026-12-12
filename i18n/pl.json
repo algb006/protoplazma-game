@@ -76,7 +76,9 @@
     "thumbDown": "Calineczka zestrzelona! Możesz wysłać ją znowu za kolejnego robożarłoka.",
     "frogJoin": "Drugi pad: naciśnij {{btn}}, a na pomoc przyjdzie Żabi Król",
     "frogJoined": "Żabi Król skacze na pomoc!",
-    "frogLeft": "Drugi pad odłączony. Żabi Król odskakał."
+    "frogLeft": "Drugi pad odłączony. Żabi Król odskakał.",
+    "frogDown": "Żabi Król spadł z dachu w maź i nie gra do następnej rozgrywki.",
+    "frogOut": "Żabi Król odpadł. Wróci dopiero w nowej grze."
   },
   "backpack": {
     "title": "Sklep",
@@ -114,7 +116,8 @@
     "super": "Królewska Chochla (Z)",
     "superDesc": "dostajesz ją za każdych {{n}} uratowanych mieszkańców, naraz możesz mieć do {{max}}. Zgarnia maź w promieniu {{r}} pól wokół ciebie i odnawia zdrowie, zbiornik, bomby i robożarłoki. W złotym kręgu przy domu mamy zgarnia garnuszek",
     "superHave": "w zapasie {{n}} z {{max}}",
-    "superProgress": "do następnej: {{p}}/{{n}} uratowanych"
+    "superProgress": "do następnej: {{p}}/{{n}} uratowanych",
+    "frogToo": "🐸 żabka też"
   },
   "results": {
     "win": "Garnuszek wyłączony!",
@@ -178,7 +181,8 @@
     "time": "Czas",
     "date": "Data",
     "empty": "Na razie pusto. Zagraj na tym poziomie!",
-    "place": "Twoje miejsce: {{place}} z {{max}}"
+    "place": "Twoje miejsce: {{place}} z {{max}}",
+    "duo": "we dwoje"
   },
   "tagline": "na motywach baśni braci Grimm",
   "splash": {
@@ -250,7 +254,12 @@
     "pEater": "podnieś robożarłoka, w którego celujesz, postaw go albo wypuść nowego",
     "pMenu": "w oknach: krzyżak wybiera, {{a}} zatwierdza, {{b}} cofa",
     "pNoPad": "Podłącz pada i wciśnij na nim dowolny przycisk",
-    "thumb": "Calineczka: wyślij albo przywołaj"
+    "thumb": "Calineczka: wyślij albo przywołaj",
+    "gFrog": "Drugi pad: Żabi Król",
+    "frogJoin": "dołączyć w trakcie gry, potem skakać na sąsiedni dach (nad podwórkiem podciąga się językiem)",
+    "frogMove": "chodzić po dachu",
+    "frogSalt": "solomiot: sam celuje w maź, prawa gałka wybiera stronę",
+    "frogBall": "rzucić złotą kulę"
   },
   "ach": {
     "title": "Osiągnięcia",

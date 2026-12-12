@@ -42,3 +42,10 @@
 | [Wet Splat 1.mp3](https://freesound.org/s/495118/) | nebulasnails | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | slap_a |
 | [Wet Splat 2.mp3](https://freesound.org/s/495117/) | nebulasnails | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | slap_b |
 | [Cute Bounce Jump.wav](https://freesound.org/s/618961/) | Hemplock | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | hop |
+| [ShakerSal(07).wav](https://freesound.org/s/448155/) | fernandolins86 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | salt_a |
+| [Shake](https://freesound.org/s/442892/) | qubodup | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | salt_b |
+| [Coin Clink Free](https://freesound.org/s/842172/) | AardsReal | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | ball_a |
+| [Ping pong ball hit](https://freesound.org/s/269718/) | michorvath | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | ball_b |
+| [Gem Sparkle](https://freesound.org/s/878614/) | Qvantor | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | ball_pop |
+| [Cartoon Slurp](https://freesound.org/s/573583/) | Breviceps | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | tongue |
+| [Splash](https://freesound.org/s/398032/) | swordofkings128 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | splash |

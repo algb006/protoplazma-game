@@ -74,7 +74,9 @@
     "thumbDown": "¡Han derribado a Pulgarcita! Puedes volver a enviarla a cambio de otro robotragón.",
     "frogJoin": "Segundo mando: pulsa {{btn}} y el Príncipe Rana vendrá a ayudar",
     "frogJoined": "¡El Príncipe Rana salta a ayudar!",
-    "frogLeft": "Segundo mando desconectado. El Príncipe Rana se fue saltando."
+    "frogLeft": "Segundo mando desconectado. El Príncipe Rana se fue saltando.",
+    "frogDown": "El Príncipe Rana se cayó del tejado a la baba y queda fuera hasta la próxima partida.",
+    "frogOut": "El Príncipe Rana está fuera. Volverá en una partida nueva."
   },
   "backpack": {
     "title": "Tienda",
@@ -110,7 +112,8 @@
     "super": "Cucharón Real (Z)",
     "superDesc": "te dan uno por cada {{n}} vecinos rescatados, puedes guardar hasta {{max}}. Saca la baba en {{r}} casillas a tu alrededor y recarga salud, depósito, bombas y robotragones. En el círculo dorado junto a la casa de mamá, vacía la ollita",
     "superHave": "{{n}} de {{max}} en reserva",
-    "superProgress": "siguiente: {{p}}/{{n}} rescatados"
+    "superProgress": "siguiente: {{p}}/{{n}} rescatados",
+    "frogToo": "🐸 la rana también"
   },
   "results": {
     "win": "¡Ollita apagada!",
@@ -174,7 +177,8 @@
     "time": "Tiempo",
     "date": "Fecha",
     "empty": "Aquí aún no hay nada. ¡Juega una partida en este nivel!",
-    "place": "Tu puesto: {{place}} de {{max}}"
+    "place": "Tu puesto: {{place}} de {{max}}",
+    "duo": "a dúo"
   },
   "tagline": "inspirado en los hermanos Grimm",
   "splash": {
@@ -246,7 +250,12 @@
     "pEater": "recoger el robotragón al que apuntas, dejarlo o soltar uno nuevo",
     "pMenu": "en las ventanas: la cruceta elige, {{a}} confirma, {{b}} vuelve",
     "pNoPad": "Conecta un mando y pulsa cualquier botón",
-    "thumb": "Pulgarcita: enviarla o hacerla volver"
+    "thumb": "Pulgarcita: enviarla o hacerla volver",
+    "gFrog": "Segundo mando: el Príncipe Rana",
+    "frogJoin": "unirse durante la partida y luego saltar al tejado de al lado (sobre un patio se impulsa con la lengua)",
+    "frogMove": "andar por el tejado",
+    "frogSalt": "lanzasal: apunta solo a la baba, el stick derecho elige el lado",
+    "frogBall": "lanzar la bola de oro"
   },
   "ach": {
     "title": "Logros",

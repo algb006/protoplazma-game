@@ -74,7 +74,9 @@
     "thumbDown": "Pollicina è stata abbattuta! Puoi farla volare di nuovo in cambio di un altro robo-mangione.",
     "frogJoin": "Secondo controller: premi {{btn}} e il Principe Ranocchio verrà ad aiutare",
     "frogJoined": "Il Principe Ranocchio salta in aiuto!",
-    "frogLeft": "Secondo controller scollegato. Il Principe Ranocchio se n’è andato saltellando."
+    "frogLeft": "Secondo controller scollegato. Il Principe Ranocchio se n’è andato saltellando.",
+    "frogDown": "Il Principe Ranocchio è caduto dal tetto nella melma ed è fuori fino alla prossima partita.",
+    "frogOut": "Il Principe Ranocchio è fuori. Tornerà in una nuova partita."
   },
   "backpack": {
     "title": "Negozio",
@@ -110,7 +112,8 @@
     "super": "Mestolo Reale (Z)",
     "superDesc": "ne ricevi uno ogni {{n}} abitanti salvati, fino a {{max}} di riserva. Raccoglie la melma per {{r}} caselle intorno a te e ricarica salute, serbatoio, bombe e robo-mangioni. Nel cerchio d'oro davanti alla casa della mamma svuota il pentolino",
     "superHave": "{{n}} su {{max}} in riserva",
-    "superProgress": "prossimo: {{p}}/{{n}} salvati"
+    "superProgress": "prossimo: {{p}}/{{n}} salvati",
+    "frogToo": "🐸 anche la rana"
   },
   "results": {
     "win": "Pentolino spento!",
@@ -174,7 +177,8 @@
     "time": "Tempo",
     "date": "Data",
     "empty": "Qui non c'è ancora niente. Gioca una partita a questo livello!",
-    "place": "La tua posizione: {{place}} su {{max}}"
+    "place": "La tua posizione: {{place}} su {{max}}",
+    "duo": "in due"
   },
   "tagline": "liberamente ispirato ai fratelli Grimm",
   "splash": {
@@ -246,7 +250,12 @@
     "pEater": "prendi il robo-mangione che hai nel mirino, mettilo giù o sguinzagliane uno nuovo",
     "pMenu": "nelle finestre: la croce direzionale sceglie, {{a}} conferma, {{b}} torna indietro",
     "pNoPad": "Collega un gamepad e premi un pulsante qualsiasi",
-    "thumb": "Pollicina: falla volare o richiamala"
+    "thumb": "Pollicina: falla volare o richiamala",
+    "gFrog": "Secondo controller: il Principe Ranocchio",
+    "frogJoin": "unirsi durante la partita, poi saltare sul tetto vicino (sopra un cortile si tira con la lingua)",
+    "frogMove": "camminare sul tetto",
+    "frogSalt": "sparasale: mira da solo alla melma, la levetta destra sceglie il lato",
+    "frogBall": "lanciare la palla d’oro"
   },
   "ach": {
     "title": "Obiettivi",

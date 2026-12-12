@@ -74,7 +74,9 @@
     "thumbDown": "Däumelinchen wurde abgeschossen! Für einen weiteren Robo-Fresser kannst du sie wieder losschicken.",
     "frogJoin": "Zweites Gamepad: Drück {{btn}}, dann kommt der Froschkönig zu Hilfe",
     "frogJoined": "Der Froschkönig springt zu Hilfe!",
-    "frogLeft": "Zweites Gamepad getrennt. Der Froschkönig ist davongehüpft."
+    "frogLeft": "Zweites Gamepad getrennt. Der Froschkönig ist davongehüpft.",
+    "frogDown": "Der Froschkönig ist vom Dach in den Schleim gefallen und bis zum nächsten Spiel raus.",
+    "frogOut": "Der Froschkönig ist raus. Er kommt erst im nächsten Spiel zurück."
   },
   "backpack": {
     "title": "Laden",
@@ -110,7 +112,8 @@
     "super": "Königskelle (Z)",
     "superDesc": "gibt es für je {{n}} gerettete Bewohner, Vorrat bis zu {{max}}. Schöpft den Schleim {{r}} Felder um dich herum ab und füllt Leben, Tank, Bomben und Robo-Fresser auf. Im goldenen Kreis vor Mamas Haus schöpft sie das Töpfchen aus",
     "superHave": "{{n}} von {{max}} im Vorrat",
-    "superProgress": "nächste: {{p}}/{{n}} gerettet"
+    "superProgress": "nächste: {{p}}/{{n}} gerettet",
+    "frogToo": "🐸 Frosch auch"
   },
   "results": {
     "win": "Das Töpfchen ist aus!",
@@ -174,7 +177,8 @@
     "time": "Zeit",
     "date": "Datum",
     "empty": "Hier ist noch nichts. Spiel eine Runde auf dieser Stufe!",
-    "place": "Dein Platz: {{place}} von {{max}}"
+    "place": "Dein Platz: {{place}} von {{max}}",
+    "duo": "zu zweit"
   },
   "tagline": "frei nach den Brüdern Grimm",
   "splash": {
@@ -246,7 +250,12 @@
     "pEater": "anvisierten Robo-Fresser aufheben, absetzen oder einen neuen losschicken",
     "pMenu": "in Fenstern: Steuerkreuz wählt, {{a}} bestätigt, {{b}} geht zurück",
     "pNoPad": "Schließ ein Gamepad an und drück eine beliebige Taste darauf",
-    "thumb": "Däumelinchen: losschicken oder zurückrufen"
+    "thumb": "Däumelinchen: losschicken oder zurückrufen",
+    "gFrog": "Zweites Gamepad: der Froschkönig",
+    "frogJoin": "im Spiel beitreten, dann aufs nächste Dach springen (über einen Hof zieht er sich mit der Zunge)",
+    "frogMove": "auf dem Dach laufen",
+    "frogSalt": "Salzwerfer: zielt selbst auf den Schleim, der rechte Stick wählt die Seite",
+    "frogBall": "goldene Kugel werfen"
   },
   "ach": {
     "title": "Erfolge",

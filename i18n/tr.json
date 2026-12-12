@@ -74,7 +74,9 @@
     "thumbDown": "Parmak Kız'ı vurdular! Bir robo-obur daha verip onu yeniden gönderebilirsin.",
     "frogJoin": "İkinci oyun kolu: {{btn}} tuşuna bas, Kurbağa Prens yardıma gelsin",
     "frogJoined": "Kurbağa Prens yardıma zıplıyor!",
-    "frogLeft": "İkinci oyun kolu çıkarıldı. Kurbağa Prens zıplayarak gitti."
+    "frogLeft": "İkinci oyun kolu çıkarıldı. Kurbağa Prens zıplayarak gitti.",
+    "frogDown": "Kurbağa Prens çatıdan balçığa düştü ve bir sonraki oyuna kadar oyun dışı.",
+    "frogOut": "Kurbağa Prens oyun dışı. Yeni bir oyunda geri gelecek."
   },
   "backpack": {
     "title": "Mağaza",
@@ -110,7 +112,8 @@
     "super": "Kraliyet Kepçesi (Z)",
     "superDesc": "kurtardığın her {{n}} kasabalı için bir tane kazanırsın, en fazla {{max}} tane tutabilirsin. Çevrendeki {{r}} karelik alanda balçığı kepçeler; canı, tüpü, bombaları ve robo-oburları yeniler. Annenin evinin önündeki altın çemberde tencereyi boşaltır",
     "superHave": "stokta: {{n}}/{{max}}",
-    "superProgress": "sonraki: {{p}}/{{n}} kurtarılan"
+    "superProgress": "sonraki: {{p}}/{{n}} kurtarılan",
+    "frogToo": "🐸 kurbağaya da"
   },
   "results": {
     "win": "Tencere durdu!",
@@ -174,7 +177,8 @@
     "time": "Süre",
     "date": "Tarih",
     "empty": "Burası henüz boş. Bu seviyede bir oyun oyna!",
-    "place": "Sıran: {{place}}/{{max}}"
+    "place": "Sıran: {{place}}/{{max}}",
+    "duo": "iki kişilik"
   },
   "tagline": "Grimm Kardeşler'in masallarından esinlenilmiştir",
   "splash": {
@@ -246,7 +250,12 @@
     "pEater": "nişan aldığın robo-oburu al, yere koy ya da yeni bir tane sal",
     "pMenu": "pencerelerde: yön tuşları seçer, {{a}} onaylar, {{b}} geri döner",
     "pNoPad": "Bir oyun kolu bağla ve üzerindeki herhangi bir düğmeye bas",
-    "thumb": "Parmak Kız: gönder ya da geri çağır"
+    "thumb": "Parmak Kız: gönder ya da geri çağır",
+    "gFrog": "İkinci oyun kolu: Kurbağa Prens",
+    "frogJoin": "oyun sırasında katıl, sonra yandaki çatıya zıpla (avlunun üstünden diliyle çekilir)",
+    "frogMove": "çatıda yürü",
+    "frogSalt": "tuz tabancası: balçığa kendisi nişan alır, sağ çubuk yönü seçer",
+    "frogBall": "altın topu at"
   },
   "ach": {
     "title": "Başarımlar",

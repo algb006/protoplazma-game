@@ -73,7 +73,9 @@
     "thumbDown": "Thumbelina ditembak jatuh! Kamu bisa menerbangkannya lagi, ongkosnya satu robo-pelahap.",
     "frogJoin": "Gamepad kedua: tekan {{btn}} dan Pangeran Kodok akan datang membantu",
     "frogJoined": "Pangeran Kodok melompat membantu!",
-    "frogLeft": "Gamepad kedua terputus. Pangeran Kodok melompat pergi."
+    "frogLeft": "Gamepad kedua terputus. Pangeran Kodok melompat pergi.",
+    "frogDown": "Pangeran Kodok jatuh dari atap ke lendir dan keluar sampai permainan berikutnya.",
+    "frogOut": "Pangeran Kodok keluar. Dia kembali di permainan baru."
   },
   "backpack": {
     "title": "Toko",
@@ -108,7 +110,8 @@
     "super": "Centong Raja (Z)",
     "superDesc": "didapat setiap kali kamu menyelamatkan {{n}} warga, bisa disimpan sampai {{max}}. Mengeruk lendir dalam radius {{r}} petak di sekitarmu dan memulihkan darah, tabung, bom, serta robo-pelahap. Di lingkaran emas dekat rumah Ibu, centong ini mengeruk panci",
     "superHave": "{{n}} dari {{max}} di stok",
-    "superProgress": "berikutnya: {{p}}/{{n}} diselamatkan"
+    "superProgress": "berikutnya: {{p}}/{{n}} diselamatkan",
+    "frogToo": "🐸 kodok juga"
   },
   "results": {
     "win": "Pancinya berhenti!",
@@ -172,7 +175,8 @@
     "time": "Waktu",
     "date": "Tanggal",
     "empty": "Masih kosong. Ayo main di level ini!",
-    "place": "Peringkatmu: {{place}} dari {{max}}"
+    "place": "Peringkatmu: {{place}} dari {{max}}",
+    "duo": "berdua"
   },
   "tagline": "terinspirasi dari dongeng Grimm Bersaudara",
   "splash": {
@@ -244,7 +248,12 @@
     "pEater": "angkat robo-pelahap yang dibidik, taruh, atau lepaskan yang baru",
     "pMenu": "di jendela: D-pad memilih, {{a}} mengonfirmasi, {{b}} kembali",
     "pNoPad": "Sambungkan gamepad, lalu tekan tombol apa saja",
-    "thumb": "Thumbelina: terbangkan atau panggil pulang"
+    "thumb": "Thumbelina: terbangkan atau panggil pulang",
+    "gFrog": "Gamepad kedua: Pangeran Kodok",
+    "frogJoin": "gabung saat bermain, lalu lompat ke atap sebelah (di atas halaman dia menarik diri dengan lidah)",
+    "frogMove": "berjalan di atap",
+    "frogSalt": "penembak garam: membidik lendir sendiri, stik kanan memilih arah",
+    "frogBall": "lempar bola emas"
   },
   "ach": {
     "title": "Pencapaian",
