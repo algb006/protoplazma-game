@@ -5,7 +5,8 @@
     "play": "Main",
     "best": "Rekor: {{points}}",
     "seed": "Kota #{{seed}}",
-    "goal": "Rumah Ibu ada di tengah kota, dan lendir terus mengalir dari pintunya yang terbuka. Masuklah ke lingkaran emas di depan pintu dan keruk panci itu dengan Centong Raja. Centong didapat dengan menyelamatkan warga: bersihkan pintu sebuah rumah, keluarga di atapnya selamat, dan kamu pulih."
+    "goal": "Rumah Ibu ada di tengah kota, dan lendir terus mengalir dari pintunya yang terbuka. Masuklah ke lingkaran emas di depan pintu dan keruk panci itu dengan Centong Raja. Centong didapat dengan menyelamatkan warga: bersihkan pintu sebuah rumah, keluarga di atapnya selamat, dan kamu pulih.",
+    "exit": "Keluar"
   },
   "pause": {
     "title": "Jeda",
@@ -13,8 +14,8 @@
     "settings": "Pengaturan",
     "restart": "Mulai ulang",
     "toMenu": "Menu utama",
-    "hint": "Spasi atau Esc untuk lanjut · Tab untuk poin dan upgrade",
-    "hintPad": "{{start}} atau {{back}} untuk lanjut · {{view}} untuk poin dan upgrade",
+    "hint": "Spasi atau Esc untuk lanjut · Tab untuk toko",
+    "hintPad": "{{start}} atau {{back}} untuk lanjut · {{view}} untuk toko",
     "fullscreen": "Layar penuh"
   },
   "hud": {
@@ -66,7 +67,7 @@
     "ladleTooClose": "Terlalu dekat dengan pintu. Mundur ke lingkaran emas"
   },
   "backpack": {
-    "title": "Poin dan upgrade",
+    "title": "Toko",
     "points": "Poin: {{points}}",
     "level": "Lv {{level}}",
     "max": "Maks",
@@ -211,7 +212,7 @@
     "eaterOut": "lepaskan robo-pelahap / taruh yang sedang dibawa",
     "lmbEater": "Klik kiri pada pelahap (bidikan ✋)",
     "eaterTake": "angkat robo-pelahap",
-    "tab": "poin dan upgrade",
+    "tab": "toko",
     "pause": "jeda dan pengaturan",
     "tStick": "Jempol kiri jadi stik: jalan dan berputar",
     "tLook": "Geser jempol kanan untuk berputar dan membidik. Cubit dengan dua jari: kamera mendekat / menjauh",
@@ -221,7 +222,7 @@
     "tEater": "lepaskan robo-pelahap",
     "tCtx": "tombol kuning: angkat / taruh robo-pelahap",
     "tSuper": "Centong Raja",
-    "tBag": "poin dan upgrade",
+    "tBag": "toko",
     "tip1": "Bersihkan pintu rumah: keluarga di atapnya selamat dan kamu pulih.",
     "tip2": "Setiap warga yang kamu selamatkan membawamu lebih dekat ke Centong Raja 👑.",
     "tip3": "Simpan satu centong untuk babak akhir: centong itu dipakai di lingkaran emas di depan pintu rumah Ibu.",

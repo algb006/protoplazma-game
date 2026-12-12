@@ -5,7 +5,8 @@
     "play": "Oyna",
     "best": "Rekor: {{points}}",
     "seed": "Kasaba No. {{seed}}",
-    "goal": "Annenin evi kasabanın ortasında ve açık kapısından balçık akıyor. Kapının önündeki altın çembere gir ve tencereyi Kraliyet Kepçesi'yle boşalt. Kepçeleri kasabalıları kurtararak kazanırsın: bir evin kapısını temizle, çatıdaki aile kurtulur, sen de iyileşirsin."
+    "goal": "Annenin evi kasabanın ortasında ve açık kapısından balçık akıyor. Kapının önündeki altın çembere gir ve tencereyi Kraliyet Kepçesi'yle boşalt. Kepçeleri kasabalıları kurtararak kazanırsın: bir evin kapısını temizle, çatıdaki aile kurtulur, sen de iyileşirsin.",
+    "exit": "Çıkış"
   },
   "pause": {
     "title": "Duraklatıldı",
@@ -13,8 +14,8 @@
     "settings": "Ayarlar",
     "restart": "Yeniden başla",
     "toMenu": "Ana menü",
-    "hint": "Devam için Boşluk veya Esc · Puan ve geliştirmeler için Tab",
-    "hintPad": "Devam için {{start}} veya {{back}} · Puan ve geliştirmeler için {{view}}",
+    "hint": "Devam için Boşluk veya Esc · Mağaza için Tab",
+    "hintPad": "Devam için {{start}} veya {{back}} · Mağaza için {{view}}",
     "fullscreen": "Tam ekran"
   },
   "hud": {
@@ -67,7 +68,7 @@
     "ladleTooClose": "Kapıya çok yakınsın. Altın çembere geri çekil"
   },
   "backpack": {
-    "title": "Puan ve geliştirmeler",
+    "title": "Mağaza",
     "points": "Puan: {{points}}",
     "level": "Sv. {{level}}",
     "max": "Maks.",
@@ -213,7 +214,7 @@
     "eaterOut": "robo-obur sal / taşıdığını yere koy",
     "lmbEater": "Obura sol tık (✋ nişangâh)",
     "eaterTake": "robo-oburu al",
-    "tab": "puan ve geliştirmeler",
+    "tab": "mağaza",
     "pause": "duraklatma ve ayarlar",
     "tStick": "Sol başparmak analog çubuk: yürü ve dön",
     "tLook": "Dönmek ve nişan almak için sağ başparmağını kaydır. İki parmakla sıkıştır: kamerayı yaklaştır / uzaklaştır",
@@ -223,7 +224,7 @@
     "tEater": "robo-obur sal",
     "tCtx": "sarı düğme: robo-oburu al / yere koy",
     "tSuper": "Kraliyet Kepçesi",
-    "tBag": "puan ve geliştirmeler",
+    "tBag": "mağaza",
     "tip1": "Bir evin kapısını temizle: çatıdaki aile kurtulur, sen de iyileşirsin.",
     "tip2": "Kurtardığın kasabalılar sana Kraliyet Kepçesi 👑 kazandırır.",
     "tip3": "Bir kepçeyi finale sakla: onu annenin evinin kapısındaki altın çemberde kullanacaksın.",

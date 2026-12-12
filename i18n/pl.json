@@ -5,7 +5,8 @@
     "play": "Graj",
     "best": "Rekord: {{points}}",
     "seed": "Miasto nr {{seed}}",
-    "goal": "Dom mamy stoi w środku miasta, a z jego otwartych drzwi wylewa się maź. Wejdź do złotego kręgu przy drzwiach i zgarnij garnuszek Królewską Chochlą. Chochle dostajesz za uratowanych mieszkańców: oczyść drzwi domu, rodzina z dachu się uratuje, a ty się podleczysz."
+    "goal": "Dom mamy stoi w środku miasta, a z jego otwartych drzwi wylewa się maź. Wejdź do złotego kręgu przy drzwiach i zgarnij garnuszek Królewską Chochlą. Chochle dostajesz za uratowanych mieszkańców: oczyść drzwi domu, rodzina z dachu się uratuje, a ty się podleczysz.",
+    "exit": "Wyjdź"
   },
   "pause": {
     "title": "Pauza",
@@ -13,8 +14,8 @@
     "settings": "Ustawienia",
     "restart": "Zacznij od nowa",
     "toMenu": "Menu główne",
-    "hint": "Spacja lub Esc: wznów · Tab: punkty i ulepszenia",
-    "hintPad": "{{start}} lub {{back}}: wznów · {{view}}: punkty i ulepszenia",
+    "hint": "Spacja lub Esc: wznów · Tab: sklep",
+    "hintPad": "{{start}} lub {{back}}: wznów · {{view}}: sklep",
     "fullscreen": "Pełny ekran"
   },
   "hud": {
@@ -69,7 +70,7 @@
     "ladleTooClose": "Za blisko drzwi. Cofnij się do złotego kręgu"
   },
   "backpack": {
-    "title": "Punkty i ulepszenia",
+    "title": "Sklep",
     "points": "Punkty: {{points}}",
     "level": "Poz. {{level}}",
     "max": "Maks.",
@@ -217,7 +218,7 @@
     "eaterOut": "wypuść robożarłoka / postaw tego, którego niesiesz",
     "lmbEater": "LPM na żarłoka (celownik ✋)",
     "eaterTake": "podnieś robożarłoka",
-    "tab": "punkty i ulepszenia",
+    "tab": "sklep",
     "pause": "pauza i ustawienia",
     "tStick": "Lewy kciuk to gałka: chodzenie i obrót",
     "tLook": "Przesuwaj prawym kciukiem, żeby się obracać i celować. Zsuwaj i rozsuwaj dwa palce: kamera bliżej / dalej",
@@ -227,7 +228,7 @@
     "tEater": "wypuść robożarłoka",
     "tCtx": "żółty przycisk: podnieś / postaw robożarłoka",
     "tSuper": "Królewska Chochla",
-    "tBag": "punkty i ulepszenia",
+    "tBag": "sklep",
     "tip1": "Oczyść drzwi domu: rodzina z dachu się uratuje, a ty się podleczysz.",
     "tip2": "Za uratowanych mieszkańców dostajesz Królewską Chochlę 👑.",
     "tip3": "Jedną chochlę zachowaj na finał: używa się jej w złotym kręgu przy drzwiach domu mamy.",

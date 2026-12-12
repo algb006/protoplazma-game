@@ -5,7 +5,8 @@
     "play": "Jouer",
     "best": "Record : {{points}}",
     "seed": "Ville n° {{seed}}",
-    "goal": "La maison de maman est au centre de la ville, et de la glu coule par sa porte ouverte. Place-toi dans le cercle doré devant la porte et vide la marmite avec la Louche royale. Tu gagnes des louches en sauvant des habitants : dégage la porte d'une maison, la famille sur le toit est sauvée et tu te soignes."
+    "goal": "La maison de maman est au centre de la ville, et de la glu coule par sa porte ouverte. Place-toi dans le cercle doré devant la porte et vide la marmite avec la Louche royale. Tu gagnes des louches en sauvant des habitants : dégage la porte d'une maison, la famille sur le toit est sauvée et tu te soignes.",
+    "exit": "Quitter"
   },
   "pause": {
     "title": "Pause",
@@ -13,8 +14,8 @@
     "settings": "Paramètres",
     "restart": "Recommencer",
     "toMenu": "Menu principal",
-    "hint": "Espace ou Esc : reprendre · Tab : points et améliorations",
-    "hintPad": "{{start}} ou {{back}} : reprendre · {{view}} : points et améliorations",
+    "hint": "Espace ou Esc : reprendre · Tab : boutique",
+    "hintPad": "{{start}} ou {{back}} : reprendre · {{view}} : boutique",
     "fullscreen": "Plein écran"
   },
   "hud": {
@@ -67,7 +68,7 @@
     "ladleTooClose": "Trop près de la porte. Recule dans le cercle doré"
   },
   "backpack": {
-    "title": "Points et améliorations",
+    "title": "Boutique",
     "points": "Points : {{points}}",
     "level": "Niv. {{level}}",
     "max": "Max",
@@ -213,7 +214,7 @@
     "eaterOut": "lâcher un robo-glouton / poser celui que tu portes",
     "lmbEater": "Clic G sur un glouton (viseur ✋)",
     "eaterTake": "prendre un robo-glouton",
-    "tab": "points et améliorations",
+    "tab": "boutique",
     "pause": "pause et paramètres",
     "tStick": "Pouce gauche en joystick : marcher et tourner",
     "tLook": "Fais glisser le pouce droit pour tourner et viser. Pince à deux doigts pour rapprocher / éloigner la caméra",
@@ -223,7 +224,7 @@
     "tEater": "lâcher un robo-glouton",
     "tCtx": "bouton jaune : prendre / poser un robo-glouton",
     "tSuper": "Louche royale",
-    "tBag": "points et améliorations",
+    "tBag": "boutique",
     "tip1": "Dégage la porte d'une maison : la famille sur le toit est sauvée et tu te soignes.",
     "tip2": "Les habitants sauvés te rapportent la Louche royale 👑.",
     "tip3": "Garde une louche pour la fin : elle s'utilise dans le cercle doré devant la porte de la maison de maman.",

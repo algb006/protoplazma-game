@@ -5,7 +5,8 @@
     "play": "Gioca",
     "best": "Record: {{points}}",
     "seed": "Città n. {{seed}}",
-    "goal": "La casa della mamma è al centro della città e dalla porta aperta esce melma. Mettiti nel cerchio d'oro davanti alla porta e svuota il pentolino con il Mestolo Reale. I mestoli si guadagnano salvando gli abitanti: libera la porta di una casa, la famiglia sul tetto è salva e tu guarisci."
+    "goal": "La casa della mamma è al centro della città e dalla porta aperta esce melma. Mettiti nel cerchio d'oro davanti alla porta e svuota il pentolino con il Mestolo Reale. I mestoli si guadagnano salvando gli abitanti: libera la porta di una casa, la famiglia sul tetto è salva e tu guarisci.",
+    "exit": "Esci"
   },
   "pause": {
     "title": "Pausa",
@@ -13,8 +14,8 @@
     "settings": "Impostazioni",
     "restart": "Ricomincia",
     "toMenu": "Menu principale",
-    "hint": "Spazio o Esc: riprendi · Tab: punti e potenziamenti",
-    "hintPad": "{{start}} o {{back}}: riprendi · {{view}}: punti e potenziamenti",
+    "hint": "Spazio o Esc: riprendi · Tab: negozio",
+    "hintPad": "{{start}} o {{back}}: riprendi · {{view}}: negozio",
     "fullscreen": "Schermo intero"
   },
   "hud": {
@@ -67,7 +68,7 @@
     "ladleTooClose": "Troppo vicino alla porta. Torna nel cerchio d'oro"
   },
   "backpack": {
-    "title": "Punti e potenziamenti",
+    "title": "Negozio",
     "points": "Punti: {{points}}",
     "level": "Liv. {{level}}",
     "max": "Max",
@@ -213,7 +214,7 @@
     "eaterOut": "sguinzaglia un robo-mangione / metti giù quello che porti",
     "lmbEater": "Tasto sx su un mangione (mirino ✋)",
     "eaterTake": "prendi un robo-mangione",
-    "tab": "punti e potenziamenti",
+    "tab": "negozio",
     "pause": "pausa e impostazioni",
     "tStick": "Pollice sinistro sullo stick: cammina e girati",
     "tLook": "Scorri col pollice destro per girare e mirare. Pizzica con due dita per avvicinare / allontanare la telecamera",
@@ -223,7 +224,7 @@
     "tEater": "sguinzaglia un robo-mangione",
     "tCtx": "pulsante giallo: prendi / metti giù un robo-mangione",
     "tSuper": "Mestolo Reale",
-    "tBag": "punti e potenziamenti",
+    "tBag": "negozio",
     "tip1": "Libera la porta di una casa: la famiglia sul tetto è salva e tu guarisci.",
     "tip2": "Gli abitanti salvati ti fanno guadagnare il Mestolo Reale 👑.",
     "tip3": "Tieni un mestolo per il finale: si usa nel cerchio d'oro davanti alla porta della casa della mamma.",

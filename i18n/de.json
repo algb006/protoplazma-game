@@ -5,7 +5,8 @@
     "play": "Spielen",
     "best": "Rekord: {{points}}",
     "seed": "Stadt Nr. {{seed}}",
-    "goal": "Mamas Haus steht mitten in der Stadt, und aus der offenen Tür quillt Schleim. Stell dich in den goldenen Kreis vor der Tür und schöpf das Töpfchen mit der Königskelle aus. Die Kelle bekommst du für gerettete Bewohner: Mach die Tür eines Hauses frei, dann ist die Familie auf dem Dach gerettet und du wirst geheilt."
+    "goal": "Mamas Haus steht mitten in der Stadt, und aus der offenen Tür quillt Schleim. Stell dich in den goldenen Kreis vor der Tür und schöpf das Töpfchen mit der Königskelle aus. Die Kelle bekommst du für gerettete Bewohner: Mach die Tür eines Hauses frei, dann ist die Familie auf dem Dach gerettet und du wirst geheilt.",
+    "exit": "Beenden"
   },
   "pause": {
     "title": "Pause",
@@ -13,8 +14,8 @@
     "settings": "Einstellungen",
     "restart": "Neu starten",
     "toMenu": "Hauptmenü",
-    "hint": "Leertaste oder Esc: weiter · Tab: Punkte und Upgrades",
-    "hintPad": "{{start}} oder {{back}}: weiter · {{view}}: Punkte und Upgrades",
+    "hint": "Leertaste oder Esc: weiter · Tab: Laden",
+    "hintPad": "{{start}} oder {{back}}: weiter · {{view}}: Laden",
     "fullscreen": "Vollbild"
   },
   "hud": {
@@ -67,7 +68,7 @@
     "ladleTooClose": "Zu nah an der Tür. Geh zurück in den goldenen Kreis"
   },
   "backpack": {
-    "title": "Punkte und Upgrades",
+    "title": "Laden",
     "points": "Punkte: {{points}}",
     "level": "St. {{level}}",
     "max": "Max.",
@@ -213,7 +214,7 @@
     "eaterOut": "Robo-Fresser losschicken / den getragenen absetzen",
     "lmbEater": "LMT auf einen Fresser (Fadenkreuz ✋)",
     "eaterTake": "Robo-Fresser aufheben",
-    "tab": "Punkte und Upgrades",
+    "tab": "Laden",
     "pause": "Pause und Einstellungen",
     "tStick": "Linker Daumen als Stick: laufen und drehen",
     "tLook": "Mit dem rechten Daumen wischen: drehen und zielen. Mit zwei Fingern zoomen: Kamera näher / weiter weg",
@@ -223,7 +224,7 @@
     "tEater": "Robo-Fresser losschicken",
     "tCtx": "gelbe Taste: Robo-Fresser aufheben / absetzen",
     "tSuper": "Königskelle",
-    "tBag": "Punkte und Upgrades",
+    "tBag": "Laden",
     "tip1": "Mach die Tür eines Hauses frei, dann ist die Familie auf dem Dach gerettet und du wirst geheilt.",
     "tip2": "Gerettete Bewohner bringen dir die Königskelle 👑.",
     "tip3": "Heb eine Kelle fürs Finale auf: Die brauchst du im goldenen Kreis vor Mamas Haustür.",

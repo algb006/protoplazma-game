@@ -5,7 +5,8 @@
     "play": "Jogar",
     "best": "Recorde: {{points}}",
     "seed": "Cidade nº {{seed}}",
-    "goal": "A casa da mamãe fica no centro da cidade, e da porta aberta escorre gosma. Entre no círculo dourado junto à porta e esvazie a panelinha com a Concha Real. Você ganha conchas salvando moradores: limpe a porta de uma casa, a família do telhado se salva e você recupera a vida."
+    "goal": "A casa da mamãe fica no centro da cidade, e da porta aberta escorre gosma. Entre no círculo dourado junto à porta e esvazie a panelinha com a Concha Real. Você ganha conchas salvando moradores: limpe a porta de uma casa, a família do telhado se salva e você recupera a vida.",
+    "exit": "Sair"
   },
   "pause": {
     "title": "Pausa",
@@ -13,8 +14,8 @@
     "settings": "Configurações",
     "restart": "Recomeçar",
     "toMenu": "Menu principal",
-    "hint": "Espaço ou Esc para continuar · Tab para pontos e melhorias",
-    "hintPad": "{{start}} ou {{back}} para continuar · {{view}} para pontos e melhorias",
+    "hint": "Espaço ou Esc para continuar · Tab para a loja",
+    "hintPad": "{{start}} ou {{back}} para continuar · {{view}} para a loja",
     "fullscreen": "Tela cheia"
   },
   "hud": {
@@ -67,7 +68,7 @@
     "ladleTooClose": "Perto demais da porta. Volte para o círculo dourado"
   },
   "backpack": {
-    "title": "Pontos e melhorias",
+    "title": "Loja",
     "points": "Pontos: {{points}}",
     "level": "Nv. {{level}}",
     "max": "Máx.",
@@ -213,7 +214,7 @@
     "eaterOut": "soltar um robô-comilão / pôr no chão o que está carregando",
     "lmbEater": "Clique esq. no comilão (mira ✋)",
     "eaterTake": "pegar um robô-comilão",
-    "tab": "pontos e melhorias",
+    "tab": "loja",
     "pause": "pausa e configurações",
     "tStick": "Polegar esquerdo é o analógico: andar e virar",
     "tLook": "Deslize o polegar direito para virar e mirar. Pinça com dois dedos: câmera mais perto / mais longe",
@@ -223,7 +224,7 @@
     "tEater": "soltar um robô-comilão",
     "tCtx": "botão amarelo: pegar / pôr no chão um robô-comilão",
     "tSuper": "Concha Real",
-    "tBag": "pontos e melhorias",
+    "tBag": "loja",
     "tip1": "Limpe a porta de uma casa: a família do telhado se salva e você recupera a vida.",
     "tip2": "Moradores salvos rendem a Concha Real 👑.",
     "tip3": "Guarde uma concha para o final: ela é usada no círculo dourado junto à porta da casa da mamãe.",

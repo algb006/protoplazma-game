@@ -5,7 +5,8 @@
     "play": "Jugar",
     "best": "Récord: {{points}}",
     "seed": "Ciudad n.º {{seed}}",
-    "goal": "La casa de mamá está en el centro de la ciudad y por su puerta abierta sale baba. Ponte en el círculo dorado junto a la puerta y vacía la ollita con el Cucharón Real. Los cucharones se ganan rescatando vecinos: despeja la puerta de una casa, la familia del tejado se salva y tú te curas."
+    "goal": "La casa de mamá está en el centro de la ciudad y por su puerta abierta sale baba. Ponte en el círculo dorado junto a la puerta y vacía la ollita con el Cucharón Real. Los cucharones se ganan rescatando vecinos: despeja la puerta de una casa, la familia del tejado se salva y tú te curas.",
+    "exit": "Salir"
   },
   "pause": {
     "title": "Pausa",
@@ -13,8 +14,8 @@
     "settings": "Ajustes",
     "restart": "Reiniciar",
     "toMenu": "Menú principal",
-    "hint": "Espacio o Esc: seguir · Tab: puntos y mejoras",
-    "hintPad": "{{start}} o {{back}}: seguir · {{view}}: puntos y mejoras",
+    "hint": "Espacio o Esc: seguir · Tab: tienda",
+    "hintPad": "{{start}} o {{back}}: seguir · {{view}}: tienda",
     "fullscreen": "Pantalla completa"
   },
   "hud": {
@@ -67,7 +68,7 @@
     "ladleTooClose": "Demasiado cerca de la puerta. Retrocede al círculo dorado"
   },
   "backpack": {
-    "title": "Puntos y mejoras",
+    "title": "Tienda",
     "points": "Puntos: {{points}}",
     "level": "Nv. {{level}}",
     "max": "Máx.",
@@ -213,7 +214,7 @@
     "eaterOut": "soltar un robotragón / dejar el que llevas",
     "lmbEater": "Clic izq. en un tragón (mira ✋)",
     "eaterTake": "recoger un robotragón",
-    "tab": "puntos y mejoras",
+    "tab": "tienda",
     "pause": "pausa y ajustes",
     "tStick": "Pulgar izquierdo como joystick: caminar y girar",
     "tLook": "Desliza el pulgar derecho para girar y apuntar. Pellizca con dos dedos para acercar o alejar la cámara",
@@ -223,7 +224,7 @@
     "tEater": "soltar un robotragón",
     "tCtx": "botón amarillo: recoger / dejar un robotragón",
     "tSuper": "Cucharón Real",
-    "tBag": "puntos y mejoras",
+    "tBag": "tienda",
     "tip1": "Despeja la puerta de una casa: la familia del tejado se salva y tú te curas.",
     "tip2": "Los vecinos rescatados te dan el Cucharón Real 👑.",
     "tip3": "Guarda un cucharón para el final: se usa en el círculo dorado junto a la puerta de la casa de mamá.",
