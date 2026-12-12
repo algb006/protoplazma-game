@@ -30,3 +30,9 @@
 | [Sound Design Elements-Robot mechanism-021](https://freesound.org/s/813080/) | AudioPapkin | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clank_b |
 | [Donkey Bray](https://freesound.org/s/560692/) | StarNinjas37 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | donkey |
 | [Rooster Crow 1](https://freesound.org/s/435508/) | BenjaminNelan | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | rooster |
+| [Mini Quadcopter Flying Loop](https://freesound.org/s/383852/) | simeonradivoev | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | drone_loop |
+| [Swifts - Chimney Swift, Single](https://freesound.org/s/856266/) | TheKingOfGeeks360 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | chirp_a |
+| [R30-37-Group of Cave Swallows.wav](https://freesound.org/s/479613/) | craigsmith | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | chirp_b |
+| [Spray Bottle](https://freesound.org/s/212178/) | OwlStorm | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | spray_psh |
+| [Aerosol Spray](https://freesound.org/s/267709/) | WeeJee_vdH | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | spray_loop |
+| [Metal Clonk Ringing.wav](https://freesound.org/s/682141/) | HenKonen | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clonk |

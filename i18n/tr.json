@@ -66,7 +66,12 @@
     "superReadyPad": "👑 Kraliyet Kepçesi hazır! {{btn}} düğmesine bas, kepçele",
     "ladleZoneOnly": "Annenin evinin önünde kepçeyi sadece altın çemberden kullan",
     "ladleTooClose": "Kapıya çok yakınsın. Altın çembere geri çekil",
-    "bremen": "Bremen Mızıkacıları kurtuldu! Dediklerine göre Bremen’e gidiyorlarmış…"
+    "bremen": "Bremen Mızıkacıları kurtuldu! Dediklerine göre Bremen’e gidiyorlarmış…",
+    "thumbUnlocked": "Bir kırlangıç haber getirdi: robo-oburlarını geliştir, Parmak Kız da şehrin üstünde uçsun!",
+    "thumbReady": "🧚 Parmak Kız uçmaya hazır: R'ye bas",
+    "thumbReadyTouch": "🧚 Parmak Kız uçmaya hazır: 🧚 düğmesine dokun",
+    "thumbReadyPad": "🧚 Parmak Kız uçmaya hazır: {{btn}} düğmesine bas",
+    "thumbDown": "Parmak Kız'ı vurdular! Bir robo-obur daha verip onu yeniden gönderebilirsin."
   },
   "backpack": {
     "title": "Mağaza",
@@ -237,10 +242,12 @@
     "pBomb": "fırlatıcıyla nişan almak için basılı tut, ateşlemek için bırak, iptal için {{b}}",
     "pEater": "nişan aldığın robo-oburu al, yere koy ya da yeni bir tane sal",
     "pMenu": "pencerelerde: yön tuşları seçer, {{a}} onaylar, {{b}} geri döner",
-    "pNoPad": "Bir oyun kolu bağla ve üzerindeki herhangi bir düğmeye bas"
+    "pNoPad": "Bir oyun kolu bağla ve üzerindeki herhangi bir düğmeye bas",
+    "thumb": "Parmak Kız: gönder ya da geri çağır"
   },
   "ach": {
     "title": "Başarımlar",
-    "bremen": "Bremen Mızıkacıları"
+    "bremen": "Bremen Mızıkacıları",
+    "thumbelina": "Parmak Kız"
   }
 }

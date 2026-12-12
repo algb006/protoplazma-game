@@ -66,7 +66,12 @@
     "superReadyPad": "👑 Mestolo Reale pronto! {{btn}} per usarlo",
     "ladleZoneOnly": "Davanti alla casa della mamma, usa il mestolo solo dal cerchio d'oro",
     "ladleTooClose": "Troppo vicino alla porta. Torna nel cerchio d'oro",
-    "bremen": "I musicanti di Brema sono salvi! Si dice che fossero diretti a Brema…"
+    "bremen": "I musicanti di Brema sono salvi! Si dice che fossero diretti a Brema…",
+    "thumbUnlocked": "Una rondine porta notizie: potenzia i tuoi robo-mangioni e Pollicina volerà sulla città!",
+    "thumbReady": "🧚 Pollicina è pronta a volare: premi R",
+    "thumbReadyTouch": "🧚 Pollicina è pronta a volare: tocca 🧚",
+    "thumbReadyPad": "🧚 Pollicina è pronta a volare: premi {{btn}}",
+    "thumbDown": "Pollicina è stata abbattuta! Puoi farla volare di nuovo in cambio di un altro robo-mangione."
   },
   "backpack": {
     "title": "Negozio",
@@ -237,10 +242,12 @@
     "pBomb": "tieni premuto per mirare col lanciabombe, rilascia per sparare, {{b}} per annullare",
     "pEater": "prendi il robo-mangione che hai nel mirino, mettilo giù o sguinzagliane uno nuovo",
     "pMenu": "nelle finestre: la croce direzionale sceglie, {{a}} conferma, {{b}} torna indietro",
-    "pNoPad": "Collega un gamepad e premi un pulsante qualsiasi"
+    "pNoPad": "Collega un gamepad e premi un pulsante qualsiasi",
+    "thumb": "Pollicina: falla volare o richiamala"
   },
   "ach": {
     "title": "Obiettivi",
-    "bremen": "I musicanti di Brema"
+    "bremen": "I musicanti di Brema",
+    "thumbelina": "Pollicina"
   }
 }

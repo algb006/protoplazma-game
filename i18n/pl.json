@@ -68,7 +68,12 @@
     "superReadyPad": "👑 Królewska Chochla gotowa! {{btn}}: zgarnij",
     "ladleZoneOnly": "Przy domu mamy użyj chochli ze złotego kręgu",
     "ladleTooClose": "Za blisko drzwi. Cofnij się do złotego kręgu",
-    "bremen": "Muzykanci z Bremy uratowani! Podobno szli do Bremy…"
+    "bremen": "Muzykanci z Bremy uratowani! Podobno szli do Bremy…",
+    "thumbUnlocked": "Jaskółka przyniosła wieść: ulepsz robożarłoki, a nad miastem poleci Calineczka!",
+    "thumbReady": "🧚 Calineczka gotowa do lotu: wciśnij R",
+    "thumbReadyTouch": "🧚 Calineczka gotowa do lotu: stuknij 🧚",
+    "thumbReadyPad": "🧚 Calineczka gotowa do lotu: wciśnij {{btn}}",
+    "thumbDown": "Calineczka zestrzelona! Możesz wysłać ją znowu za kolejnego robożarłoka."
   },
   "backpack": {
     "title": "Sklep",
@@ -241,10 +246,12 @@
     "pBomb": "przytrzymaj: celuj granatnikiem, puść: strzał, {{b}}: anuluj",
     "pEater": "podnieś robożarłoka, w którego celujesz, postaw go albo wypuść nowego",
     "pMenu": "w oknach: krzyżak wybiera, {{a}} zatwierdza, {{b}} cofa",
-    "pNoPad": "Podłącz pada i wciśnij na nim dowolny przycisk"
+    "pNoPad": "Podłącz pada i wciśnij na nim dowolny przycisk",
+    "thumb": "Calineczka: wyślij albo przywołaj"
   },
   "ach": {
     "title": "Osiągnięcia",
-    "bremen": "Muzykanci z Bremy"
+    "bremen": "Muzykanci z Bremy",
+    "thumbelina": "Calineczka"
   }
 }

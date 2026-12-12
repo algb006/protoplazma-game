@@ -66,7 +66,12 @@
     "superReadyPad": "👑 Königskelle bereit! {{btn}} zum Schöpfen",
     "ladleZoneOnly": "Vor Mamas Haus schöpft die Kelle nur im goldenen Kreis",
     "ladleTooClose": "Zu nah an der Tür. Geh zurück in den goldenen Kreis",
-    "bremen": "Die Bremer Stadtmusikanten sind gerettet! Angeblich waren sie unterwegs nach Bremen …"
+    "bremen": "Die Bremer Stadtmusikanten sind gerettet! Angeblich waren sie unterwegs nach Bremen …",
+    "thumbUnlocked": "Eine Schwalbe bringt Neuigkeiten: Rüste deine Robo-Fresser auf, dann fliegt Däumelinchen über die Stadt!",
+    "thumbReady": "🧚 Däumelinchen ist startklar: drück R",
+    "thumbReadyTouch": "🧚 Däumelinchen ist startklar: tipp auf 🧚",
+    "thumbReadyPad": "🧚 Däumelinchen ist startklar: drück {{btn}}",
+    "thumbDown": "Däumelinchen wurde abgeschossen! Für einen weiteren Robo-Fresser kannst du sie wieder losschicken."
   },
   "backpack": {
     "title": "Laden",
@@ -237,10 +242,12 @@
     "pBomb": "halten: mit dem Bombenwerfer zielen, loslassen: feuern, {{b}}: abbrechen",
     "pEater": "anvisierten Robo-Fresser aufheben, absetzen oder einen neuen losschicken",
     "pMenu": "in Fenstern: Steuerkreuz wählt, {{a}} bestätigt, {{b}} geht zurück",
-    "pNoPad": "Schließ ein Gamepad an und drück eine beliebige Taste darauf"
+    "pNoPad": "Schließ ein Gamepad an und drück eine beliebige Taste darauf",
+    "thumb": "Däumelinchen: losschicken oder zurückrufen"
   },
   "ach": {
     "title": "Erfolge",
-    "bremen": "Die Bremer Stadtmusikanten"
+    "bremen": "Die Bremer Stadtmusikanten",
+    "thumbelina": "Däumelinchen"
   }
 }

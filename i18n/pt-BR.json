@@ -66,7 +66,12 @@
     "superReadyPad": "👑 Concha Real pronta! Aperte {{btn}} para usar",
     "ladleZoneOnly": "Perto da casa da mamãe, use a concha só de dentro do círculo dourado",
     "ladleTooClose": "Perto demais da porta. Volte para o círculo dourado",
-    "bremen": "Os Músicos de Bremen estão salvos! Dizem que iam para Bremen…"
+    "bremen": "Os Músicos de Bremen estão salvos! Dizem que iam para Bremen…",
+    "thumbUnlocked": "Uma andorinha trouxe notícias: melhore seus robôs-comilões e a Polegarzinha vai voar sobre a cidade!",
+    "thumbReady": "🧚 Polegarzinha está pronta para voar: aperte R",
+    "thumbReadyTouch": "🧚 Polegarzinha está pronta para voar: toque em 🧚",
+    "thumbReadyPad": "🧚 Polegarzinha está pronta para voar: aperte {{btn}}",
+    "thumbDown": "Derrubaram a Polegarzinha! Você pode mandá-la de novo em troca de mais um robô-comilão."
   },
   "backpack": {
     "title": "Loja",
@@ -237,10 +242,12 @@
     "pBomb": "segure para mirar o lança-granadas, solte para disparar, {{b}} para cancelar",
     "pEater": "pegar o robô-comilão na mira, pôr no chão ou soltar um novo",
     "pMenu": "nas janelas: o direcional escolhe, {{a}} confirma, {{b}} volta",
-    "pNoPad": "Conecte um controle e aperte qualquer botão nele"
+    "pNoPad": "Conecte um controle e aperte qualquer botão nele",
+    "thumb": "Polegarzinha: mandar voar ou chamar de volta"
   },
   "ach": {
     "title": "Conquistas",
-    "bremen": "Os Músicos de Bremen"
+    "bremen": "Os Músicos de Bremen",
+    "thumbelina": "Polegarzinha"
   }
 }

@@ -65,7 +65,12 @@
     "superReadyPad": "👑 Centong Raja siap! Tekan {{btn}} untuk mengeruk",
     "ladleZoneOnly": "Di dekat rumah Ibu, pakai centong dari dalam lingkaran emas",
     "ladleTooClose": "Terlalu dekat dengan pintu. Mundur ke lingkaran emas",
-    "bremen": "Para Musisi Kota Bremen selamat! Katanya mereka sedang menuju Bremen…"
+    "bremen": "Para Musisi Kota Bremen selamat! Katanya mereka sedang menuju Bremen…",
+    "thumbUnlocked": "Seekor burung layang-layang membawa kabar: tingkatkan robo-pelahapmu, dan Thumbelina akan terbang di atas kota!",
+    "thumbReady": "🧚 Thumbelina siap terbang: tekan R",
+    "thumbReadyTouch": "🧚 Thumbelina siap terbang: ketuk 🧚",
+    "thumbReadyPad": "🧚 Thumbelina siap terbang: tekan {{btn}}",
+    "thumbDown": "Thumbelina ditembak jatuh! Kamu bisa menerbangkannya lagi, ongkosnya satu robo-pelahap."
   },
   "backpack": {
     "title": "Toko",
@@ -235,10 +240,12 @@
     "pBomb": "tahan untuk membidik dengan peluncur, lepas untuk menembak, {{b}} untuk batal",
     "pEater": "angkat robo-pelahap yang dibidik, taruh, atau lepaskan yang baru",
     "pMenu": "di jendela: D-pad memilih, {{a}} mengonfirmasi, {{b}} kembali",
-    "pNoPad": "Sambungkan gamepad, lalu tekan tombol apa saja"
+    "pNoPad": "Sambungkan gamepad, lalu tekan tombol apa saja",
+    "thumb": "Thumbelina: terbangkan atau panggil pulang"
   },
   "ach": {
     "title": "Pencapaian",
-    "bremen": "Para Musisi Kota Bremen"
+    "bremen": "Para Musisi Kota Bremen",
+    "thumbelina": "Thumbelina"
   }
 }

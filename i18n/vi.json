@@ -65,7 +65,12 @@
     "superReadyPad": "👑 Muôi Hoàng Gia sẵn sàng! Bấm {{btn}} để múc",
     "ladleZoneOnly": "Ở nhà Mẹ, muôi chỉ múc được từ trong vòng tròn vàng",
     "ladleTooClose": "Gần cửa quá. Lùi lại vào vòng tròn vàng",
-    "bremen": "Những nhạc sĩ thành Bremen đã được cứu! Nghe đồn họ đang trên đường tới Bremen…"
+    "bremen": "Những nhạc sĩ thành Bremen đã được cứu! Nghe đồn họ đang trên đường tới Bremen…",
+    "thumbUnlocked": "Chim én mang tin tới: nâng cấp robot háu ăn đi, rồi Cô bé Tí Hon sẽ bay khắp thị trấn!",
+    "thumbReady": "🧚 Cô bé Tí Hon sẵn sàng bay: bấm R",
+    "thumbReadyTouch": "🧚 Cô bé Tí Hon sẵn sàng bay: chạm vào 🧚",
+    "thumbReadyPad": "🧚 Cô bé Tí Hon sẵn sàng bay: bấm {{btn}}",
+    "thumbDown": "Cô bé Tí Hon bị bắn rơi rồi! Bạn có thể thả cô bé bay lần nữa, đổi lấy một robot háu ăn khác."
   },
   "backpack": {
     "title": "Cửa hàng",
@@ -235,10 +240,12 @@
     "pBomb": "giữ để ngắm súng phóng bom, thả để bắn, {{b}} để hủy",
     "pEater": "nhấc con háu ăn bạn đang ngắm, đặt nó xuống hoặc thả con mới",
     "pMenu": "trong các cửa sổ: D-pad để chọn, {{a}} để bấm, {{b}} để quay lại",
-    "pNoPad": "Kết nối tay cầm rồi bấm một nút bất kỳ trên đó"
+    "pNoPad": "Kết nối tay cầm rồi bấm một nút bất kỳ trên đó",
+    "thumb": "Cô bé Tí Hon: thả bay hoặc gọi về"
   },
   "ach": {
     "title": "Thành tích",
-    "bremen": "Những nhạc sĩ thành Bremen"
+    "bremen": "Những nhạc sĩ thành Bremen",
+    "thumbelina": "Cô bé Tí Hon"
   }
 }
