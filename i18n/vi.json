@@ -70,7 +70,10 @@
     "thumbReady": "🧚 Cô bé Tí Hon sẵn sàng bay: bấm R",
     "thumbReadyTouch": "🧚 Cô bé Tí Hon sẵn sàng bay: chạm vào 🧚",
     "thumbReadyPad": "🧚 Cô bé Tí Hon sẵn sàng bay: bấm {{btn}}",
-    "thumbDown": "Cô bé Tí Hon bị bắn rơi rồi! Bạn có thể thả cô bé bay lần nữa, đổi lấy một robot háu ăn khác."
+    "thumbDown": "Cô bé Tí Hon bị bắn rơi rồi! Bạn có thể thả cô bé bay lần nữa, đổi lấy một robot háu ăn khác.",
+    "frogJoin": "Tay cầm thứ hai: bấm {{btn}} để Hoàng tử Ếch đến giúp",
+    "frogJoined": "Hoàng tử Ếch nhảy vào giúp!",
+    "frogLeft": "Tay cầm thứ hai đã ngắt kết nối. Hoàng tử Ếch nhảy đi mất rồi."
   },
   "backpack": {
     "title": "Cửa hàng",

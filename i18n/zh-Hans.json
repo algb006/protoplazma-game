@@ -70,7 +70,10 @@
     "thumbReady": "🧚 拇指姑娘准备起飞！按R",
     "thumbReadyTouch": "🧚 拇指姑娘准备起飞！点🧚",
     "thumbReadyPad": "🧚 拇指姑娘准备起飞！按{{btn}}",
-    "thumbDown": "拇指姑娘被打下来了！再用一个吃货机器人，就能让她重新起飞。"
+    "thumbDown": "拇指姑娘被打下来了！再用一个吃货机器人，就能让她重新起飞。",
+    "frogJoin": "第二个手柄：按 {{btn}}，青蛙王子就会来帮忙",
+    "frogJoined": "青蛙王子跳来帮忙了！",
+    "frogLeft": "第二个手柄已断开。青蛙王子蹦走了。"
   },
   "backpack": {
     "title": "商店",

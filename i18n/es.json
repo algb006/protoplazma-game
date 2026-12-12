@@ -71,7 +71,10 @@
     "thumbReady": "🧚 Pulgarcita está lista para volar: pulsa R",
     "thumbReadyTouch": "🧚 Pulgarcita está lista para volar: toca 🧚",
     "thumbReadyPad": "🧚 Pulgarcita está lista para volar: pulsa {{btn}}",
-    "thumbDown": "¡Han derribado a Pulgarcita! Puedes volver a enviarla a cambio de otro robotragón."
+    "thumbDown": "¡Han derribado a Pulgarcita! Puedes volver a enviarla a cambio de otro robotragón.",
+    "frogJoin": "Segundo mando: pulsa {{btn}} y el Príncipe Rana vendrá a ayudar",
+    "frogJoined": "¡El Príncipe Rana salta a ayudar!",
+    "frogLeft": "Segundo mando desconectado. El Príncipe Rana se fue saltando."
   },
   "backpack": {
     "title": "Tienda",

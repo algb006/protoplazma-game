@@ -73,7 +73,10 @@
     "thumbReady": "🧚 Calineczka gotowa do lotu: wciśnij R",
     "thumbReadyTouch": "🧚 Calineczka gotowa do lotu: stuknij 🧚",
     "thumbReadyPad": "🧚 Calineczka gotowa do lotu: wciśnij {{btn}}",
-    "thumbDown": "Calineczka zestrzelona! Możesz wysłać ją znowu za kolejnego robożarłoka."
+    "thumbDown": "Calineczka zestrzelona! Możesz wysłać ją znowu za kolejnego robożarłoka.",
+    "frogJoin": "Drugi pad: naciśnij {{btn}}, a na pomoc przyjdzie Żabi Król",
+    "frogJoined": "Żabi Król skacze na pomoc!",
+    "frogLeft": "Drugi pad odłączony. Żabi Król odskakał."
   },
   "backpack": {
     "title": "Sklep",

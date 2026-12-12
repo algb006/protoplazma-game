@@ -71,7 +71,10 @@
     "thumbReady": "🧚 Däumelinchen ist startklar: drück R",
     "thumbReadyTouch": "🧚 Däumelinchen ist startklar: tipp auf 🧚",
     "thumbReadyPad": "🧚 Däumelinchen ist startklar: drück {{btn}}",
-    "thumbDown": "Däumelinchen wurde abgeschossen! Für einen weiteren Robo-Fresser kannst du sie wieder losschicken."
+    "thumbDown": "Däumelinchen wurde abgeschossen! Für einen weiteren Robo-Fresser kannst du sie wieder losschicken.",
+    "frogJoin": "Zweites Gamepad: Drück {{btn}}, dann kommt der Froschkönig zu Hilfe",
+    "frogJoined": "Der Froschkönig springt zu Hilfe!",
+    "frogLeft": "Zweites Gamepad getrennt. Der Froschkönig ist davongehüpft."
   },
   "backpack": {
     "title": "Laden",

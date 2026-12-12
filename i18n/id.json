@@ -70,7 +70,10 @@
     "thumbReady": "🧚 Thumbelina siap terbang: tekan R",
     "thumbReadyTouch": "🧚 Thumbelina siap terbang: ketuk 🧚",
     "thumbReadyPad": "🧚 Thumbelina siap terbang: tekan {{btn}}",
-    "thumbDown": "Thumbelina ditembak jatuh! Kamu bisa menerbangkannya lagi, ongkosnya satu robo-pelahap."
+    "thumbDown": "Thumbelina ditembak jatuh! Kamu bisa menerbangkannya lagi, ongkosnya satu robo-pelahap.",
+    "frogJoin": "Gamepad kedua: tekan {{btn}} dan Pangeran Kodok akan datang membantu",
+    "frogJoined": "Pangeran Kodok melompat membantu!",
+    "frogLeft": "Gamepad kedua terputus. Pangeran Kodok melompat pergi."
   },
   "backpack": {
     "title": "Toko",

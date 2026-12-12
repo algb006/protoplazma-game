@@ -71,7 +71,10 @@
     "thumbReady": "🧚 Poucette est prête à s'envoler : appuie sur R",
     "thumbReadyTouch": "🧚 Poucette est prête à s'envoler : touche 🧚",
     "thumbReadyPad": "🧚 Poucette est prête à s'envoler : appuie sur {{btn}}",
-    "thumbDown": "Poucette a été abattue ! Tu peux la renvoyer contre un autre robo-glouton."
+    "thumbDown": "Poucette a été abattue ! Tu peux la renvoyer contre un autre robo-glouton.",
+    "frogJoin": "Deuxième manette : appuie sur {{btn}} et le Roi Grenouille viendra t’aider",
+    "frogJoined": "Le Roi Grenouille bondit à la rescousse !",
+    "frogLeft": "Deuxième manette déconnectée. Le Roi Grenouille est reparti en sautillant."
   },
   "backpack": {
     "title": "Boutique",

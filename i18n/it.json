@@ -71,7 +71,10 @@
     "thumbReady": "🧚 Pollicina è pronta a volare: premi R",
     "thumbReadyTouch": "🧚 Pollicina è pronta a volare: tocca 🧚",
     "thumbReadyPad": "🧚 Pollicina è pronta a volare: premi {{btn}}",
-    "thumbDown": "Pollicina è stata abbattuta! Puoi farla volare di nuovo in cambio di un altro robo-mangione."
+    "thumbDown": "Pollicina è stata abbattuta! Puoi farla volare di nuovo in cambio di un altro robo-mangione.",
+    "frogJoin": "Secondo controller: premi {{btn}} e il Principe Ranocchio verrà ad aiutare",
+    "frogJoined": "Il Principe Ranocchio salta in aiuto!",
+    "frogLeft": "Secondo controller scollegato. Il Principe Ranocchio se n’è andato saltellando."
   },
   "backpack": {
     "title": "Negozio",

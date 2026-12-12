@@ -36,3 +36,9 @@
 | [Spray Bottle](https://freesound.org/s/212178/) | OwlStorm | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | spray_psh |
 | [Aerosol Spray](https://freesound.org/s/267709/) | WeeJee_vdH | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | spray_loop |
 | [Metal Clonk Ringing.wav](https://freesound.org/s/682141/) | HenKonen | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | clonk |
+| [frog.mp3](https://freesound.org/s/251938/) | BinaryMonkFlint | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | croak_a |
+| [Croak Sound Effect](https://freesound.org/s/502531/) | mdfrenchij | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | croak_b |
+| [Frog.ogg](https://freesound.org/s/536759/) | egomassive | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | croak_c |
+| [Wet Splat 1.mp3](https://freesound.org/s/495118/) | nebulasnails | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | slap_a |
+| [Wet Splat 2.mp3](https://freesound.org/s/495117/) | nebulasnails | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | slap_b |
+| [Cute Bounce Jump.wav](https://freesound.org/s/618961/) | Hemplock | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | hop |

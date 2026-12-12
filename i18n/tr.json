@@ -71,7 +71,10 @@
     "thumbReady": "🧚 Parmak Kız uçmaya hazır: R'ye bas",
     "thumbReadyTouch": "🧚 Parmak Kız uçmaya hazır: 🧚 düğmesine dokun",
     "thumbReadyPad": "🧚 Parmak Kız uçmaya hazır: {{btn}} düğmesine bas",
-    "thumbDown": "Parmak Kız'ı vurdular! Bir robo-obur daha verip onu yeniden gönderebilirsin."
+    "thumbDown": "Parmak Kız'ı vurdular! Bir robo-obur daha verip onu yeniden gönderebilirsin.",
+    "frogJoin": "İkinci oyun kolu: {{btn}} tuşuna bas, Kurbağa Prens yardıma gelsin",
+    "frogJoined": "Kurbağa Prens yardıma zıplıyor!",
+    "frogLeft": "İkinci oyun kolu çıkarıldı. Kurbağa Prens zıplayarak gitti."
   },
   "backpack": {
     "title": "Mağaza",

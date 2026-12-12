@@ -71,7 +71,10 @@
     "thumbReady": "🧚 Polegarzinha está pronta para voar: aperte R",
     "thumbReadyTouch": "🧚 Polegarzinha está pronta para voar: toque em 🧚",
     "thumbReadyPad": "🧚 Polegarzinha está pronta para voar: aperte {{btn}}",
-    "thumbDown": "Derrubaram a Polegarzinha! Você pode mandá-la de novo em troca de mais um robô-comilão."
+    "thumbDown": "Derrubaram a Polegarzinha! Você pode mandá-la de novo em troca de mais um robô-comilão.",
+    "frogJoin": "Segundo controle: aperte {{btn}} e o Príncipe Sapo vem ajudar",
+    "frogJoined": "O Príncipe Sapo pula para ajudar!",
+    "frogLeft": "Segundo controle desconectado. O Príncipe Sapo foi embora pulando."
   },
   "backpack": {
     "title": "Loja",
