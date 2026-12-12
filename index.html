@@ -36,12 +36,37 @@
    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
   </script>
   <meta name="claude:search" content="A third-person 3D browser game: Red Riding Hood with a flamethrower, virus bombs and robot-dog eaters makes her way through a fairy-tale German town flooded with yellow-green goo to her mom's house with the magic pot and scoops it up with the Royal Ladle, rescuing families on the roofs and cats in the trees on the way. Over-the-shoulder camera, mouse and keyboard or touch controls on phones. Plays like a third-person shooter." />
-  <script type="module" crossorigin src="./assets/index-YccXbn9p.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bpumd8Iw.css">
+  <script type="module" crossorigin src="./assets/index-BafP4RWd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DzsiDhER.css">
 </head>
 <body>
   <div id="game"></div>
   <div id="ui"></div>
   <noscript><h1>Protoplazma — inspired by the Brothers Grimm</h1><p>A free 3D browser game inspired by the Brothers Grimm tales “Sweet Porridge” and “Little Red Riding Hood”. Mom got the spell wrong, and the magic pot flooded the town with angry protoplasm. Armed with a flamethrower, virus bombs and robo-eaters (robot dogs with huge jaws), Red Riding Hood rescues families from rooftops and cats from trees. Play on a computer or phone, in 15 languages.</p><p>The game needs JavaScript and WebGL.</p></noscript>
+  <script>
+  // Boot guard (plain ES5, runs even where the game's code cannot): old TV boxes ship old WebViews.
+  // If nothing of the game is up after 40 s, or a script error happens before, show why and the browser version.
+  (function () {
+    var errs = [], shown = false;
+    function up() { return window.world || document.querySelector('#view, .splash, .card.menu, .pro-skip, #errbox'); } // the game's code is running
+    function show() {
+      if (shown || up()) return;
+      shown = true;
+      var m = (navigator.userAgent.match(/Chrome\/([0-9.]+)/) || [])[1] || '?';
+      var d = document.createElement('div');
+      d.setAttribute('style', 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:99999;background:#1b1f14;color:#e8f0c8;font:16px/1.45 sans-serif;padding:24px;overflow:auto');
+      d.innerHTML = '<h2 style="margin:0 0 10px">Игра не запустилась · The game could not start</h2>' +
+        '<p>Скорее всего, на устройстве старый встроенный браузер. Обнови «Android System WebView» (или Chrome) в Google Play и запусти игру снова.</p>' +
+        '<p>Most likely the device has an old built-in browser. Update “Android System WebView” (or Chrome) from Google Play and start the game again.</p>' +
+        '<p style="opacity:.8">Chrome ' + m + ' · ' + navigator.userAgent.replace(/</g, '&lt;') + '</p>' +
+        '<pre style="white-space:pre-wrap;opacity:.8">' + errs.join('\n').replace(/</g, '&lt;').slice(0, 2000) + '</pre>';
+      (document.body || document.documentElement).appendChild(d);
+      var iv = setInterval(function () { if (up()) { d.parentNode && d.parentNode.removeChild(d); clearInterval(iv); } }, 1000); // it was only slow
+    }
+    window.addEventListener('error', function (e) { errs.push(String(e.message || e) + (e.filename ? ' @ ' + e.filename.split('/').pop() + ':' + e.lineno : '')); if (e.message && /SyntaxError|Unexpected|is not defined|is not a function/.test(String(e.message)) && !up()) setTimeout(show, 1500); }, true);
+    window.addEventListener('unhandledrejection', function (e) { errs.push('promise: ' + String(e.reason && (e.reason.message || e.reason))); });
+    setTimeout(show, 60000);
+  })();
+  </script>
 </body>
 </html>
