@@ -28,7 +28,8 @@
     "far3": "loin",
     "far4": "très loin",
     "lockHint": "Clique sur le jeu pour le contrôler à la souris",
-    "soundBlocked": "🔇 Pour activer le son, touche l’écran, appuie sur OK de la télécommande ou sur n’importe quelle touche"
+    "soundBlocked": "🔇 Pour activer le son, touche l’écran, appuie sur OK de la télécommande ou sur n’importe quelle touche",
+    "dead": "Habitants perdus"
   },
   "btn": {
     "bomb": "Bombe",
@@ -124,6 +125,7 @@
     "loseNoLadle": "Plus de louches, et trop peu d'habitants sur les toits pour en gagner une autre. Plus rien ne peut arrêter la marmite.",
     "time": "Temps : {{time}}",
     "people": "Habitants sauvés : {{n}}",
+    "dead": "Habitants perdus : {{n}}",
     "dogs": "Chiens : {{n}}",
     "cats": "Chats : {{n}}",
     "points": "Points : {{points}}",

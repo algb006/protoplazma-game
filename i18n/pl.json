@@ -28,7 +28,8 @@
     "far3": "daleko",
     "far4": "bardzo daleko",
     "lockHint": "Kliknij grę, żeby sterować myszą",
-    "soundBlocked": "🔇 Żeby włączyć dźwięk, dotknij ekranu, wciśnij OK na pilocie albo dowolny klawisz"
+    "soundBlocked": "🔇 Żeby włączyć dźwięk, dotknij ekranu, wciśnij OK na pilocie albo dowolny klawisz",
+    "dead": "Utraceni mieszkańcy"
   },
   "btn": {
     "bomb": "Bomba",
@@ -128,6 +129,7 @@
     "loseNoLadle": "Nie została ani jedna chochla, a na dachach jest za mało mieszkańców, żeby zdobyć nową. Garnuszka nie ma już czym zatrzymać.",
     "time": "Czas: {{time}}",
     "people": "Uratowani mieszkańcy: {{n}}",
+    "dead": "Utraceni mieszkańcy: {{n}}",
     "dogs": "Psy: {{n}}",
     "cats": "Koty: {{n}}",
     "points": "Punkty: {{points}}",

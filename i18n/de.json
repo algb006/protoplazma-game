@@ -28,7 +28,8 @@
     "far3": "weit",
     "far4": "sehr weit",
     "lockHint": "Klick ins Spiel, um mit der Maus zu steuern",
-    "soundBlocked": "🔇 Für Ton: Tipp auf den Bildschirm, drück OK auf der Fernbedienung oder eine beliebige Taste"
+    "soundBlocked": "🔇 Für Ton: Tipp auf den Bildschirm, drück OK auf der Fernbedienung oder eine beliebige Taste",
+    "dead": "Verlorene Bewohner"
   },
   "btn": {
     "bomb": "Bombe",
@@ -124,6 +125,7 @@
     "loseNoLadle": "Keine Kellen mehr, und auf den Dächern sitzen zu wenige Bewohner für eine neue. Jetzt hält nichts mehr das Töpfchen auf.",
     "time": "Zeit: {{time}}",
     "people": "Gerettete Bewohner: {{n}}",
+    "dead": "Verlorene Bewohner: {{n}}",
     "dogs": "Hunde: {{n}}",
     "cats": "Katzen: {{n}}",
     "points": "Punkte: {{points}}",

@@ -28,7 +28,8 @@
     "far3": "xa",
     "far4": "rất xa",
     "lockHint": "Nhấp vào game để điều khiển bằng chuột",
-    "soundBlocked": "🔇 Chạm vào màn hình, bấm OK trên điều khiển hoặc phím bất kỳ để bật âm thanh"
+    "soundBlocked": "🔇 Chạm vào màn hình, bấm OK trên điều khiển hoặc phím bất kỳ để bật âm thanh",
+    "dead": "Người dân không cứu kịp"
   },
   "btn": {
     "bomb": "Bom",
@@ -122,6 +123,7 @@
     "loseNoLadle": "Hết muôi rồi, mà người dân trên mái còn quá ít để kiếm thêm cái mới. Giờ chẳng gì ngăn được chiếc nồi nữa.",
     "time": "Thời gian: {{time}}",
     "people": "Người dân được cứu: {{n}}",
+    "dead": "Người dân không cứu kịp: {{n}}",
     "dogs": "Chó: {{n}}",
     "cats": "Mèo: {{n}}",
     "points": "Điểm: {{points}}",

@@ -28,7 +28,8 @@
     "far3": "longe",
     "far4": "muito longe",
     "lockHint": "Clique no jogo para controlar com o mouse",
-    "soundBlocked": "🔇 Para ligar o som, toque na tela, aperte OK no controle remoto ou qualquer tecla"
+    "soundBlocked": "🔇 Para ligar o som, toque na tela, aperte OK no controle remoto ou qualquer tecla",
+    "dead": "Moradores perdidos"
   },
   "btn": {
     "bomb": "Bomba",
@@ -124,6 +125,7 @@
     "loseNoLadle": "Não sobrou nenhuma concha, e há poucos moradores nos telhados para ganhar outra. Agora nada segura a panelinha.",
     "time": "Tempo: {{time}}",
     "people": "Moradores salvos: {{n}}",
+    "dead": "Moradores perdidos: {{n}}",
     "dogs": "Cães: {{n}}",
     "cats": "Gatos: {{n}}",
     "points": "Pontos: {{points}}",

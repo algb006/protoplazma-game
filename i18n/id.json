@@ -28,7 +28,8 @@
     "far3": "jauh",
     "far4": "jauh sekali",
     "lockHint": "Klik game untuk mengendalikan dengan mouse",
-    "soundBlocked": "🔇 Untuk menyalakan suara, ketuk layar, tekan OK di remote, atau tekan tombol apa saja"
+    "soundBlocked": "🔇 Untuk menyalakan suara, ketuk layar, tekan OK di remote, atau tekan tombol apa saja",
+    "dead": "Warga yang hilang"
   },
   "btn": {
     "bomb": "Bom",
@@ -122,6 +123,7 @@
     "loseNoLadle": "Centong sudah habis, dan warga di atap terlalu sedikit untuk mendapat yang baru. Kini tak ada lagi yang bisa menghentikan panci.",
     "time": "Waktu: {{time}}",
     "people": "Warga diselamatkan: {{n}}",
+    "dead": "Warga yang hilang: {{n}}",
     "dogs": "Anjing: {{n}}",
     "cats": "Kucing: {{n}}",
     "points": "Poin: {{points}}",

@@ -28,7 +28,8 @@
     "far3": "lontano",
     "far4": "molto lontano",
     "lockHint": "Fai clic sul gioco per controllarlo col mouse",
-    "soundBlocked": "🔇 Per attivare l'audio tocca lo schermo, premi OK sul telecomando o un tasto qualsiasi"
+    "soundBlocked": "🔇 Per attivare l'audio tocca lo schermo, premi OK sul telecomando o un tasto qualsiasi",
+    "dead": "Abitanti perduti"
   },
   "btn": {
     "bomb": "Bomba",
@@ -124,6 +125,7 @@
     "loseNoLadle": "Non ci sono più mestoli e sui tetti restano troppo pochi abitanti per guadagnarne un altro. Ormai niente può fermare il pentolino.",
     "time": "Tempo: {{time}}",
     "people": "Abitanti salvati: {{n}}",
+    "dead": "Abitanti perduti: {{n}}",
     "dogs": "Cani: {{n}}",
     "cats": "Gatti: {{n}}",
     "points": "Punti: {{points}}",

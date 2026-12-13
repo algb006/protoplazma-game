@@ -28,7 +28,8 @@
     "far3": "lejos",
     "far4": "muy lejos",
     "lockHint": "Haz clic en el juego para controlarlo con el ratón",
-    "soundBlocked": "🔇 Para activar el sonido, toca la pantalla, pulsa OK en el mando a distancia o cualquier tecla"
+    "soundBlocked": "🔇 Para activar el sonido, toca la pantalla, pulsa OK en el mando a distancia o cualquier tecla",
+    "dead": "Vecinos perdidos"
   },
   "btn": {
     "bomb": "Bomba",
@@ -124,6 +125,7 @@
     "loseNoLadle": "No quedan cucharones y hay muy pocos vecinos en los tejados para ganar otro. Ya nada puede parar la ollita.",
     "time": "Tiempo: {{time}}",
     "people": "Vecinos rescatados: {{n}}",
+    "dead": "Vecinos perdidos: {{n}}",
     "dogs": "Perros: {{n}}",
     "cats": "Gatos: {{n}}",
     "points": "Puntos: {{points}}",

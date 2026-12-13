@@ -49,3 +49,5 @@
 | [Gem Sparkle](https://freesound.org/s/878614/) | Qvantor | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | ball_pop |
 | [Cartoon Slurp](https://freesound.org/s/573583/) | Breviceps | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | tongue |
 | [Splash](https://freesound.org/s/398032/) | swordofkings128 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | splash |
+| [Cartoon - Gulp!](https://freesound.org/s/450624/) | Breviceps | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | drown |
+| [horn_fail_wahwah_3.wav](https://freesound.org/s/362204/) | TaranP | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | drown |

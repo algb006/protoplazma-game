@@ -28,7 +28,8 @@
     "far3": "uzak",
     "far4": "çok uzak",
     "lockHint": "Fareyle oynamak için oyuna tıkla",
-    "soundBlocked": "🔇 Sesi açmak için ekrana dokun, kumandada OK'a ya da herhangi bir tuşa bas"
+    "soundBlocked": "🔇 Sesi açmak için ekrana dokun, kumandada OK'a ya da herhangi bir tuşa bas",
+    "dead": "Kaybedilen kasabalı"
   },
   "btn": {
     "bomb": "Bomba",
@@ -124,6 +125,7 @@
     "loseNoLadle": "Hiç kepçe kalmadı ve çatılarda yenisini kazanacak kadar kasabalı yok. Artık tencereyi durduracak bir şey kalmadı.",
     "time": "Süre: {{time}}",
     "people": "Kurtarılan kasabalı: {{n}}",
+    "dead": "Kaybedilen kasabalı: {{n}}",
     "dogs": "Köpek: {{n}}",
     "cats": "Kedi: {{n}}",
     "points": "Puan: {{points}}",
