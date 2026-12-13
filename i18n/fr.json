@@ -76,7 +76,8 @@
     "frogJoined": "Le Roi Grenouille bondit à la rescousse !",
     "frogLeft": "Deuxième manette déconnectée. Le Roi Grenouille est reparti en sautillant.",
     "frogDown": "Le Roi Grenouille est tombé du toit dans la glu et reste hors jeu jusqu’à la prochaine partie.",
-    "frogOut": "Le Roi Grenouille est hors jeu. Il reviendra dans une nouvelle partie."
+    "frogOut": "Le Roi Grenouille est hors jeu. Il reviendra dans une nouvelle partie.",
+    "thumbCheat": "🧚 Code de triche accepté : Poucette est prête à s’envoler"
   },
   "backpack": {
     "title": "Boutique",

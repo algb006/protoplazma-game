@@ -76,7 +76,8 @@
     "frogJoined": "Kurbağa Prens yardıma zıplıyor!",
     "frogLeft": "İkinci oyun kolu çıkarıldı. Kurbağa Prens zıplayarak gitti.",
     "frogDown": "Kurbağa Prens çatıdan balçığa düştü ve bir sonraki oyuna kadar oyun dışı.",
-    "frogOut": "Kurbağa Prens oyun dışı. Yeni bir oyunda geri gelecek."
+    "frogOut": "Kurbağa Prens oyun dışı. Yeni bir oyunda geri gelecek.",
+    "thumbCheat": "🧚 Hile kodu kabul edildi: Parmak Kız uçmaya hazır"
   },
   "backpack": {
     "title": "Mağaza",

@@ -76,7 +76,8 @@
     "frogJoined": "Der Froschkönig springt zu Hilfe!",
     "frogLeft": "Zweites Gamepad getrennt. Der Froschkönig ist davongehüpft.",
     "frogDown": "Der Froschkönig ist vom Dach in den Schleim gefallen und bis zum nächsten Spiel raus.",
-    "frogOut": "Der Froschkönig ist raus. Er kommt erst im nächsten Spiel zurück."
+    "frogOut": "Der Froschkönig ist raus. Er kommt erst im nächsten Spiel zurück.",
+    "thumbCheat": "🧚 Cheatcode angenommen: Däumelinchen ist startklar"
   },
   "backpack": {
     "title": "Laden",

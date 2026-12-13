@@ -76,7 +76,8 @@
     "frogJoined": "Il Principe Ranocchio salta in aiuto!",
     "frogLeft": "Secondo controller scollegato. Il Principe Ranocchio se n’è andato saltellando.",
     "frogDown": "Il Principe Ranocchio è caduto dal tetto nella melma ed è fuori fino alla prossima partita.",
-    "frogOut": "Il Principe Ranocchio è fuori. Tornerà in una nuova partita."
+    "frogOut": "Il Principe Ranocchio è fuori. Tornerà in una nuova partita.",
+    "thumbCheat": "🧚 Trucco attivato: Pollicina è pronta a volare"
   },
   "backpack": {
     "title": "Negozio",
