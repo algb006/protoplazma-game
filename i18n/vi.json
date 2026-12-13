@@ -127,6 +127,8 @@
     "dogs": "Chó: {{n}}",
     "cats": "Mèo: {{n}}",
     "points": "Điểm: {{points}}",
+    "penalty": "Trừ vì người dân không cứu kịp: −{{n}}",
+    "recordScore": "Điểm kỷ lục: {{points}}",
     "best": "Kỷ lục: {{points}}",
     "newBest": "Kỷ lục mới!",
     "again": "Thị trấn mới"
@@ -179,6 +181,7 @@
     "points": "Điểm",
     "result": "Kết quả",
     "people": "Người dân",
+    "dead": "Không cứu kịp",
     "pets": "Chó mèo",
     "time": "Thời gian",
     "date": "Ngày",

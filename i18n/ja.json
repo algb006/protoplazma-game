@@ -127,6 +127,8 @@
     "dogs": "イヌ：{{n}}",
     "cats": "ネコ：{{n}}",
     "points": "ポイント：{{points}}",
+    "penalty": "助けられなかった人の分：−{{n}}",
+    "recordScore": "記録用スコア：{{points}}",
     "best": "ベスト：{{points}}",
     "newBest": "新記録！",
     "again": "新しい町へ"
@@ -179,6 +181,7 @@
     "points": "ポイント",
     "result": "結果",
     "people": "町の人",
+    "dead": "助けられず",
     "pets": "ネコとイヌ",
     "time": "タイム",
     "date": "日付",

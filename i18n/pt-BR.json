@@ -129,6 +129,8 @@
     "dogs": "Cães: {{n}}",
     "cats": "Gatos: {{n}}",
     "points": "Pontos: {{points}}",
+    "penalty": "Por moradores perdidos: −{{n}}",
+    "recordScore": "Para a tabela de recordes: {{points}}",
     "best": "Recorde: {{points}}",
     "newBest": "Novo recorde!",
     "again": "Nova cidade"
@@ -181,6 +183,7 @@
     "points": "Pontos",
     "result": "Resultado",
     "people": "Moradores",
+    "dead": "Perdidos",
     "pets": "Gatos e cães",
     "time": "Tempo",
     "date": "Data",

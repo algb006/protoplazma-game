@@ -127,6 +127,8 @@
     "dogs": "Anjing: {{n}}",
     "cats": "Kucing: {{n}}",
     "points": "Poin: {{points}}",
+    "penalty": "Untuk warga yang hilang: −{{n}}",
+    "recordScore": "Skor rekor: {{points}}",
     "best": "Rekor: {{points}}",
     "newBest": "Rekor baru!",
     "again": "Kota baru"
@@ -179,6 +181,7 @@
     "points": "Poin",
     "result": "Hasil",
     "people": "Warga",
+    "dead": "Hilang",
     "pets": "Kucing & anjing",
     "time": "Waktu",
     "date": "Tanggal",

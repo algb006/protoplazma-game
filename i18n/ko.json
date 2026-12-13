@@ -127,6 +127,8 @@
     "dogs": "강아지: {{n}}",
     "cats": "고양이: {{n}}",
     "points": "점수: {{points}}",
+    "penalty": "구하지 못한 주민 감점: −{{n}}",
+    "recordScore": "기록 점수: {{points}}",
     "best": "최고 기록: {{points}}",
     "newBest": "신기록!",
     "again": "새 마을"
@@ -179,6 +181,7 @@
     "points": "점수",
     "result": "결과",
     "people": "주민",
+    "dead": "못 구함",
     "pets": "고양이와 강아지",
     "time": "시간",
     "date": "날짜",

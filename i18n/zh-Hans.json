@@ -127,6 +127,8 @@
     "dogs": "狗：{{n}}",
     "cats": "猫：{{n}}",
     "points": "分数：{{points}}",
+    "penalty": "遇难居民扣分：−{{n}}",
+    "recordScore": "计入纪录：{{points}}",
     "best": "最高分：{{points}}",
     "newBest": "新纪录！",
     "again": "换个小镇"
@@ -179,6 +181,7 @@
     "points": "分数",
     "result": "结果",
     "people": "居民",
+    "dead": "遇难",
     "pets": "猫和狗",
     "time": "用时",
     "date": "日期",

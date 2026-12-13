@@ -129,6 +129,8 @@
     "dogs": "Köpek: {{n}}",
     "cats": "Kedi: {{n}}",
     "points": "Puan: {{points}}",
+    "penalty": "Kaybedilen kasabalı için: −{{n}}",
+    "recordScore": "Rekor puanı: {{points}}",
     "best": "Rekor: {{points}}",
     "newBest": "Yeni rekor!",
     "again": "Yeni kasaba"
@@ -181,6 +183,7 @@
     "points": "Puan",
     "result": "Sonuç",
     "people": "Kasabalı",
+    "dead": "Kayıp",
     "pets": "Kedi ve köpek",
     "time": "Süre",
     "date": "Tarih",
