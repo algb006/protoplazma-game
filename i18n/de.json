@@ -294,7 +294,16 @@
     "act_lt": "Bombe",
     "act_rt": "Flammenwerfer",
     "act_view": "Laden",
-    "act_start": "Pause und Einstellungen"
+    "act_start": "Pause und Einstellungen",
+    "p1": "1 · Rotkäppchen",
+    "p2": "2 · Der Froschkönig",
+    "p2none": "Schließ ein zweites Gamepad an, dann kann ein Freund den Froschkönig spielen.",
+    "act2_a": "ins Spiel einsteigen, dann über die Dächer springen",
+    "act2_b": "zurück, abbrechen",
+    "act2_lb": "goldene Kugel (zweite Taste)",
+    "act2_rb": "Salzwerfer (zweite Taste)",
+    "act2_lt": "goldene Kugel",
+    "act2_rt": "Salzwerfer"
   },
   "perf": {
     "open": "Geschwindigkeitstest",

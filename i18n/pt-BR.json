@@ -294,7 +294,16 @@
     "act_lt": "bomba",
     "act_rt": "lança-chamas",
     "act_view": "loja",
-    "act_start": "pausa e configurações"
+    "act_start": "pausa e configurações",
+    "p1": "1 · Chapeuzinho Vermelho",
+    "p2": "2 · O Príncipe Sapo",
+    "p2none": "Conecte um segundo controle e um amigo pode jogar com o Príncipe Sapo.",
+    "act2_a": "entrar no jogo e depois pular pelos telhados",
+    "act2_b": "voltar, cancelar",
+    "act2_lb": "bola de ouro (segundo botão)",
+    "act2_rb": "lança-sal (segundo botão)",
+    "act2_lt": "bola de ouro",
+    "act2_rt": "lança-sal"
   },
   "perf": {
     "open": "Teste de velocidade",

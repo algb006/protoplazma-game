@@ -298,7 +298,16 @@
     "act_lt": "bomba",
     "act_rt": "miotacz ognia",
     "act_view": "sklep",
-    "act_start": "pauza i ustawienia"
+    "act_start": "pauza i ustawienia",
+    "p1": "1 · Czerwony Kapturek",
+    "p2": "2 · Żabi Król",
+    "p2none": "Podłącz drugiego pada, a kolega zagra Żabim Królem.",
+    "act2_a": "dołączyć do gry, potem skakać po dachach",
+    "act2_b": "wstecz, anuluj",
+    "act2_lb": "złota kula (drugi przycisk)",
+    "act2_rb": "solomiot (drugi przycisk)",
+    "act2_lt": "złota kula",
+    "act2_rt": "solomiot"
   },
   "perf": {
     "open": "Test szybkości",

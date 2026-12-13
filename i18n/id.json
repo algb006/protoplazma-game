@@ -292,7 +292,16 @@
     "act_lt": "bom",
     "act_rt": "pelontar api",
     "act_view": "toko",
-    "act_start": "jeda dan pengaturan"
+    "act_start": "jeda dan pengaturan",
+    "p1": "1 · Gadis Berkerudung Merah",
+    "p2": "2 · Pangeran Kodok",
+    "p2none": "Sambungkan gamepad kedua, dan temanmu bisa bermain sebagai Pangeran Kodok.",
+    "act2_a": "ikut bermain, lalu melompat antar atap",
+    "act2_b": "kembali, batal",
+    "act2_lb": "bola emas (tombol kedua)",
+    "act2_rb": "penembak garam (tombol kedua)",
+    "act2_lt": "bola emas",
+    "act2_rt": "penembak garam"
   },
   "perf": {
     "open": "Tes kecepatan",

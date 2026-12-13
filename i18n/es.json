@@ -294,7 +294,16 @@
     "act_lt": "bomba",
     "act_rt": "lanzallamas",
     "act_view": "tienda",
-    "act_start": "pausa y ajustes"
+    "act_start": "pausa y ajustes",
+    "p1": "1 · Caperucita Roja",
+    "p2": "2 · El Príncipe Rana",
+    "p2none": "Conecta un segundo mando y un amigo podrá jugar con el Príncipe Rana.",
+    "act2_a": "unirse a la partida y luego saltar por los tejados",
+    "act2_b": "atrás, cancelar",
+    "act2_lb": "bola de oro (segundo botón)",
+    "act2_rb": "lanzasal (segundo botón)",
+    "act2_lt": "bola de oro",
+    "act2_rt": "lanzasal"
   },
   "perf": {
     "open": "Prueba de velocidad",

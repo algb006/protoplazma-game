@@ -294,7 +294,16 @@
     "act_lt": "bomba",
     "act_rt": "alev makinesi",
     "act_view": "mağaza",
-    "act_start": "duraklatma ve ayarlar"
+    "act_start": "duraklatma ve ayarlar",
+    "p1": "1 · Kırmızı Başlıklı Kız",
+    "p2": "2 · Kurbağa Prens",
+    "p2none": "İkinci bir oyun kolu bağla, bir arkadaşın Kurbağa Prens olarak oynayabilir.",
+    "act2_a": "oyuna katıl, sonra çatıdan çatıya zıpla",
+    "act2_b": "geri, iptal",
+    "act2_lb": "altın top (ikinci düğme)",
+    "act2_rb": "tuz tabancası (ikinci düğme)",
+    "act2_lt": "altın top",
+    "act2_rt": "tuz tabancası"
   },
   "perf": {
     "open": "Hız testi",

@@ -294,7 +294,16 @@
     "act_lt": "bomba",
     "act_rt": "lanciafiamme",
     "act_view": "negozio",
-    "act_start": "pausa e impostazioni"
+    "act_start": "pausa e impostazioni",
+    "p1": "1 · Cappuccetto Rosso",
+    "p2": "2 · Il Principe Ranocchio",
+    "p2none": "Collega un secondo controller e un amico potrà giocare con il Principe Ranocchio.",
+    "act2_a": "entrare in gioco, poi saltare da un tetto all’altro",
+    "act2_b": "indietro, annulla",
+    "act2_lb": "palla d’oro (secondo pulsante)",
+    "act2_rb": "sparasale (secondo pulsante)",
+    "act2_lt": "palla d’oro",
+    "act2_rt": "sparasale"
   },
   "perf": {
     "open": "Test di velocità",

@@ -294,7 +294,16 @@
     "act_lt": "bombe",
     "act_rt": "lance-flammes",
     "act_view": "boutique",
-    "act_start": "pause et paramètres"
+    "act_start": "pause et paramètres",
+    "p1": "1 · Petit Chaperon rouge",
+    "p2": "2 · Le Roi Grenouille",
+    "p2none": "Branche une deuxième manette et un ami pourra jouer le Roi Grenouille.",
+    "act2_a": "rejoindre la partie, puis sauter de toit en toit",
+    "act2_b": "retour, annuler",
+    "act2_lb": "balle d’or (deuxième bouton)",
+    "act2_rb": "lance-sel (deuxième bouton)",
+    "act2_lt": "balle d’or",
+    "act2_rt": "lance-sel"
   },
   "perf": {
     "open": "Test de vitesse",
