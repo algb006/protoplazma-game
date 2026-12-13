@@ -147,6 +147,7 @@
     "vibration": "手柄震动",
     "gfx": "画质",
     "gfx_auto": "自动",
+    "gfx_low": "低",
     "gfx_high": "高",
     "gfx_max": "最高",
     "showFps": "显示帧率"

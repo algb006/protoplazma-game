@@ -147,6 +147,7 @@
     "vibration": "ゲームパッドの振動",
     "gfx": "画質",
     "gfx_auto": "自動",
+    "gfx_low": "低",
     "gfx_high": "高",
     "gfx_max": "最高",
     "showFps": "FPSを表示"

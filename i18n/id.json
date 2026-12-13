@@ -147,6 +147,7 @@
     "vibration": "Getaran gamepad",
     "gfx": "Kualitas grafis",
     "gfx_auto": "Otomatis",
+    "gfx_low": "Rendah",
     "gfx_high": "Tinggi",
     "gfx_max": "Maksimum",
     "showFps": "Tampilkan FPS"

@@ -149,6 +149,7 @@
     "vibration": "Vibração do controle",
     "gfx": "Qualidade gráfica",
     "gfx_auto": "Automática",
+    "gfx_low": "Baixa",
     "gfx_high": "Alta",
     "gfx_max": "Máxima",
     "showFps": "Mostrar FPS"

@@ -149,6 +149,7 @@
     "vibration": "Oyun kolu titreşimi",
     "gfx": "Grafik kalitesi",
     "gfx_auto": "Otomatik",
+    "gfx_low": "Düşük",
     "gfx_high": "Yüksek",
     "gfx_max": "En yüksek",
     "showFps": "FPS'i göster"

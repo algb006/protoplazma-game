@@ -149,6 +149,7 @@
     "vibration": "Vibration de la manette",
     "gfx": "Qualité graphique",
     "gfx_auto": "Auto",
+    "gfx_low": "Basse",
     "gfx_high": "Élevée",
     "gfx_max": "Maximale",
     "showFps": "Afficher les FPS"

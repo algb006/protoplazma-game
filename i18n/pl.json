@@ -153,6 +153,7 @@
     "vibration": "Wibracje pada",
     "gfx": "Jakość grafiki",
     "gfx_auto": "Automatyczna",
+    "gfx_low": "Niska",
     "gfx_high": "Wysoka",
     "gfx_max": "Maksymalna",
     "showFps": "Pokazuj FPS"

@@ -149,6 +149,7 @@
     "vibration": "Gamepad-Vibration",
     "gfx": "Grafikqualität",
     "gfx_auto": "Auto",
+    "gfx_low": "Niedrig",
     "gfx_high": "Hoch",
     "gfx_max": "Maximal",
     "showFps": "FPS anzeigen"

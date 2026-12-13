@@ -147,6 +147,7 @@
     "vibration": "게임패드 진동",
     "gfx": "그래픽 품질",
     "gfx_auto": "자동",
+    "gfx_low": "낮음",
     "gfx_high": "높음",
     "gfx_max": "최고",
     "showFps": "FPS 표시"
