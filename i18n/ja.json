@@ -292,5 +292,20 @@
     "act_rt": "火炎放射器",
     "act_view": "ショップ",
     "act_start": "ポーズと設定"
+  },
+  "perf": {
+    "open": "速度テスト",
+    "title": "速度テスト",
+    "running": "速度テスト：{{i}}/{{n}}。何も押さないでね。",
+    "fps": "FPS",
+    "logic": "ロジック (ms)",
+    "render": "描画 (ms)",
+    "hint": "この表を写真に撮って開発者に送ってね。",
+    "mode_normal": "通常",
+    "mode_res360": "360p 画質",
+    "mode_simpleGoo": "シンプルなスライム",
+    "mode_noParticles": "パーティクルなし",
+    "mode_noAnims": "アニメーションなし",
+    "mode_noRender": "描画なし"
   }
 }

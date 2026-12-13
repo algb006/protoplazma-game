@@ -294,5 +294,20 @@
     "act_rt": "lança-chamas",
     "act_view": "loja",
     "act_start": "pausa e configurações"
+  },
+  "perf": {
+    "open": "Teste de velocidade",
+    "title": "Teste de velocidade",
+    "running": "Teste de velocidade: {{i}} de {{n}}. Não toque em nada.",
+    "fps": "FPS",
+    "logic": "Lógica, ms",
+    "render": "Desenho, ms",
+    "hint": "Tire uma foto desta tabela e envie ao desenvolvedor.",
+    "mode_normal": "Normal",
+    "mode_res360": "Imagem 360p",
+    "mode_simpleGoo": "Gosma simples",
+    "mode_noParticles": "Sem partículas",
+    "mode_noAnims": "Sem animações",
+    "mode_noRender": "Sem desenho"
   }
 }

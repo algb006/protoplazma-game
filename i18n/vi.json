@@ -292,5 +292,20 @@
     "act_rt": "súng phun lửa",
     "act_view": "cửa hàng",
     "act_start": "tạm dừng và cài đặt"
+  },
+  "perf": {
+    "open": "Kiểm tra tốc độ",
+    "title": "Kiểm tra tốc độ",
+    "running": "Kiểm tra tốc độ: {{i}}/{{n}}. Đừng bấm gì cả.",
+    "fps": "FPS",
+    "logic": "Logic, ms",
+    "render": "Vẽ hình, ms",
+    "hint": "Chụp ảnh bảng này và gửi cho nhà phát triển.",
+    "mode_normal": "Bình thường",
+    "mode_res360": "Hình 360p",
+    "mode_simpleGoo": "Chất nhờn đơn giản",
+    "mode_noParticles": "Không hạt",
+    "mode_noAnims": "Không hoạt ảnh",
+    "mode_noRender": "Không vẽ"
   }
 }

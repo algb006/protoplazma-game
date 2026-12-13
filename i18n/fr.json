@@ -294,5 +294,20 @@
     "act_rt": "lance-flammes",
     "act_view": "boutique",
     "act_start": "pause et paramètres"
+  },
+  "perf": {
+    "open": "Test de vitesse",
+    "title": "Test de vitesse",
+    "running": "Test de vitesse : {{i}} sur {{n}}. Ne touche à rien.",
+    "fps": "IPS",
+    "logic": "Logique, ms",
+    "render": "Rendu, ms",
+    "hint": "Prends ce tableau en photo et envoie-le au développeur.",
+    "mode_normal": "Normal",
+    "mode_res360": "Image 360p",
+    "mode_simpleGoo": "Gelée simple",
+    "mode_noParticles": "Sans particules",
+    "mode_noAnims": "Sans animations",
+    "mode_noRender": "Sans rendu"
   }
 }

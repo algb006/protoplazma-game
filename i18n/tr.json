@@ -294,5 +294,20 @@
     "act_rt": "alev makinesi",
     "act_view": "mağaza",
     "act_start": "duraklatma ve ayarlar"
+  },
+  "perf": {
+    "open": "Hız testi",
+    "title": "Hız testi",
+    "running": "Hız testi: {{i}}/{{n}}. Hiçbir şeye dokunma.",
+    "fps": "FPS",
+    "logic": "Mantık, ms",
+    "render": "Çizim, ms",
+    "hint": "Bu tablonun fotoğrafını çekip geliştiriciye gönder.",
+    "mode_normal": "Normal",
+    "mode_res360": "360p görüntü",
+    "mode_simpleGoo": "Basit balçık",
+    "mode_noParticles": "Parçacıksız",
+    "mode_noAnims": "Animasyonsuz",
+    "mode_noRender": "Çizimsiz"
   }
 }

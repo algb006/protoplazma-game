@@ -294,5 +294,20 @@
     "act_rt": "lanciafiamme",
     "act_view": "negozio",
     "act_start": "pausa e impostazioni"
+  },
+  "perf": {
+    "open": "Test di velocità",
+    "title": "Test di velocità",
+    "running": "Test di velocità: {{i}} di {{n}}. Non toccare nulla.",
+    "fps": "FPS",
+    "logic": "Logica, ms",
+    "render": "Grafica, ms",
+    "hint": "Fotografa questa tabella e inviala allo sviluppatore.",
+    "mode_normal": "Normale",
+    "mode_res360": "Immagine 360p",
+    "mode_simpleGoo": "Melma semplice",
+    "mode_noParticles": "Senza particelle",
+    "mode_noAnims": "Senza animazioni",
+    "mode_noRender": "Senza grafica"
   }
 }

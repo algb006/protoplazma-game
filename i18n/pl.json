@@ -298,5 +298,20 @@
     "act_rt": "miotacz ognia",
     "act_view": "sklep",
     "act_start": "pauza i ustawienia"
+  },
+  "perf": {
+    "open": "Test szybkości",
+    "title": "Test szybkości",
+    "running": "Test szybkości: {{i}} z {{n}}. Niczego nie naciskaj.",
+    "fps": "FPS",
+    "logic": "Logika, ms",
+    "render": "Rysowanie, ms",
+    "hint": "Zrób zdjęcie tej tabeli i wyślij je twórcy gry.",
+    "mode_normal": "Normalnie",
+    "mode_res360": "Obraz 360p",
+    "mode_simpleGoo": "Prosty glut",
+    "mode_noParticles": "Bez cząsteczek",
+    "mode_noAnims": "Bez animacji",
+    "mode_noRender": "Bez rysowania"
   }
 }

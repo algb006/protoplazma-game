@@ -292,5 +292,20 @@
     "act_rt": "pelontar api",
     "act_view": "toko",
     "act_start": "jeda dan pengaturan"
+  },
+  "perf": {
+    "open": "Tes kecepatan",
+    "title": "Tes kecepatan",
+    "running": "Tes kecepatan: {{i}} dari {{n}}. Jangan tekan apa pun.",
+    "fps": "FPS",
+    "logic": "Logika, ms",
+    "render": "Gambar, ms",
+    "hint": "Foto tabel ini dan kirim ke pengembang.",
+    "mode_normal": "Normal",
+    "mode_res360": "Gambar 360p",
+    "mode_simpleGoo": "Lendir sederhana",
+    "mode_noParticles": "Tanpa partikel",
+    "mode_noAnims": "Tanpa animasi",
+    "mode_noRender": "Tanpa gambar"
   }
 }

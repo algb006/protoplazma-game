@@ -294,5 +294,20 @@
     "act_rt": "Flammenwerfer",
     "act_view": "Laden",
     "act_start": "Pause und Einstellungen"
+  },
+  "perf": {
+    "open": "Geschwindigkeitstest",
+    "title": "Geschwindigkeitstest",
+    "running": "Geschwindigkeitstest: {{i}} von {{n}}. Nichts drücken.",
+    "fps": "FPS",
+    "logic": "Logik, ms",
+    "render": "Grafik, ms",
+    "hint": "Fotografiere die Tabelle und schick sie dem Entwickler.",
+    "mode_normal": "Normal",
+    "mode_res360": "Bild 360p",
+    "mode_simpleGoo": "Einfacher Schleim",
+    "mode_noParticles": "Ohne Partikel",
+    "mode_noAnims": "Ohne Animationen",
+    "mode_noRender": "Ohne Grafik"
   }
 }

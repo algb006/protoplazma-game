@@ -294,5 +294,20 @@
     "act_rt": "lanzallamas",
     "act_view": "tienda",
     "act_start": "pausa y ajustes"
+  },
+  "perf": {
+    "open": "Prueba de velocidad",
+    "title": "Prueba de velocidad",
+    "running": "Prueba de velocidad: {{i}} de {{n}}. No toques nada.",
+    "fps": "FPS",
+    "logic": "Lógica, ms",
+    "render": "Dibujo, ms",
+    "hint": "Haz una foto de esta tabla y envíasela al desarrollador.",
+    "mode_normal": "Normal",
+    "mode_res360": "Imagen 360p",
+    "mode_simpleGoo": "Baba simple",
+    "mode_noParticles": "Sin partículas",
+    "mode_noAnims": "Sin animaciones",
+    "mode_noRender": "Sin dibujo"
   }
 }

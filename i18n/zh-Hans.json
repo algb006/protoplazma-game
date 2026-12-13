@@ -292,5 +292,20 @@
     "act_rt": "喷火器",
     "act_view": "商店",
     "act_start": "暂停和设置"
+  },
+  "perf": {
+    "open": "速度测试",
+    "title": "速度测试",
+    "running": "速度测试：{{i}}/{{n}}，请不要按任何键。",
+    "fps": "帧/秒",
+    "logic": "逻辑（毫秒）",
+    "render": "渲染（毫秒）",
+    "hint": "请拍下这张表，发给开发者。",
+    "mode_normal": "正常",
+    "mode_res360": "360p 画面",
+    "mode_simpleGoo": "简单黏液",
+    "mode_noParticles": "无粒子",
+    "mode_noAnims": "无动画",
+    "mode_noRender": "无渲染"
   }
 }
