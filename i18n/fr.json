@@ -319,6 +319,7 @@
     "hint": "Prends ce tableau en photo et envoie-le au développeur.",
     "mode_normal": "Normal",
     "mode_shadows": "Avec ombres",
+    "mode_noStains": "Sans traces de glu",
     "mode_res360": "Image 360p",
     "mode_simpleGoo": "Gelée simple",
     "mode_noParticles": "Sans particules",

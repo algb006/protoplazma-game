@@ -319,6 +319,7 @@
     "hint": "Fotografiere die Tabelle und schick sie dem Entwickler.",
     "mode_normal": "Normal",
     "mode_shadows": "Mit Schatten",
+    "mode_noStains": "Ohne Schleimspuren",
     "mode_res360": "Bild 360p",
     "mode_simpleGoo": "Einfacher Schleim",
     "mode_noParticles": "Ohne Partikel",

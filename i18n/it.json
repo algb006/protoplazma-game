@@ -319,6 +319,7 @@
     "hint": "Fotografa questa tabella e inviala allo sviluppatore.",
     "mode_normal": "Normale",
     "mode_shadows": "Con ombre",
+    "mode_noStains": "Senza tracce di melma",
     "mode_res360": "Immagine 360p",
     "mode_simpleGoo": "Melma semplice",
     "mode_noParticles": "Senza particelle",

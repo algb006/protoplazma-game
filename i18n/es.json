@@ -319,6 +319,7 @@
     "hint": "Haz una foto de esta tabla y envíasela al desarrollador.",
     "mode_normal": "Normal",
     "mode_shadows": "Con sombras",
+    "mode_noStains": "Sin rastros de baba",
     "mode_res360": "Imagen 360p",
     "mode_simpleGoo": "Baba simple",
     "mode_noParticles": "Sin partículas",
