@@ -328,6 +328,7 @@
     "mode_simpleGoo": "เมือกแบบง่าย",
     "mode_noParticles": "ไม่มีอนุภาค",
     "mode_noAnims": "ไม่มีแอนิเมชัน",
-    "mode_noRender": "ไม่วาดภาพ"
+    "mode_noRender": "ไม่วาดภาพ",
+    "mhz": "MHz"
   }
 }

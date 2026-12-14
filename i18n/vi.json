@@ -328,6 +328,7 @@
     "mode_simpleGoo": "Chất nhờn đơn giản",
     "mode_noParticles": "Không hạt",
     "mode_noAnims": "Không hoạt ảnh",
-    "mode_noRender": "Không vẽ"
+    "mode_noRender": "Không vẽ",
+    "mhz": "MHz"
   }
 }

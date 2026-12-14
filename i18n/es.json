@@ -330,6 +330,7 @@
     "mode_simpleGoo": "Baba simple",
     "mode_noParticles": "Sin partículas",
     "mode_noAnims": "Sin animaciones",
-    "mode_noRender": "Sin dibujo"
+    "mode_noRender": "Sin dibujo",
+    "mhz": "MHz"
   }
 }

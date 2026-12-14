@@ -330,6 +330,7 @@
     "mode_simpleGoo": "រំអិលសាមញ្ញ",
     "mode_noParticles": "គ្មានភាគល្អិត",
     "mode_noAnims": "គ្មានចលនា",
-    "mode_noRender": "មិនគូររូប"
+    "mode_noRender": "មិនគូររូប",
+    "mhz": "MHz"
   }
 }

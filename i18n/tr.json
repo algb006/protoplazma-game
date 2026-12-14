@@ -330,6 +330,7 @@
     "mode_simpleGoo": "Basit balçık",
     "mode_noParticles": "Parçacıksız",
     "mode_noAnims": "Animasyonsuz",
-    "mode_noRender": "Çizimsiz"
+    "mode_noRender": "Çizimsiz",
+    "mhz": "MHz"
   }
 }

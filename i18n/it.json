@@ -330,6 +330,7 @@
     "mode_simpleGoo": "Melma semplice",
     "mode_noParticles": "Senza particelle",
     "mode_noAnims": "Senza animazioni",
-    "mode_noRender": "Senza grafica"
+    "mode_noRender": "Senza grafica",
+    "mhz": "MHz"
   }
 }

@@ -330,6 +330,7 @@
     "mode_simpleGoo": "Einfacher Schleim",
     "mode_noParticles": "Ohne Partikel",
     "mode_noAnims": "Ohne Animationen",
-    "mode_noRender": "Ohne Grafik"
+    "mode_noRender": "Ohne Grafik",
+    "mhz": "MHz"
   }
 }

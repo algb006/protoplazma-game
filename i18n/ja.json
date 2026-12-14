@@ -328,6 +328,7 @@
     "mode_simpleGoo": "シンプルなスライム",
     "mode_noParticles": "パーティクルなし",
     "mode_noAnims": "アニメーションなし",
-    "mode_noRender": "描画なし"
+    "mode_noRender": "描画なし",
+    "mhz": "MHz"
   }
 }

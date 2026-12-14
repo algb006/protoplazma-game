@@ -328,6 +328,7 @@
     "mode_simpleGoo": "简单黏液",
     "mode_noParticles": "无粒子",
     "mode_noAnims": "无动画",
-    "mode_noRender": "无渲染"
+    "mode_noRender": "无渲染",
+    "mhz": "MHz"
   }
 }

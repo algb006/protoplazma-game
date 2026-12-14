@@ -334,6 +334,7 @@
     "mode_simpleGoo": "Prosty glut",
     "mode_noParticles": "Bez cząsteczek",
     "mode_noAnims": "Bez animacji",
-    "mode_noRender": "Bez rysowania"
+    "mode_noRender": "Bez rysowania",
+    "mhz": "MHz"
   }
 }

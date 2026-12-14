@@ -328,6 +328,7 @@
     "mode_simpleGoo": "Lendir sederhana",
     "mode_noParticles": "Tanpa partikel",
     "mode_noAnims": "Tanpa animasi",
-    "mode_noRender": "Tanpa gambar"
+    "mode_noRender": "Tanpa gambar",
+    "mhz": "MHz"
   }
 }

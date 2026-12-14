@@ -328,6 +328,7 @@
     "mode_simpleGoo": "단순한 점액",
     "mode_noParticles": "파티클 없음",
     "mode_noAnims": "애니메이션 없음",
-    "mode_noRender": "렌더링 없음"
+    "mode_noRender": "렌더링 없음",
+    "mhz": "MHz"
   }
 }
