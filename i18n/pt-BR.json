@@ -175,9 +175,9 @@
     "easy": "Fácil",
     "medium": "Médio",
     "hard": "Difícil",
-    "easyNote": "A gosma cresce mais devagar e machuca menos, uma concha a cada 18 moradores. Bom para começar.",
-    "mediumNote": "O jogo normal: uma concha a cada 25 moradores. Guarde uma para o final.",
-    "hardNote": "Corrida contra o tempo: a periferia afunda até o 5º minuto, a gosma é mais brava, uma concha a cada 35 moradores.",
+    "easyNote": "A gosma cresce mais devagar e machuca menos, uma concha a cada 14 moradores. Bom para começar.",
+    "mediumNote": "O jogo normal: uma concha a cada 20 moradores. Guarde uma para o final.",
+    "hardNote": "Corrida contra o tempo: a periferia afunda até o 5º minuto, a gosma é mais brava, uma concha a cada 29 moradores.",
     "label": "Dificuldade: {{level}}"
   },
   "records": {

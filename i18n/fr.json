@@ -175,9 +175,9 @@
     "easy": "Facile",
     "medium": "Moyen",
     "hard": "Difficile",
-    "easyNote": "La glu monte moins vite et fait moins mal, une louche tous les 18 habitants. Idéal pour débuter.",
-    "mediumNote": "Le jeu normal : une louche tous les 25 habitants. Gardes-en une pour la fin.",
-    "hardNote": "Une course : la périphérie est engloutie avant la 5e minute, la glu est plus méchante, une louche tous les 35 habitants.",
+    "easyNote": "La glu monte moins vite et fait moins mal, une louche tous les 14 habitants. Idéal pour débuter.",
+    "mediumNote": "Le jeu normal : une louche tous les 20 habitants. Gardes-en une pour la fin.",
+    "hardNote": "Une course : la périphérie est engloutie avant la 5e minute, la glu est plus méchante, une louche tous les 29 habitants.",
     "label": "Difficulté : {{level}}"
   },
   "records": {

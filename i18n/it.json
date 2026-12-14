@@ -175,9 +175,9 @@
     "easy": "Facile",
     "medium": "Medio",
     "hard": "Difficile",
-    "easyNote": "La melma cresce più lentamente e fa meno male, un mestolo ogni 18 abitanti. Ideale per iniziare.",
-    "mediumNote": "La partita normale: un mestolo ogni 25 abitanti. Tienine uno per il finale.",
-    "hardNote": "Una corsa contro il tempo: la periferia è sommersa entro il 5° minuto, la melma è più cattiva, un mestolo ogni 35 abitanti.",
+    "easyNote": "La melma cresce più lentamente e fa meno male, un mestolo ogni 14 abitanti. Ideale per iniziare.",
+    "mediumNote": "La partita normale: un mestolo ogni 20 abitanti. Tienine uno per il finale.",
+    "hardNote": "Una corsa contro il tempo: la periferia è sommersa entro il 5° minuto, la melma è più cattiva, un mestolo ogni 29 abitanti.",
     "label": "Difficoltà: {{level}}"
   },
   "records": {
