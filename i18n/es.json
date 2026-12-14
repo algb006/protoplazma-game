@@ -307,7 +307,11 @@
     "act2_lb": "bola de oro (segundo botón)",
     "act2_rb": "lanzasal (segundo botón)",
     "act2_lt": "bola de oro",
-    "act2_rt": "lanzasal"
+    "act2_rt": "lanzasal",
+    "pickFirst": "Elegir el primer mando",
+    "pickTitle": "¿Qué mando es el primero?",
+    "pickPress": "Pulsa cualquier botón en el mando de Caperucita Roja. El otro será para el Príncipe Rana.",
+    "pickDone": "Listo: este mando ahora es el primero."
   },
   "perf": {
     "open": "Prueba de velocidad",

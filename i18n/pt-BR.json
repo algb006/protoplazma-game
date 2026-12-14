@@ -307,7 +307,11 @@
     "act2_lb": "bola de ouro (segundo botão)",
     "act2_rb": "lança-sal (segundo botão)",
     "act2_lt": "bola de ouro",
-    "act2_rt": "lança-sal"
+    "act2_rt": "lança-sal",
+    "pickFirst": "Escolher o primeiro controle",
+    "pickTitle": "Qual controle é o primeiro?",
+    "pickPress": "Aperte qualquer botão no controle da Chapeuzinho Vermelho. O outro fica com o Príncipe Sapo.",
+    "pickDone": "Pronto: este controle agora é o primeiro."
   },
   "perf": {
     "open": "Teste de velocidade",

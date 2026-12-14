@@ -307,7 +307,11 @@
     "act2_lb": "balle d’or (deuxième bouton)",
     "act2_rb": "lance-sel (deuxième bouton)",
     "act2_lt": "balle d’or",
-    "act2_rt": "lance-sel"
+    "act2_rt": "lance-sel",
+    "pickFirst": "Choisir la première manette",
+    "pickTitle": "Quelle manette est la première ?",
+    "pickPress": "Appuie sur n'importe quel bouton de la manette du Petit Chaperon rouge. L'autre ira au Roi Grenouille.",
+    "pickDone": "C'est fait : cette manette est maintenant la première."
   },
   "perf": {
     "open": "Test de vitesse",

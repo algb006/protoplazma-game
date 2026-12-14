@@ -307,7 +307,11 @@
     "act2_lb": "palla d’oro (secondo pulsante)",
     "act2_rb": "sparasale (secondo pulsante)",
     "act2_lt": "palla d’oro",
-    "act2_rt": "sparasale"
+    "act2_rt": "sparasale",
+    "pickFirst": "Scegli il primo gamepad",
+    "pickTitle": "Qual è il primo gamepad?",
+    "pickPress": "Premi un tasto qualsiasi sul gamepad di Cappuccetto Rosso. L'altro andrà al Principe Ranocchio.",
+    "pickDone": "Fatto: ora questo gamepad è il primo."
   },
   "perf": {
     "open": "Test di velocità",

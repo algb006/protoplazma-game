@@ -305,7 +305,11 @@
     "act2_lb": "quả bóng vàng (nút thứ hai)",
     "act2_rb": "súng muối (nút thứ hai)",
     "act2_lt": "quả bóng vàng",
-    "act2_rt": "súng muối"
+    "act2_rt": "súng muối",
+    "pickFirst": "Chọn tay cầm thứ nhất",
+    "pickTitle": "Tay cầm nào là thứ nhất?",
+    "pickPress": "Bấm nút bất kỳ trên tay cầm của Cô bé quàng khăn đỏ. Tay cầm còn lại dành cho Hoàng tử Ếch.",
+    "pickDone": "Xong: tay cầm này giờ là thứ nhất."
   },
   "perf": {
     "open": "Kiểm tra tốc độ",

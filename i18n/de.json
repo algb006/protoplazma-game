@@ -307,7 +307,11 @@
     "act2_lb": "goldene Kugel (zweite Taste)",
     "act2_rb": "Salzwerfer (zweite Taste)",
     "act2_lt": "goldene Kugel",
-    "act2_rt": "Salzwerfer"
+    "act2_rt": "Salzwerfer",
+    "pickFirst": "Ersten Controller wählen",
+    "pickTitle": "Welcher Controller ist der erste?",
+    "pickPress": "Drück eine beliebige Taste auf Rotkäppchens Controller. Der andere geht an den Froschkönig.",
+    "pickDone": "Fertig: Dieser Controller ist jetzt der erste."
   },
   "perf": {
     "open": "Geschwindigkeitstest",

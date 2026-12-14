@@ -307,7 +307,11 @@
     "act2_lb": "altın top (ikinci düğme)",
     "act2_rb": "tuz tabancası (ikinci düğme)",
     "act2_lt": "altın top",
-    "act2_rt": "tuz tabancası"
+    "act2_rt": "tuz tabancası",
+    "pickFirst": "İlk oyun kolunu seç",
+    "pickTitle": "Hangi oyun kolu ilk?",
+    "pickPress": "Kırmızı Başlıklı Kız'ın oyun kolunda herhangi bir tuşa bas. Diğeri Kurbağa Prens'e kalır.",
+    "pickDone": "Tamam: artık ilk oyun kolu bu."
   },
   "perf": {
     "open": "Hız testi",

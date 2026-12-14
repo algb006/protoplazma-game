@@ -311,7 +311,11 @@
     "act2_lb": "złota kula (drugi przycisk)",
     "act2_rb": "solomiot (drugi przycisk)",
     "act2_lt": "złota kula",
-    "act2_rt": "solomiot"
+    "act2_rt": "solomiot",
+    "pickFirst": "Wybierz pierwszy pad",
+    "pickTitle": "Który pad jest pierwszy?",
+    "pickPress": "Naciśnij dowolny przycisk na padzie Czerwonego Kapturka. Drugi dostanie Żabi Król.",
+    "pickDone": "Gotowe: ten pad jest teraz pierwszy."
   },
   "perf": {
     "open": "Test szybkości",

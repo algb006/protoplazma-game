@@ -305,7 +305,11 @@
     "act2_lb": "bola emas (tombol kedua)",
     "act2_rb": "penembak garam (tombol kedua)",
     "act2_lt": "bola emas",
-    "act2_rt": "penembak garam"
+    "act2_rt": "penembak garam",
+    "pickFirst": "Pilih gamepad pertama",
+    "pickTitle": "Gamepad mana yang pertama?",
+    "pickPress": "Tekan tombol apa saja di gamepad Gadis Berkerudung Merah. Yang satunya untuk Pangeran Kodok.",
+    "pickDone": "Selesai: gamepad ini sekarang yang pertama."
   },
   "perf": {
     "open": "Tes kecepatan",
