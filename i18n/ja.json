@@ -316,6 +316,7 @@
     "render": "描画 (ms)",
     "hint": "この表を写真に撮って開発者に送ってね。",
     "mode_normal": "通常",
+    "mode_shadows": "影あり",
     "mode_res360": "360p 画質",
     "mode_simpleGoo": "シンプルなスライム",
     "mode_noParticles": "パーティクルなし",

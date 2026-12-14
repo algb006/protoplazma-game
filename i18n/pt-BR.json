@@ -318,6 +318,7 @@
     "render": "Desenho, ms",
     "hint": "Tire uma foto desta tabela e envie ao desenvolvedor.",
     "mode_normal": "Normal",
+    "mode_shadows": "Com sombras",
     "mode_res360": "Imagem 360p",
     "mode_simpleGoo": "Gosma simples",
     "mode_noParticles": "Sem partículas",

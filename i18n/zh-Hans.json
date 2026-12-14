@@ -316,6 +316,7 @@
     "render": "渲染（毫秒）",
     "hint": "请拍下这张表，发给开发者。",
     "mode_normal": "正常",
+    "mode_shadows": "开启阴影",
     "mode_res360": "360p 画面",
     "mode_simpleGoo": "简单黏液",
     "mode_noParticles": "无粒子",

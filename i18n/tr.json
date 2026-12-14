@@ -318,6 +318,7 @@
     "render": "Çizim, ms",
     "hint": "Bu tablonun fotoğrafını çekip geliştiriciye gönder.",
     "mode_normal": "Normal",
+    "mode_shadows": "Gölgeli",
     "mode_res360": "360p görüntü",
     "mode_simpleGoo": "Basit balçık",
     "mode_noParticles": "Parçacıksız",

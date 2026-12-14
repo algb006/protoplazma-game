@@ -316,6 +316,7 @@
     "render": "Gambar, ms",
     "hint": "Foto tabel ini dan kirim ke pengembang.",
     "mode_normal": "Normal",
+    "mode_shadows": "Dengan bayangan",
     "mode_res360": "Gambar 360p",
     "mode_simpleGoo": "Lendir sederhana",
     "mode_noParticles": "Tanpa partikel",

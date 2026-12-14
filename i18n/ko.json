@@ -316,6 +316,7 @@
     "render": "렌더링, ms",
     "hint": "이 표를 사진으로 찍어 개발자에게 보내 줘.",
     "mode_normal": "보통",
+    "mode_shadows": "그림자 켜기",
     "mode_res360": "360p 화면",
     "mode_simpleGoo": "단순한 점액",
     "mode_noParticles": "파티클 없음",

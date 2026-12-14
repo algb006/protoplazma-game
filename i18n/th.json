@@ -316,6 +316,7 @@
     "render": "การวาด (ms)",
     "hint": "ถ่ายรูปตารางนี้แล้วส่งให้ผู้พัฒนา",
     "mode_normal": "ปกติ",
+    "mode_shadows": "มีเงา",
     "mode_res360": "ภาพ 360p",
     "mode_simpleGoo": "เมือกแบบง่าย",
     "mode_noParticles": "ไม่มีอนุภาค",
