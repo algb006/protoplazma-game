@@ -6,6 +6,7 @@
     "best": "Récord: {{points}}",
     "seed": "Ciudad n.º {{seed}}",
     "goal": "La casa de mamá está en el centro de la ciudad y por su puerta abierta sale baba. Ponte en el círculo dorado junto a la puerta y vacía la ollita con el Cucharón Real. Los cucharones se ganan rescatando vecinos: despeja la puerta de una casa, la familia del tejado se salva y tú te curas.",
+    "bonus": "Rescata a los músicos de Bremen en algún lugar de la ciudad y, como premio, llegará volando Pulgarcita la Desinfectadora en su golondrina de rotores basculantes. Mejora tus robotragones para que despegue. Su rociador frena la baba.",
     "exit": "Salir"
   },
   "pause": {
@@ -272,7 +273,9 @@
   "ach": {
     "title": "Logros",
     "bremen": "Los músicos de Bremen",
-    "thumbelina": "Pulgarcita"
+    "thumbelina": "Pulgarcita",
+    "bremenHint": "esperan en uno de los tejados",
+    "thumbHint": "rescata a los músicos de Bremen"
   },
   "padset": {
     "title": "Configurar botones",

@@ -6,6 +6,7 @@
     "best": "Rekor: {{points}}",
     "seed": "Kota #{{seed}}",
     "goal": "Rumah Ibu ada di tengah kota, dan lendir terus mengalir dari pintunya yang terbuka. Masuklah ke lingkaran emas di depan pintu dan keruk panci itu dengan Centong Raja. Centong didapat dengan menyelamatkan warga: bersihkan pintu sebuah rumah, keluarga di atapnya selamat, dan kamu pulih.",
+    "bonus": "Selamatkan Para Musisi Kota Bremen di suatu tempat di kota, dan sebagai hadiah Thumbelina si Disinfektor datang terbang di atas burung layang-layang tiltrotornya. Tingkatkan robo-pelahapmu agar ia bisa lepas landas. Semprotannya memperlambat lendir.",
     "exit": "Keluar"
   },
   "pause": {
@@ -270,7 +271,9 @@
   "ach": {
     "title": "Pencapaian",
     "bremen": "Para Musisi Kota Bremen",
-    "thumbelina": "Thumbelina"
+    "thumbelina": "Thumbelina",
+    "bremenHint": "menunggu di salah satu atap",
+    "thumbHint": "selamatkan Para Musisi Kota Bremen"
   },
   "padset": {
     "title": "Atur tombol",

@@ -6,6 +6,7 @@
     "best": "Rekor: {{points}}",
     "seed": "Kasaba No. {{seed}}",
     "goal": "Annenin evi kasabanın ortasında ve açık kapısından balçık akıyor. Kapının önündeki altın çembere gir ve tencereyi Kraliyet Kepçesi'yle boşalt. Kepçeleri kasabalıları kurtararak kazanırsın: bir evin kapısını temizle, çatıdaki aile kurtulur, sen de iyileşirsin.",
+    "bonus": "Şehirde bir yerde Bremen Mızıkacıları'nı kurtarırsan ödül olarak Dezenfektör Parmak Kız döner rotorlu kırlangıcıyla uçup gelir. Robo-oburlarını geliştir, o da havalansın. Püskürtücüsü balçığı yavaşlatır.",
     "exit": "Çıkış"
   },
   "pause": {
@@ -272,7 +273,9 @@
   "ach": {
     "title": "Başarımlar",
     "bremen": "Bremen Mızıkacıları",
-    "thumbelina": "Parmak Kız"
+    "thumbelina": "Parmak Kız",
+    "bremenHint": "çatılardan birinde bekliyor",
+    "thumbHint": "Bremen Mızıkacıları'nı kurtar"
   },
   "padset": {
     "title": "Tuş ayarı",

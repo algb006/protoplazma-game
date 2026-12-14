@@ -6,6 +6,7 @@
     "best": "Rekord: {{points}}",
     "seed": "Miasto nr {{seed}}",
     "goal": "Dom mamy stoi w środku miasta, a z jego otwartych drzwi wylewa się maź. Wejdź do złotego kręgu przy drzwiach i zgarnij garnuszek Królewską Chochlą. Chochle dostajesz za uratowanych mieszkańców: oczyść drzwi domu, rodzina z dachu się uratuje, a ty się podleczysz.",
+    "bonus": "Uratuj gdzieś w mieście Muzykantów z Bremy, a w nagrodę przyleci Calineczka Dezynfektorka na jaskółce-zmiennowirnikowcu. Ulepsz robożarłoki, a wystartuje. Jej spryskiwacz spowalnia maź.",
     "exit": "Wyjdź"
   },
   "pause": {
@@ -276,7 +277,9 @@
   "ach": {
     "title": "Osiągnięcia",
     "bremen": "Muzykanci z Bremy",
-    "thumbelina": "Calineczka"
+    "thumbelina": "Calineczka",
+    "bremenHint": "czekają na jednym z dachów",
+    "thumbHint": "uratuj Muzykantów z Bremy"
   },
   "padset": {
     "title": "Ustawienia przycisków",

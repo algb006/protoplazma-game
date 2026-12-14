@@ -6,6 +6,7 @@
     "best": "Rekord: {{points}}",
     "seed": "Stadt Nr. {{seed}}",
     "goal": "Mamas Haus steht mitten in der Stadt, und aus der offenen Tür quillt Schleim. Stell dich in den goldenen Kreis vor der Tür und schöpf das Töpfchen mit der Königskelle aus. Die Kelle bekommst du für gerettete Bewohner: Mach die Tür eines Hauses frei, dann ist die Familie auf dem Dach gerettet und du wirst geheilt.",
+    "bonus": "Rette irgendwo in der Stadt die Bremer Stadtmusikanten, und zur Belohnung kommt Däumelinchen die Desinfektorin auf ihrer Kipprotor-Schwalbe angeflogen. Rüste deine Robo-Fresser auf, dann hebt sie ab. Ihr Sprüher bremst den Schleim.",
     "exit": "Beenden"
   },
   "pause": {
@@ -272,7 +273,9 @@
   "ach": {
     "title": "Erfolge",
     "bremen": "Die Bremer Stadtmusikanten",
-    "thumbelina": "Däumelinchen"
+    "thumbelina": "Däumelinchen",
+    "bremenHint": "warten auf einem der Dächer",
+    "thumbHint": "rette die Bremer Stadtmusikanten"
   },
   "padset": {
     "title": "Tastenbelegung",

@@ -6,6 +6,7 @@
     "best": "Record : {{points}}",
     "seed": "Ville n° {{seed}}",
     "goal": "La maison de maman est au centre de la ville, et de la glu coule par sa porte ouverte. Place-toi dans le cercle doré devant la porte et vide la marmite avec la Louche royale. Tu gagnes des louches en sauvant des habitants : dégage la porte d'une maison, la famille sur le toit est sauvée et tu te soignes.",
+    "bonus": "Sauve les Musiciens de Brême quelque part en ville et, en récompense, Poucette la Désinfectrice arrive sur son hirondelle à rotors basculants. Améliore tes robo-gloutons pour qu'elle décolle. Son pulvérisateur freine la glu.",
     "exit": "Quitter"
   },
   "pause": {
@@ -272,7 +273,9 @@
   "ach": {
     "title": "Succès",
     "bremen": "Les Musiciens de Brême",
-    "thumbelina": "Poucette"
+    "thumbelina": "Poucette",
+    "bremenHint": "attendent sur l'un des toits",
+    "thumbHint": "sauve les Musiciens de Brême"
   },
   "padset": {
     "title": "Réglage des boutons",

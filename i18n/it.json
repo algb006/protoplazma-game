@@ -6,6 +6,7 @@
     "best": "Record: {{points}}",
     "seed": "Città n. {{seed}}",
     "goal": "La casa della mamma è al centro della città e dalla porta aperta esce melma. Mettiti nel cerchio d'oro davanti alla porta e svuota il pentolino con il Mestolo Reale. I mestoli si guadagnano salvando gli abitanti: libera la porta di una casa, la famiglia sul tetto è salva e tu guarisci.",
+    "bonus": "Salva i musicanti di Brema da qualche parte in città e in premio arriverà in volo Pollicina la Disinfettatrice sulla sua rondine a rotori basculanti. Potenzia i tuoi robo-mangioni per farla decollare. Il suo spruzzatore rallenta la melma.",
     "exit": "Esci"
   },
   "pause": {
@@ -272,7 +273,9 @@
   "ach": {
     "title": "Obiettivi",
     "bremen": "I musicanti di Brema",
-    "thumbelina": "Pollicina"
+    "thumbelina": "Pollicina",
+    "bremenHint": "aspettano su uno dei tetti",
+    "thumbHint": "salva i musicanti di Brema"
   },
   "padset": {
     "title": "Impostazione tasti",

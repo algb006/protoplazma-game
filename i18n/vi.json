@@ -6,6 +6,7 @@
     "best": "Kỷ lục: {{points}}",
     "seed": "Thị trấn #{{seed}}",
     "goal": "Nhà của Mẹ nằm giữa thị trấn, và chất nhầy cứ tuôn ra từ cánh cửa mở toang. Bước vào vòng tròn vàng trước cửa rồi múc chiếc nồi lên bằng Muôi Hoàng Gia. Muốn có muôi thì phải cứu người dân: dọn sạch chất nhầy trước cửa một ngôi nhà là cả nhà trên mái được cứu, bạn cũng được hồi máu.",
+    "bonus": "Cứu những nhạc sĩ thành Bremen ở đâu đó trong thị trấn, phần thưởng sẽ bay tới: Cô bé Tí Hon khử trùng cưỡi chim én cánh quạt nghiêng. Nâng cấp robot háu ăn để cô cất cánh. Bình phun của cô làm chất nhầy lớn chậm lại.",
     "exit": "Thoát"
   },
   "pause": {
@@ -270,7 +271,9 @@
   "ach": {
     "title": "Thành tích",
     "bremen": "Những nhạc sĩ thành Bremen",
-    "thumbelina": "Cô bé Tí Hon"
+    "thumbelina": "Cô bé Tí Hon",
+    "bremenHint": "đang chờ trên một mái nhà",
+    "thumbHint": "cứu những nhạc sĩ thành Bremen"
   },
   "padset": {
     "title": "Cài đặt nút",

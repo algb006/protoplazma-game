@@ -6,6 +6,7 @@
     "best": "Recorde: {{points}}",
     "seed": "Cidade nº {{seed}}",
     "goal": "A casa da mamãe fica no centro da cidade, e da porta aberta escorre gosma. Entre no círculo dourado junto à porta e esvazie a panelinha com a Concha Real. Você ganha conchas salvando moradores: limpe a porta de uma casa, a família do telhado se salva e você recupera a vida.",
+    "bonus": "Salve os Músicos de Bremen em algum lugar da cidade e, como prêmio, chega voando a Polegarzinha Desinfetadora na sua andorinha de rotores basculantes. Melhore seus robôs-comilões para ela decolar. O borrifador dela freia a gosma.",
     "exit": "Sair"
   },
   "pause": {
@@ -272,7 +273,9 @@
   "ach": {
     "title": "Conquistas",
     "bremen": "Os Músicos de Bremen",
-    "thumbelina": "Polegarzinha"
+    "thumbelina": "Polegarzinha",
+    "bremenHint": "esperam em um dos telhados",
+    "thumbHint": "salve os Músicos de Bremen"
   },
   "padset": {
     "title": "Configurar botões",
