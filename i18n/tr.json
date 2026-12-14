@@ -176,9 +176,9 @@
     "easy": "Kolay",
     "medium": "Orta",
     "hard": "Zor",
-    "easyNote": "Balçık daha yavaş büyür ve daha az acıtır, her 14 kasabalıya bir kepçe. İlk deneme için birebir.",
-    "mediumNote": "Normal oyun: her 20 kasabalıya bir kepçe. Birini finale sakla.",
-    "hardNote": "Zamana karşı yarış: kasabanın kenarı 5. dakikada batar, balçık daha huysuz, her 29 kasabalıya bir kepçe.",
+    "easyNote": "Balçık daha yavaş büyür ve daha az acıtır, her 17 kasabalıya bir kepçe. İlk deneme için birebir.",
+    "mediumNote": "Normal oyun: her 25 kasabalıya bir kepçe. Birini finale sakla.",
+    "hardNote": "Zamana karşı yarış: kasabanın kenarı 5. dakikada batar, balçık daha huysuz, her 35 kasabalıya bir kepçe.",
     "label": "Zorluk: {{level}}"
   },
   "records": {

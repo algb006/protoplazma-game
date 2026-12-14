@@ -174,9 +174,9 @@
     "easy": "Dễ",
     "medium": "Vừa",
     "hard": "Khó",
-    "easyNote": "Chất nhầy lan chậm hơn, cắn cũng đỡ đau hơn; cứ 14 người dân được một cái muôi. Hợp cho lần chơi đầu tiên.",
-    "mediumNote": "Chơi bình thường: cứ 20 người dân được một cái muôi. Nhớ giữ một cái cho màn cuối.",
-    "hardNote": "Chạy đua với thời gian: ngoại ô ngập trước phút thứ 5, chất nhầy dữ hơn, phải 29 người dân mới được một cái muôi.",
+    "easyNote": "Chất nhầy lan chậm hơn, cắn cũng đỡ đau hơn; cứ 17 người dân được một cái muôi. Hợp cho lần chơi đầu tiên.",
+    "mediumNote": "Chơi bình thường: cứ 25 người dân được một cái muôi. Nhớ giữ một cái cho màn cuối.",
+    "hardNote": "Chạy đua với thời gian: ngoại ô ngập trước phút thứ 5, chất nhầy dữ hơn, phải 35 người dân mới được một cái muôi.",
     "label": "Độ khó: {{level}}"
   },
   "records": {

@@ -180,9 +180,9 @@
     "easy": "Łatwy",
     "medium": "Średni",
     "hard": "Trudny",
-    "easyNote": "Maź rośnie wolniej i mniej rani, chochla za 14 mieszkańców. Dobre na początek.",
-    "mediumNote": "Zwykła gra: chochla za 20 mieszkańców. Jedną zachowaj na finał.",
-    "hardNote": "Wyścig z czasem: skraj miasta tonie do 5. minuty, maź jest wredniejsza, chochla za 29 mieszkańców.",
+    "easyNote": "Maź rośnie wolniej i mniej rani, chochla za 17 mieszkańców. Dobre na początek.",
+    "mediumNote": "Zwykła gra: chochla za 25 mieszkańców. Jedną zachowaj na finał.",
+    "hardNote": "Wyścig z czasem: skraj miasta tonie do 5. minuty, maź jest wredniejsza, chochla za 35 mieszkańców.",
     "label": "Poziom trudności: {{level}}"
   },
   "records": {

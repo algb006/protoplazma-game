@@ -176,9 +176,9 @@
     "easy": "Leicht",
     "medium": "Mittel",
     "hard": "Schwer",
-    "easyNote": "Der Schleim wächst langsamer und tut weniger weh, eine Kelle für je 14 Bewohner. Gut zum Reinschnuppern.",
-    "mediumNote": "Das normale Spiel: eine Kelle für je 20 Bewohner. Heb eine fürs Finale auf.",
-    "hardNote": "Ein Wettlauf: Der Stadtrand versinkt bis Minute 5, der Schleim ist fieser, eine Kelle für je 29 Bewohner.",
+    "easyNote": "Der Schleim wächst langsamer und tut weniger weh, eine Kelle für je 17 Bewohner. Gut zum Reinschnuppern.",
+    "mediumNote": "Das normale Spiel: eine Kelle für je 25 Bewohner. Heb eine fürs Finale auf.",
+    "hardNote": "Ein Wettlauf: Der Stadtrand versinkt bis Minute 5, der Schleim ist fieser, eine Kelle für je 35 Bewohner.",
     "label": "Schwierigkeit: {{level}}"
   },
   "records": {

@@ -176,9 +176,9 @@
     "easy": "Fácil",
     "medium": "Normal",
     "hard": "Difícil",
-    "easyNote": "La baba crece más despacio y hace menos daño, un cucharón cada 14 vecinos. Ideal para empezar.",
-    "mediumNote": "El juego normal: un cucharón cada 20 vecinos. Guarda uno para el final.",
-    "hardNote": "Una carrera: las afueras se hunden antes del minuto 5, la baba es más mala y hay un cucharón cada 29 vecinos.",
+    "easyNote": "La baba crece más despacio y hace menos daño, un cucharón cada 17 vecinos. Ideal para empezar.",
+    "mediumNote": "El juego normal: un cucharón cada 25 vecinos. Guarda uno para el final.",
+    "hardNote": "Una carrera: las afueras se hunden antes del minuto 5, la baba es más mala y hay un cucharón cada 35 vecinos.",
     "label": "Dificultad: {{level}}"
   },
   "records": {
