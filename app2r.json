@@ -1,11 +1,11 @@
 {
-  "code": 22,
-  "name": "0.13.0",
+  "code": 23,
+  "name": "0.14.0",
   "parts": [
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-22.apk.part00",
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-22.apk.part01",
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-22.apk.part02"
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-23.apk.part00",
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-23.apk.part01",
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-23.apk.part02"
   ],
-  "size": 95804983,
-  "sha256": "215fa245b183ac3a6066bd877fd9948e72758199d647314adf7ac9a0ab796730"
+  "size": 95822402,
+  "sha256": "44b2478c047b1e8e1e791abcb5e2065552bc56fe76475f308a3888e97f24e9d8"
 }
