@@ -1,0 +1,10 @@
+{
+  "code": 10,
+  "name": "0.5.1",
+  "parts": [
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-10.apk.part0",
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-10.apk.part1"
+  ],
+  "size": 85730199,
+  "sha256": "6055fbaeb862bc8b5d6fa2f195cda5cec783b264b8ca8853a0dae17e4bc072f8"
+}
