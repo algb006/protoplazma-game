@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Protoplazma 2 — Android</title>
+<link rel="icon" href="../favicon-32.png">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #1c2412; color: #e8dcc0; font: 17px/1.4 system-ui, sans-serif; }
+  main { max-width: 420px; padding: 24px; text-align: center; }
+  img { width: 96px; height: 96px; border-radius: 20px; }
+  h1 { margin: 12px 0 4px; font: 700 26px/1.2 Georgia, 'Times New Roman', serif; color: #c8d23a; }
+  p { margin: 8px 0; color: #c9c0a6; }
+  .bar { height: 10px; margin: 18px 0 8px; border-radius: 5px; background: #33402a; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: #c8d23a; transition: width .2s; }
+  a.btn, button { display: inline-block; margin-top: 14px; padding: 12px 22px; border: 0; border-radius: 10px; background: #c8d23a; color: #1c2412; font: 700 17px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../icon-192.png" alt="">
+  <h1>Protoplazma 2</h1>
+  <p id="ver">&nbsp;</p>
+  <p id="hint"></p>
+  <div class="bar"><i id="fill"></i></div>
+  <p id="msg"></p>
+  <a class="btn" id="save" hidden>Сохранить APK</a>
+  <button id="retry" hidden></button>
+</main>
+<script>
+// One link that always downloads the newest Protoplazma 2 APK. The APK is too big for one file on GitHub, so it
+// lives in parts on the `apk` branch (listed in app2r.json, the same manifest the app's self-update reads):
+// fetch the parts, check the sha256, join them and save as one .apk file.
+(function () {
+  var ru = /^ru\b/i.test(navigator.language || '');
+  var T = ru ? {
+    ver: function (v, mb) { return 'Версия ' + v + ', ' + mb + ' МБ'; },
+    load: 'Загружаю…', check: 'Проверяю файл…', done: 'Готово. Если загрузка не началась, нажми кнопку.',
+    bad: 'Файл пришёл с ошибкой.', fail: 'Не получилось загрузить: ', retry: 'Попробовать ещё раз', save: 'Сохранить APK',
+    hint: 'Для Android 9 и новее: телефонов, планшетов и ТВ-приставок.'
+  } : {
+    ver: function (v, mb) { return 'Version ' + v + ', ' + mb + ' MB'; },
+    load: 'Downloading…', check: 'Checking the file…', done: 'Done. If the download did not start, tap the button.',
+    bad: 'The file arrived damaged.', fail: 'Could not download: ', retry: 'Try again', save: 'Save APK',
+    hint: 'For Android 9 and newer: phones, tablets and TV boxes.'
+  };
+  if (!ru) document.documentElement.lang = 'en';
+  var $ = function (id) { return document.getElementById(id); };
+  $('save').textContent = T.save;
+  $('hint').textContent = T.hint;
+  $('retry').textContent = T.retry;
+  $('retry').onclick = function () { location.reload(); };
+  function hex(buf) {
+    var b = new Uint8Array(buf), s = '';
+    for (var i = 0; i < b.length; i++) s += (b[i] < 16 ? '0' : '') + b[i].toString(16);
+    return s;
+  }
+  function fail(text) { $('msg').textContent = text; $('retry').hidden = false; }
+  fetch('../app2r.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (m) {
+    $('ver').textContent = T.ver(m.name, Math.round(m.size / 1e6));
+    $('msg').textContent = T.load;
+    var got = 0, chunks = [];
+    // parts one after another, read as streams so the bar moves
+    return m.parts.reduce(function (p, url) {
+      return p.then(function () {
+        return fetch(url).then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          var rd = r.body && r.body.getReader ? r.body.getReader() : null;
+          if (!rd) return r.arrayBuffer().then(function (b) { chunks.push(new Uint8Array(b)); got += b.byteLength; $('fill').style.width = (100 * got / m.size) + '%'; });
+          function pump() {
+            return rd.read().then(function (x) {
+              if (x.done) return;
+              chunks.push(x.value);
+              got += x.value.length;
+              $('fill').style.width = Math.min(100, 100 * got / m.size) + '%';
+              return pump();
+            });
+          }
+          return pump();
+        });
+      });
+    }, Promise.resolve()).then(function () {
+      var blob = new Blob(chunks, { type: 'application/vnd.android.package-archive' });
+      chunks = null;
+      if (blob.size !== m.size) throw new Error(T.bad);
+      $('msg').textContent = T.check;
+      var check = window.crypto && crypto.subtle
+        ? blob.arrayBuffer().then(function (b) { return crypto.subtle.digest('SHA-256', b); }).then(function (d) { return hex(d) === m.sha256; })
+        : Promise.resolve(true);
+      return check.then(function (ok) {
+        if (!ok) throw new Error(T.bad);
+        var a = $('save');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'protoplazma2-' + m.name + '.apk';
+        a.hidden = false;
+        $('msg').textContent = T.done;
+        a.click();
+      });
+    });
+  }).catch(function (e) { fail(T.fail + (e && e.message ? e.message : e)); });
+})();
+</script>
+</body>
+</html>
