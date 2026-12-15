@@ -37,13 +37,13 @@
   var ru = /^ru\b/i.test(navigator.language || '');
   var T = ru ? {
     ver: function (v, mb) { return 'Версия ' + v + ', ' + mb + ' МБ'; },
-    load: 'Загружаю…', check: 'Проверяю файл…', done: 'Готово. Если загрузка не началась, нажми кнопку.',
-    bad: 'Файл пришёл с ошибкой.', fail: 'Не получилось загрузить: ', retry: 'Попробовать ещё раз', save: 'Сохранить APK',
+    load: 'Загружаю…', check: 'Проверяю файл…', done: 'Готово. Если загрузка не началась, нажми кнопку. Не скачивается совсем? Открой эту страницу в Chrome.',
+    bad: 'Файл пришёл с ошибкой. Попробуй ещё раз.', fail: 'Не получилось загрузить. Проверь интернет и попробуй ещё раз.', retry: 'Попробовать ещё раз', save: 'Сохранить APK',
     hint: 'Для Android 9 и новее: телефонов, планшетов и ТВ-приставок.'
   } : {
     ver: function (v, mb) { return 'Version ' + v + ', ' + mb + ' MB'; },
-    load: 'Downloading…', check: 'Checking the file…', done: 'Done. If the download did not start, tap the button.',
-    bad: 'The file arrived damaged.', fail: 'Could not download: ', retry: 'Try again', save: 'Save APK',
+    load: 'Downloading…', check: 'Checking the file…', done: 'Done. If the download did not start, press the button. Nothing at all? Open this page in Chrome.',
+    bad: 'The file arrived damaged. Please try again.', fail: 'Could not download. Check the connection and try again.', retry: 'Try again', save: 'Save APK',
     hint: 'For Android 9 and newer: phones, tablets and TV boxes.'
   };
   if (!ru) document.documentElement.lang = 'en';
@@ -57,6 +57,7 @@
     for (var i = 0; i < b.length; i++) s += (b[i] < 16 ? '0' : '') + b[i].toString(16);
     return s;
   }
+  function own(text) { var e = new Error(text); e.own = true; return e; }
   function fail(text) { $('msg').textContent = text; $('retry').hidden = false; }
   fetch('../app2r.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -64,20 +65,24 @@
   }).then(function (m) {
     $('ver').textContent = T.ver(m.name, Math.round(m.size / 1e6));
     $('msg').textContent = T.load;
-    var got = 0, chunks = [];
-    // parts one after another, read as streams so the bar moves
+    // one buffer for the whole file, filled as the parts stream in: no second copy while joining
+    var all = new Uint8Array(m.size), got = 0;
+    function put(v) {
+      if (got + v.length > m.size) throw own(T.bad);
+      all.set(v, got);
+      got += v.length;
+      $('fill').style.width = Math.min(100, 100 * got / m.size) + '%';
+    }
     return m.parts.reduce(function (p, url) {
       return p.then(function () {
         return fetch(url).then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           var rd = r.body && r.body.getReader ? r.body.getReader() : null;
-          if (!rd) return r.arrayBuffer().then(function (b) { chunks.push(new Uint8Array(b)); got += b.byteLength; $('fill').style.width = (100 * got / m.size) + '%'; });
+          if (!rd) return r.arrayBuffer().then(function (b) { put(new Uint8Array(b)); });
           function pump() {
             return rd.read().then(function (x) {
               if (x.done) return;
-              chunks.push(x.value);
-              got += x.value.length;
-              $('fill').style.width = Math.min(100, 100 * got / m.size) + '%';
+              put(x.value);
               return pump();
             });
           }
@@ -85,15 +90,15 @@
         });
       });
     }, Promise.resolve()).then(function () {
-      var blob = new Blob(chunks, { type: 'application/vnd.android.package-archive' });
-      chunks = null;
-      if (blob.size !== m.size) throw new Error(T.bad);
+      if (got !== m.size) throw own(T.bad);
       $('msg').textContent = T.check;
       var check = window.crypto && crypto.subtle
-        ? blob.arrayBuffer().then(function (b) { return crypto.subtle.digest('SHA-256', b); }).then(function (d) { return hex(d) === m.sha256; })
+        ? crypto.subtle.digest('SHA-256', all).then(function (d) { return hex(d) === String(m.sha256).toLowerCase(); })
         : Promise.resolve(true);
       return check.then(function (ok) {
-        if (!ok) throw new Error(T.bad);
+        if (!ok) throw own(T.bad);
+        var blob = new Blob([all], { type: 'application/vnd.android.package-archive' });
+        all = null;
         var a = $('save');
         a.href = URL.createObjectURL(blob);
         a.download = 'protoplazma2-' + m.name + '.apk';
@@ -102,7 +107,7 @@
         a.click();
       });
     });
-  }).catch(function (e) { fail(T.fail + (e && e.message ? e.message : e)); });
+  }).catch(function (e) { fail(e && e.own ? e.message : T.fail + ' (' + (e && e.message ? e.message : e) + ')'); });
 })();
 </script>
 </body>
