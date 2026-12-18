@@ -1,12 +1,12 @@
 {
-  "code": 59,
-  "name": "0.15.28",
+  "code": 60,
+  "name": "0.15.29",
   "parts": [
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-59.apk.part00",
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-59.apk.part01",
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-59.apk.part02",
-    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-59.apk.part03"
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-60.apk.part00",
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-60.apk.part01",
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-60.apk.part02",
+    "https://raw.githubusercontent.com/algb006/protoplazma-game/apk/protoplazma2-60.apk.part03"
   ],
-  "size": 150579370,
-  "sha256": "753e033a50560abf1873405bf4ca06154b926008c35f2c09ecf4dd9c60eda08d"
+  "size": 150866584,
+  "sha256": "45fc25b24f2ca34bf098da8fbaab67950aec4f5856dd693b67e8aa98f5d3aeb7"
 }
