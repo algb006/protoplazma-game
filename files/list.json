@@ -33,8 +33,8 @@
         "en": "Gameplay videos"
       },
       "note": {
-        "ru": "Целый забег в режиме «Свободная игра» на средней сложности, от первой минуты до победы. Дома загораются от огнемёта, а Красная шапочка спасает Бременских музыкантов. Записано прямо в игре.",
-        "en": "A whole Free play run on medium difficulty, from the first minute to the win. Houses catch fire from the flamethrower, and Red Riding Hood saves the Bremen Town Musicians. Recorded right in the game."
+        "ru": "Забеги записаны прямо в игре, без монтажа.",
+        "en": "The runs are recorded right in the game, uncut."
       },
       "items": [
         {
@@ -45,6 +45,24 @@
           "title": {
             "ru": "Свободная игра: пожары и музыканты",
             "en": "Free play: fires and musicians"
+          },
+          "note": {
+            "ru": "Целый забег в режиме «Свободная игра» на средней сложности, от первой минуты до победы. Дома загораются от огнемёта, а Красная шапочка спасает Бременских музыкантов.",
+            "en": "A whole Free play run on medium difficulty, from the first minute to the win. Houses catch fire from the flamethrower, and Red Riding Hood saves the Bremen Town Musicians."
+          }
+        },
+        {
+          "kind": "video",
+          "id": "freeplay-thumbelina-fires",
+          "src": "videos/freeplay-thumbelina-fires.mp4",
+          "poster": "videos/freeplay-thumbelina-fires.jpg",
+          "title": {
+            "ru": "Свободная игра: Дюймовочка тушит пожары",
+            "en": "Free play: Thumbelina puts out fires"
+          },
+          "note": {
+            "ru": "Целый забег в режиме «Свободная игра» на средней сложности, от первой минуты до победы. Красная шапочка зовёт на помощь Дюймовочку, и та с ласточки заливает горящие дома водой. Интерфейс игры виден на экране.",
+            "en": "A whole Free play run on medium difficulty, from the first minute to the win. Red Riding Hood calls Thumbelina for help, and she pours water on burning houses from her swallow. The game's interface is on screen."
           }
         }
       ]
