@@ -27,6 +27,29 @@
       ]
     },
     {
+      "id": "gameplay",
+      "title": {
+        "ru": "Видео из игры",
+        "en": "Gameplay videos"
+      },
+      "note": {
+        "ru": "Целый забег в режиме «Свободная игра» на средней сложности, от первой минуты до победы. Дома загораются от огнемёта, а Красная шапочка спасает Бременских музыкантов. Записано прямо в игре.",
+        "en": "A whole Free play run on medium difficulty, from the first minute to the win. Houses catch fire from the flamethrower, and Red Riding Hood saves the Bremen Town Musicians. Recorded right in the game."
+      },
+      "items": [
+        {
+          "kind": "video",
+          "id": "freeplay-fires-musicians",
+          "src": "videos/freeplay-fires-musicians.mp4",
+          "poster": "videos/freeplay-fires-musicians.jpg",
+          "title": {
+            "ru": "Свободная игра: пожары и музыканты",
+            "en": "Free play: fires and musicians"
+          }
+        }
+      ]
+    },
+    {
       "id": "concerts",
       "title": {
         "ru": "Концерты Бременских музыкантов",
