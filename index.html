@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<script>/* 5.1 speakers (Settings.speakers): Godot takes its speaker mode from the first AudioContext's output channels */(function(){try{if(localStorage.getItem('pp_surround51')!=='1')return;var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var W=function(o){var c=new A(o);try{var d=c.destination;if(d.maxChannelCount>=6){d.channelCount=6;d.channelCountMode='explicit';d.channelInterpretation='speakers';}}catch(e){}return c;};W.prototype=A.prototype;window.AudioContext=W;if(window.webkitAudioContext)window.webkitAudioContext=W;}catch(e){}})();</script>
+<script>/* 5.1 speakers (Settings.speakers): Godot takes its speaker mode from the first AudioContext's output channels */(function(){try{if(localStorage.getItem('pp_audio')!=='51')return;var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var W=function(o){var c=new A(o);try{var d=c.destination;if(d.maxChannelCount>=6){d.channelCount=6;d.channelCountMode='explicit';d.channelInterpretation='speakers';}}catch(e){}return c;};W.prototype=A.prototype;window.AudioContext=W;if(window.webkitAudioContext)window.webkitAudioContext=W;}catch(e){}})();</script>
 	<!-- site meta for the web build at the protoplazma-game root (inserted by build_web.sh) -->
 <meta name="theme-color" content="#1d2412">
 <meta name="author" content="Professor Kukumber Games">
@@ -127,7 +127,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":91356440,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":91372572,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
