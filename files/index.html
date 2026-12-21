@@ -26,14 +26,11 @@
   .top a { margin-left: 14px; font-size: 15px; }
   .btn { display: inline-block; padding: 12px 22px; border: 0; border-radius: 10px; background: #c8d23a; color: #1c2412; font: 700 17px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
   .play { margin-top: 4px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin-top: 14px; }
-  .card { background: #26301a; border-radius: 14px; padding: 14px; }
-  .card.wide { grid-column: 1 / -1; }
-  .card h3 { margin: 0 0 4px; font-size: 18px; color: #e8dcc0; }
-  .card video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px; border-radius: 10px; background: #000; }
-  .card .ver { font-size: 15px; opacity: .85; }
-  .card .actions { margin-top: 12px; }
-  .dl { font-size: 15px; }
+  ul.items { margin: 12px 0 0; padding: 0; list-style: none; }
+  ul.items li { margin: 0 0 14px; padding-left: 16px; border-left: 3px solid #3a4a26; }
+  ul.items a.title { font-weight: 700; font-size: 18px; }
+  ul.items p { margin: 3px 0 0; }
+  .ver { font-size: 15px; opacity: .85; }
   .err { color: #e8a080; }
 </style>
 </head>
@@ -52,9 +49,9 @@
   var lang = /^ru\b/i.test(navigator.language || '') ? 'ru' : 'en';
   try { var saved = localStorage.getItem('pp_files_lang'); if (saved === 'ru' || saved === 'en') lang = saved; } catch (e) {}
   var UI = {
-    ru: { h1: 'Протоплазма: загрузки', play: 'Играть в браузере', other: 'English', video: 'Скачать видео',
+    ru: { h1: 'Протоплазма: загрузки', play: 'Играть в браузере', other: 'English',
       ver: function (v, mb) { return 'Версия ' + v + ', ' + mb + ' МБ'; }, err: 'Не получилось загрузить список. Обнови страницу.' },
-    en: { h1: 'Protoplazma: downloads', play: 'Play in the browser', other: 'Русский', video: 'Download video',
+    en: { h1: 'Protoplazma: downloads', play: 'Play in the browser', other: 'Русский',
       ver: function (v, mb) { return 'Version ' + v + ', ' + mb + ' MB'; }, err: 'Could not load the list. Please reload the page.' }
   };
   var data = null, apk = null;
@@ -66,29 +63,14 @@
     return e;
   }
   function apkText() { return apk ? UI[lang].ver(apk.name, Math.round(apk.size / 1e6)) : '\u00a0'; }
+  // one line per download: its title as the link, then what it is
   function item(it) {
-    var c = el('div', 'card' + (it.wide ? ' wide' : ''));
-    if (it.kind === 'video') {
-      var v = el('video');
-      v.src = it.src; v.poster = it.poster || ''; v.controls = true; v.preload = 'none';
-      v.setAttribute('playsinline', '');
-      c.appendChild(v);
-    }
-    c.appendChild(el('h3', '', t(it.title)));
-    if (it.kind === 'apk') c.appendChild(el('p', 'ver apkver', apkText()));
-    if (it.note) c.appendChild(el('p', '', t(it.note)));
-    var act = el('div', 'actions'), a;
-    if (it.kind === 'video') {
-      a = el('a', 'dl', UI[lang].video);
-      a.href = it.src;
-      a.setAttribute('download', it.src.split('/').pop());
-    } else {
-      a = el('a', 'btn', t(it.button) || t(it.title));
-      a.href = it.href;
-    }
-    act.appendChild(a);
-    c.appendChild(act);
-    return c;
+    var li = el('li'), a = el('a', 'title', t(it.title));
+    a.href = it.kind === 'video' ? 'video/' + it.id + '/' : it.href;
+    li.appendChild(a);
+    if (it.kind === 'apk') li.appendChild(el('p', 'ver apkver', apkText()));
+    if (it.note) li.appendChild(el('p', '', t(it.note)));
+    return li;
   }
   function render() {
     document.documentElement.lang = lang;
@@ -103,7 +85,7 @@
       sec.id = s.id;
       sec.appendChild(el('h2', '', t(s.title)));
       if (s.note) sec.appendChild(el('p', '', t(s.note)));
-      var g = el('div', 'grid');
+      var g = el('ul', 'items');
       s.items.forEach(function (it) { g.appendChild(item(it)); });
       sec.appendChild(g);
       root.appendChild(sec);
@@ -114,7 +96,7 @@
     lang = lang === 'ru' ? 'en' : 'ru';
     try { localStorage.setItem('pp_files_lang', lang); } catch (x) {}
     var y = window.scrollY;
-    render(); // rebuilds the cards (a playing video stops: switching the language is a rare one-off)
+    render();
     window.scrollTo(0, y);
   };
   render();
@@ -133,7 +115,7 @@
   fetch('../app2r.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
     .then(function (m) {
       if (!m || !m.name) return;
-      apk = m; // fill the line in place: a full render would stop a video that is already playing
+      apk = m;
       var vs = document.querySelectorAll('.apkver');
       for (var i = 0; i < vs.length; i++) vs[i].textContent = apkText();
     }).catch(function () {});

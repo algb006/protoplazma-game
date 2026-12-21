@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d2412">
+<title>Подземный город: индастриал · Протоплазма</title>
+<meta name="description" content="Underground Town: industrial. In every town saved in the campaign the musicians play a concert in a genre of their own. Recorded right in the game.">
+<link rel="canonical" href="https://algb006.github.io/protoplazma-game/files/video/concert-underground-industrial/">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32.png">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Protoplazma">
+<meta property="og:url" content="https://algb006.github.io/protoplazma-game/files/video/concert-underground-industrial/">
+<meta property="og:title" content="Подземный город: индастриал · Протоплазма">
+<meta property="og:image" content="https://algb006.github.io/protoplazma-game/files/concerts/concert-underground-industrial.jpg">
+<meta property="og:video" content="https://algb006.github.io/protoplazma-game/files/concerts/concert-underground-industrial.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #1c2412; color: #e8dcc0; font: 17px/1.45 system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px 16px 40px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 15px; }
+  nav .sp { flex: 1; }
+  a { color: #c8d23a; }
+  h1 { margin: 14px 0 10px; font: 700 26px/1.2 Georgia, 'Times New Roman', serif; color: #c8d23a; }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #000; }
+  p { margin: 10px 0; color: #c9c0a6; }
+  .btn { display: inline-block; margin-top: 6px; padding: 11px 20px; border-radius: 10px; background: #c8d23a; color: #1c2412; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../../" id="back">← Все загрузки</a><a href="../../../" id="play">Играть в браузере</a><span class="sp"></span><a href="#" id="lang">English</a></nav>
+  <h1 id="title">Подземный город: индастриал</h1>
+  <video src="../../concerts/concert-underground-industrial.mp4" poster="../../concerts/concert-underground-industrial.jpg" controls preload="metadata" playsinline></video>
+  <p id="note">В каждом спасённом городе кампании музыканты дают концерт в своём жанре. Записано прямо в игре.</p>
+  <a class="btn" id="dl" href="../../concerts/concert-underground-industrial.mp4" download="concert-underground-industrial.mp4">Скачать видео</a>
+</main>
+<script>
+// Texts of this video in both languages (from files/list.json); Russian is in the HTML, English swaps in.
+(function () {
+  var T = {"ru": {"title": "Подземный город: индастриал", "note": "В каждом спасённом городе кампании музыканты дают концерт в своём жанре. Записано прямо в игре.", "ui": {"back": "← Все загрузки", "play": "Играть в браузере", "lang": "English", "dl": "Скачать видео"}}, "en": {"title": "Underground Town: industrial", "note": "In every town saved in the campaign the musicians play a concert in a genre of their own. Recorded right in the game.", "ui": {"back": "← All downloads", "play": "Play in the browser", "lang": "Русский", "dl": "Download video"}}};
+  var lang = /^ru\b/i.test(navigator.language || '') ? 'ru' : 'en';
+  try { var saved = localStorage.getItem('pp_files_lang'); if (saved === 'ru' || saved === 'en') lang = saved; } catch (e) {}
+  function show() {
+    var t = T[lang];
+    document.documentElement.lang = lang;
+    document.title = t.title + (lang === 'ru' ? ' · Протоплазма' : ' · Protoplazma');
+    for (var k in t.ui) document.getElementById(k).textContent = t.ui[k];
+    document.getElementById('title').textContent = t.title;
+    document.getElementById('note').textContent = t.note;
+  }
+  document.getElementById('lang').onclick = function (e) {
+    e.preventDefault();
+    lang = lang === 'ru' ? 'en' : 'ru';
+    try { localStorage.setItem('pp_files_lang', lang); } catch (x) {}
+    show(); // texts only: the video keeps playing
+  };
+  if (lang !== 'ru') show();
+})();
+</script>
+</body>
+</html>
