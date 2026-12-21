@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d2412">
+<title>Протоплазма: загрузки · Protoplazma downloads</title>
+<meta name="description" content="Protoplazma downloads: the Android game (APK) and videos of the in-game concerts.">
+<link rel="canonical" href="https://algb006.github.io/protoplazma-game/files/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Protoplazma">
+<meta property="og:title" content="Protoplazma: downloads">
+<meta property="og:image" content="https://algb006.github.io/protoplazma-game/og-image.jpg">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #1c2412; color: #e8dcc0; font: 17px/1.45 system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+  header img { width: 56px; height: 56px; border-radius: 14px; }
+  h1 { margin: 0; flex: 1; font: 700 28px/1.2 Georgia, 'Times New Roman', serif; color: #c8d23a; }
+  h2 { margin: 34px 0 4px; font: 700 22px/1.25 Georgia, 'Times New Roman', serif; color: #c8d23a; }
+  p { margin: 6px 0; color: #c9c0a6; }
+  a { color: #c8d23a; }
+  .top a { margin-left: 14px; font-size: 15px; }
+  .btn { display: inline-block; padding: 12px 22px; border: 0; border-radius: 10px; background: #c8d23a; color: #1c2412; font: 700 17px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  .play { margin-top: 4px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin-top: 14px; }
+  .card { background: #26301a; border-radius: 14px; padding: 14px; }
+  .card.wide { grid-column: 1 / -1; }
+  .card h3 { margin: 0 0 4px; font-size: 18px; color: #e8dcc0; }
+  .card video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px; border-radius: 10px; background: #000; }
+  .card .ver { font-size: 15px; opacity: .85; }
+  .card .actions { margin-top: 12px; }
+  .dl { font-size: 15px; }
+  .err { color: #e8a080; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../icon-192.png" alt="">
+    <h1 id="h1">Протоплазма: загрузки</h1>
+    <span class="top"><a class="btn play" id="play" href="../">Играть в браузере</a><a href="#" id="lang">English</a></span>
+  </header>
+  <div id="list"><noscript><p><a href="apk/">Android APK</a></p></noscript></div>
+</main>
+<script>
+// Renders the downloads list from list.json. To add a download, edit list.json only.
+(function () {
+  var lang = /^ru\b/i.test(navigator.language || '') ? 'ru' : 'en';
+  try { var saved = localStorage.getItem('pp_files_lang'); if (saved === 'ru' || saved === 'en') lang = saved; } catch (e) {}
+  var UI = {
+    ru: { h1: 'Протоплазма: загрузки', play: 'Играть в браузере', other: 'English', video: 'Скачать видео',
+      ver: function (v, mb) { return 'Версия ' + v + ', ' + mb + ' МБ'; }, err: 'Не получилось загрузить список. Обнови страницу.' },
+    en: { h1: 'Protoplazma: downloads', play: 'Play in the browser', other: 'Русский', video: 'Download video',
+      ver: function (v, mb) { return 'Version ' + v + ', ' + mb + ' MB'; }, err: 'Could not load the list. Please reload the page.' }
+  };
+  var data = null, apk = null;
+  function t(o) { return o ? (o[lang] || o.en || o.ru || '') : ''; }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function apkText() { return apk ? UI[lang].ver(apk.name, Math.round(apk.size / 1e6)) : '\u00a0'; }
+  function item(it) {
+    var c = el('div', 'card' + (it.wide ? ' wide' : ''));
+    if (it.kind === 'video') {
+      var v = el('video');
+      v.src = it.src; v.poster = it.poster || ''; v.controls = true; v.preload = 'none';
+      v.setAttribute('playsinline', '');
+      c.appendChild(v);
+    }
+    c.appendChild(el('h3', '', t(it.title)));
+    if (it.kind === 'apk') c.appendChild(el('p', 'ver apkver', apkText()));
+    if (it.note) c.appendChild(el('p', '', t(it.note)));
+    var act = el('div', 'actions'), a;
+    if (it.kind === 'video') {
+      a = el('a', 'dl', UI[lang].video);
+      a.href = it.src;
+      a.setAttribute('download', it.src.split('/').pop());
+    } else {
+      a = el('a', 'btn', t(it.button) || t(it.title));
+      a.href = it.href;
+    }
+    act.appendChild(a);
+    c.appendChild(act);
+    return c;
+  }
+  function render() {
+    document.documentElement.lang = lang;
+    document.getElementById('h1').textContent = UI[lang].h1;
+    document.getElementById('play').textContent = UI[lang].play;
+    document.getElementById('lang').textContent = UI[lang].other;
+    var root = document.getElementById('list');
+    root.innerHTML = '';
+    if (!data) return;
+    data.sections.forEach(function (s) {
+      var sec = el('section');
+      sec.id = s.id;
+      sec.appendChild(el('h2', '', t(s.title)));
+      if (s.note) sec.appendChild(el('p', '', t(s.note)));
+      var g = el('div', 'grid');
+      s.items.forEach(function (it) { g.appendChild(item(it)); });
+      sec.appendChild(g);
+      root.appendChild(sec);
+    });
+  }
+  document.getElementById('lang').onclick = function (e) {
+    e.preventDefault();
+    lang = lang === 'ru' ? 'en' : 'ru';
+    try { localStorage.setItem('pp_files_lang', lang); } catch (x) {}
+    var y = window.scrollY;
+    render(); // rebuilds the cards (a playing video stops: switching the language is a rare one-off)
+    window.scrollTo(0, y);
+  };
+  render();
+  fetch('list.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(function (d) {
+    data = d;
+    render();
+    // jump to #section once, after the list is in (a later language switch keeps the scroll)
+    if (location.hash.length > 1) { var target = document.getElementById(location.hash.slice(1)); if (target) target.scrollIntoView(); }
+  }).catch(function () {
+    document.getElementById('list').appendChild(el('p', 'err', UI[lang].err));
+  });
+  // the newest APK's version and size, from the same manifest the app's self-update reads
+  fetch('../app2r.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (m) {
+      if (!m || !m.name) return;
+      apk = m; // fill the line in place: a full render would stop a video that is already playing
+      var vs = document.querySelectorAll('.apkver');
+      for (var i = 0; i < vs.length; i++) vs[i].textContent = apkText();
+    }).catch(function () {});
+})();
+</script>
+</body>
+</html>

@@ -1,73 +1,236 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
-  <meta name="theme-color" content="#1d2412" />
-  <title>Protoplazma — inspired by old fairy tales</title>
-  <meta name="author" content="Professor Kukumber Games" />
-  <meta name="description" content="Red Riding Hood grabs a flamethrower to save a fairy-tale town from angry protoplasm. A free 3D browser game inspired by old European fairy tales." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://algb006.github.io/protoplazma-game/" />
-  <link rel="icon" href="./favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
-  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-  <link rel="manifest" href="./manifest.webmanifest" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Protoplazma" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:url" content="https://algb006.github.io/protoplazma-game/" />
-  <meta property="og:title" content="Protoplazma — inspired by old fairy tales" />
-  <meta property="og:description" content="A magic pot has flooded the town with angry protoplasm. Red Riding Hood grabs a flamethrower to save the town and her mom. A free 3D browser game." />
-  <meta property="og:image" content="https://algb006.github.io/protoplazma-game/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Red Riding Hood with a flamethrower and robot dogs on a town street flooded with yellow-green goo" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Protoplazma — inspired by old fairy tales" />
-  <meta name="twitter:description" content="A magic pot has flooded the town with angry protoplasm. Red Riding Hood grabs a flamethrower to save the town and her mom." />
-  <meta name="twitter:image:alt" content="Red Riding Hood with a flamethrower and robot dogs on a town street flooded with yellow-green goo" />
-  <meta name="twitter:image" content="https://algb006.github.io/protoplazma-game/og-image.jpg" />
-  <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "VideoGame", "name": "Protoplazma", "author": {"@type": "Organization", "name": "Professor Kukumber Games"}, "publisher": {"@type": "Organization", "name": "Professor Kukumber Games"}, "alternateName": ["Протоплазма", "Protoplazma — inspired by old fairy tales"],
-   "description": "A free 3D browser game inspired by old European fairy tales: “Sweet Porridge” and “Little Red Riding Hood” by the Brothers Grimm. Mom got the spell wrong, and the magic pot flooded the town with angry protoplasm. Armed with a flamethrower, virus bombs and robo-eaters (robot dogs with huge jaws), Red Riding Hood rescues families from rooftops and cats from trees. Play on a computer or phone, in 16 languages.", "url": "https://algb006.github.io/protoplazma-game/", "image": "https://algb006.github.io/protoplazma-game/og-image.jpg", "inLanguage": ["en", "ru", "de", "es", "pt-BR", "fr", "it", "pl", "tr", "ja", "ko", "zh-Hans", "id", "th", "km", "vi"],
-   "genre": ["Action", "Third-person shooter"], "gamePlatform": ["Web browser", "Desktop", "Mobile"], "applicationCategory": "GameApplication",
-   "operatingSystem": "Any", "playMode": "https://schema.org/SinglePlayer", "isAccessibleForFree": true,
-   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
-  </script>
-  <meta name="claude:search" content="A third-person 3D browser game: Red Riding Hood with a flamethrower, virus bombs and robot-dog eaters makes her way through a fairy-tale German town flooded with yellow-green goo to her mom's house with the magic pot and scoops it up with the Royal Ladle, rescuing families on the roofs and cats in the trees on the way. Over-the-shoulder camera, mouse and keyboard or touch controls on phones. Plays like a third-person shooter." />
-  <script type="module" crossorigin src="./assets/index-SP69Myq5.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bo9glrIX.css">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<title>Protoplazma</title>
+		<style>
+html, body, #canvas {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+body {
+	color: white;
+	background-color: black;
+	overflow: hidden;
+	touch-action: none;
+}
+
+#canvas {
+	display: block;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#status, #status-splash, #status-progress {
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+
+#status, #status-splash {
+	top: 0;
+	bottom: 0;
+}
+
+#status {
+	background-color: #1c3878;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	visibility: hidden;
+}
+
+#status-splash {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+}
+
+#status-splash.show-image--false {
+	display: none;
+}
+
+#status-splash.fullsize--true {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+#status-splash.use-filter--false {
+	image-rendering: pixelated;
+}
+
+#status-progress, #status-notice {
+	display: none;
+}
+
+#status-progress {
+	bottom: 10%;
+	width: 50%;
+	margin: 0 auto;
+}
+
+#status-notice {
+	background-color: #5b3943;
+	border-radius: 0.5rem;
+	border: 1px solid #9b3943;
+	color: #e0e0e0;
+	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
+	line-height: 1.3;
+	margin: 0 2rem;
+	overflow: hidden;
+	padding: 1rem;
+	text-align: center;
+	z-index: 1;
+}
+		</style>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<script>/* 5.1 speakers (Settings.speakers): Godot takes its speaker mode from the first AudioContext's output channels */(function(){try{if(localStorage.getItem('pp_surround51')!=='1')return;var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var W=function(o){var c=new A(o);try{var d=c.destination;if(d.maxChannelCount>=6){d.channelCount=6;d.channelCountMode='explicit';d.channelInterpretation='speakers';}}catch(e){}return c;};W.prototype=A.prototype;window.AudioContext=W;if(window.webkitAudioContext)window.webkitAudioContext=W;}catch(e){}})();</script>
+	<!-- site meta for the web build at the protoplazma-game root (inserted by build_web.sh) -->
+<meta name="theme-color" content="#1d2412">
+<meta name="author" content="Professor Kukumber Games">
+<meta name="description" content="Red Riding Hood grabs a flamethrower to save a fairy-tale town from angry protoplasm. A free 3D game inspired by old European fairy tales, in the browser and on Android.">
+<link rel="canonical" href="https://algb006.github.io/protoplazma-game/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Protoplazma">
+<meta property="og:url" content="https://algb006.github.io/protoplazma-game/">
+<meta property="og:title" content="Protoplazma — inspired by old fairy tales">
+<meta property="og:description" content="A magic pot has flooded the town with angry protoplasm. Red Riding Hood grabs a flamethrower to save the town and her mom. A free 3D game.">
+<meta property="og:image" content="https://algb006.github.io/protoplazma-game/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://algb006.github.io/protoplazma-game/og-image.jpg">
 </head>
-<body>
-  <div id="game"></div>
-  <div id="ui"></div>
-  <noscript><h1>Protoplazma — inspired by old fairy tales</h1><p>A free 3D browser game inspired by old European fairy tales: “Sweet Porridge” and “Little Red Riding Hood” by the Brothers Grimm. Mom got the spell wrong, and the magic pot flooded the town with angry protoplasm. Armed with a flamethrower, virus bombs and robo-eaters (robot dogs with huge jaws), Red Riding Hood rescues families from rooftops and cats from trees. Play on a computer or phone, in 16 languages.</p><p>The game needs JavaScript and WebGL.</p></noscript>
-  <script>
-  // Boot guard (plain ES5, runs even where the game's code cannot): old TV boxes ship old WebViews.
-  // If nothing of the game is up after 40 s, or a script error happens before, show why and the browser version.
-  if (typeof globalThis === 'undefined') window.globalThis = window; // Chrome < 71 (TV box WebViews)
-  (function () {
-    var errs = [], shown = false;
-    function up() { return window.world || document.querySelector('#view, .splash, .card.menu, .pro-skip, #errbox'); } // the game's code is running
-    function show() {
-      if (shown || up()) return;
-      shown = true;
-      var m = (navigator.userAgent.match(/Chrome\/([0-9.]+)/) || [])[1] || '?';
-      var d = document.createElement('div');
-      d.setAttribute('style', 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:99999;background:#1b1f14;color:#e8f0c8;font:16px/1.45 sans-serif;padding:24px;overflow:auto');
-      d.innerHTML = '<h2 style="margin:0 0 10px">Игра не запустилась · The game could not start</h2>' +
-        '<p>Скорее всего, на устройстве старый встроенный браузер. Обнови «Android System WebView» (или Chrome) в Google Play и запусти игру снова.</p>' +
-        '<p>Most likely the device has an old built-in browser. Update “Android System WebView” (or Chrome) from Google Play and start the game again.</p>' +
-        '<p style="opacity:.8">Chrome ' + m + ' · ' + navigator.userAgent.replace(/</g, '&lt;') + '</p>' +
-        '<pre style="white-space:pre-wrap;opacity:.8">' + errs.join('\n').replace(/</g, '&lt;').slice(0, 2000) + '</pre>';
-      (document.body || document.documentElement).appendChild(d);
-      var iv = setInterval(function () { if (up()) { d.parentNode && d.parentNode.removeChild(d); clearInterval(iv); } }, 1000); // it was only slow
-    }
-    window.addEventListener('error', function (e) { errs.push(String(e.message || e) + (e.filename ? ' @ ' + e.filename.split('/').pop() + ':' + e.lineno : '')); if (e.message && /SyntaxError|Unexpected|is not defined|is not a function/.test(String(e.message)) && !up()) setTimeout(show, 1500); }, true);
-    window.addEventListener('unhandledrejection', function (e) { errs.push('promise: ' + String(e.reason && (e.reason.message || e.reason))); });
-    setTimeout(show, 60000);
-  })();
-  </script>
-</body>
+	<body>
+		<canvas id="canvas">
+			Your browser does not support the canvas tag.
+		</canvas>
+
+		<noscript>
+			Your browser does not support JavaScript.
+		</noscript>
+
+		<div id="status">
+			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
+			<progress id="status-progress"></progress>
+			<div id="status-notice"></div>
+		</div>
+
+		<script src="index.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":91356440,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusProgress = document.getElementById('status-progress');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) {
+			return;
+		}
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusOverlay.style.visibility = 'visible';
+		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) {
+			statusNotice.removeChild(statusNotice.lastChild);
+		}
+		const lines = text.split('\n');
+		lines.forEach((line) => {
+			statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		if (err instanceof Error) {
+			setStatusNotice(err.message);
+		} else if (typeof err === 'string') {
+			setStatusNotice(err);
+		} else {
+			setStatusNotice('An unknown error occurred.');
+		}
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
+			let serviceWorkerRegistrationPromise;
+			try {
+				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
+			} catch (err) {
+				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
+			}
+			// There's a chance that installing the service worker would fix the issue
+			Promise.race([
+				serviceWorkerRegistrationPromise.then((registration) => {
+					if (registration != null) {
+						return Promise.reject(new Error('Service worker already exists.'));
+					}
+					return registration;
+				}).then(() => engine.installServiceWorker()),
+				// For some reason, `getRegistration()` can stall
+				new Promise((resolve) => {
+					setTimeout(() => resolve(), 2000);
+				}),
+			]).then(() => {
+				// Reload if there was no error.
+				window.location.reload();
+			}).catch((err) => {
+				console.error('Error while registering service worker:', err);
+			});
+		} else {
+			// Display the message as usual
+			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
+			displayFailureNotice(missingMsg + missing.join('\n'));
+		}
+	} else {
+		setStatusMode('progress');
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					statusProgress.value = current;
+					statusProgress.max = total;
+				} else {
+					statusProgress.removeAttribute('value');
+					statusProgress.removeAttribute('max');
+				}
+			},
+		}).then(() => {
+			setStatusMode('hidden');
+		}, displayFailureNotice);
+	}
+}());
+		</script>
+	</body>
 </html>
+

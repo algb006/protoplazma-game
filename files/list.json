@@ -1,0 +1,33 @@
+{
+  "comment": "Downloads page content (files/index.html renders it). Add a new item to a section's items, or a new section. Texts: ru + en. kinds: apk (newest APK from /app2r.json), video (src + poster), link (href).",
+  "sections": [
+    {
+      "id": "android",
+      "title": {"ru": "Игра для Android", "en": "The game for Android"},
+      "note": {"ru": "Установи один раз, дальше игра будет обновляться сама. Подходит для Android 9 и новее: телефонов, планшетов и ТВ-приставок.", "en": "Install it once and the game will keep itself up to date. For Android 9 and newer: phones, tablets and TV boxes."},
+      "items": [
+        {
+          "kind": "apk",
+          "href": "apk/",
+          "title": {"ru": "Протоплазма для Android", "en": "Protoplazma for Android"},
+          "note": {"ru": "Скачай файл APK и открой его на устройстве. Если телефон спросит, разреши установку из этого источника.", "en": "Download the APK file and open it on the device. If the phone asks, allow installing from this source."},
+          "button": {"ru": "Скачать APK", "en": "Download APK"}
+        }
+      ]
+    },
+    {
+      "id": "concerts",
+      "title": {"ru": "Концерты Бременских музыкантов", "en": "Concerts of the Bremen Town Musicians"},
+      "note": {"ru": "В каждом спасённом городе кампании музыканты дают концерт в своём жанре. Записано прямо в игре.", "en": "In every town saved in the campaign the musicians play a concert in a genre of their own. Recorded right in the game."},
+      "items": [
+        {"kind": "video", "src": "concerts/concert-fair-glam.mp4", "poster": "concerts/concert-fair-glam.jpg", "title": {"ru": "Ярмарочный городок: глэм-рок", "en": "Fairground Town: glam rock"}},
+        {"kind": "video", "src": "concerts/concert-townhall-punk.mp4", "poster": "concerts/concert-townhall-punk.jpg", "title": {"ru": "Город с ратушей: панк", "en": "Clocktower Town: punk"}},
+        {"kind": "video", "src": "concerts/concert-school-rap.mp4", "poster": "concerts/concert-school-rap.jpg", "title": {"ru": "Школьный городок: рэп", "en": "School Town: rap"}},
+        {"kind": "video", "src": "concerts/concert-port-black.mp4", "poster": "concerts/concert-port-black.jpg", "title": {"ru": "Портовый город: блэк-метал", "en": "Port Town: black metal"}},
+        {"kind": "video", "src": "concerts/concert-underground-industrial.mp4", "poster": "concerts/concert-underground-industrial.jpg", "title": {"ru": "Подземный город: индастриал", "en": "Underground Town: industrial"}},
+        {"kind": "video", "src": "concerts/concert-lair-rave.mp4", "poster": "concerts/concert-lair-rave.jpg", "title": {"ru": "Логово Старушки: рейв", "en": "The Old Woman's Lair: rave"}},
+        {"kind": "video", "src": "concerts/gala-finale.mp4", "poster": "concerts/gala-finale.jpg", "wide": true, "title": {"ru": "Финальный концерт", "en": "The grand finale concert"}, "note": {"ru": "Концерт после победы над Старушкой. Им заканчивается кампания «Дорога в Бремен».", "en": "The concert after the Old Woman is defeated. It ends the campaign “The Road to Bremen”."}}
+      ]
+    }
+  ]
+}
