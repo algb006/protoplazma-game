@@ -1,0 +1,22 @@
+{
+  "comment": "Episodes of the game's mini-series (files/series/index.html renders them in this order). Add an episode as one more item: id (the #anchor), src and poster (files in this folder, 9:16), title, note, info; texts ru + en.",
+  "episodes": [
+    {
+      "id": "ep1",
+      "src": "ep1-firefighter-ru.mp4",
+      "poster": "ep1-firefighter.jpg",
+      "title": {
+        "ru": "Серия 1. Пожарная",
+        "en": "Episode 1. The Firefighter"
+      },
+      "note": {
+        "ru": "Красная шапочка мечтает стать пожарной. Поджигать она уже умеет, а тушить прилетает Дюймовочка.",
+        "en": "Red Riding Hood dreams of being a firefighter. She already knows how to start fires. Putting them out is Thumbelina's job."
+      },
+      "info": {
+        "ru": "28 секунд, без озвучки, русские субтитры.",
+        "en": "28 seconds, no voice-over, subtitles in Russian."
+      }
+    }
+  ]
+}
